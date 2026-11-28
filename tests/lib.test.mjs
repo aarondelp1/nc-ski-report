@@ -1,0 +1,95 @@
+// Run with: node --test tests/
+import test from "node:test";
+import assert from "node:assert/strict";
+import {
+  durationHours, expandLayer, wetBulbC, hourlyFromGrid, summarizeDays, scoreDay,
+  parseOnTheSnow, parseOfficial, mergeConditions, monthDayToDate, localParts,
+} from "../scripts/lib.mjs";
+import { fakeGrid } from "./fixtures.mjs";
+
+test("durations", () => {
+  assert.equal(durationHours("PT6H"), 6);
+  assert.equal(durationHours("P1D"), 24);
+  assert.equal(durationHours("P1DT12H"), 36);
+});
+
+test("amount layers split across hours", () => {
+  const m = expandLayer({ uom: "wmoUnit:mm", values: [{ validTime: "2026-11-28T00:00:00+00:00/PT6H", value: 60 }] }, "amount", (v) => v);
+  assert.equal(m.size, 6);
+  assert.equal([...m.values()].reduce((a, b) => a + b, 0), 60);
+});
+
+test("wet bulb is at or below air temp", () => {
+  const wb = wetBulbC(0, 60);
+  assert.ok(wb < 0 && wb > -5, `got ${wb}`);
+});
+
+test("local time conversion", () => {
+  assert.deepEqual(localParts(Date.parse("2026-11-28T05:00:00Z")), { date: "2026-11-28", hour: 0 });
+});
+
+test("forecast summary and scoring", () => {
+  const rows = hourlyFromGrid(fakeGrid());
+  const days = summarizeDays(rows, [], "2026-11-28");
+  assert.ok(days.length >= 6);
+  const d3 = days.find((d) => d.date === "2026-11-30");
+  assert.equal(d3.snowDayIn, 4);
+  const d4 = days.find((d) => d.date === "2026-12-01");
+  assert.ok(d4.freshIn >= 3.5, `fresh ${d4.freshIn}`);
+  assert.ok(d4.snowmakingHrs > 5);
+  const s = scoreDay(d4, { status: "open", runsOpen: 10, runsTotal: 20 });
+  assert.ok(s.score >= 70, JSON.stringify(s));
+  assert.equal(s.label, "Go");
+  const closed = scoreDay(d4, { status: "closed" });
+  assert.equal(closed.label, "Closed");
+});
+
+const OTS_SAMPLE = `<html><body><h1>Sugar Mountain Resort Snow Report</h1>
+<p>Snow Report Last Updated: Nov 22. The Sugar Mountain Resort snow report for Nov 22 is a 13&quot; base depth with 1 of 7 lifts open.</p>
+<div><span>Base</span><span>4,100'</span><span>13"</span></div>
+<div><span>Summit</span><span>5,300'</span><span>35"</span></div>
+<div>Machine Groomed</div>
+<div><span>Lifts Open</span><span>1 / 7</span></div>
+<div><span>Runs Open</span><span>4 / 20</span></div></body></html>`;
+
+test("OnTheSnow parser", () => {
+  const c = parseOnTheSnow(OTS_SAMPLE, "2026-11-23");
+  assert.equal(c.updated, "2026-11-22");
+  assert.equal(c.baseIn, 13);
+  assert.equal(c.summitIn, 35);
+  assert.equal(c.liftsOpen, 1);
+  assert.equal(c.liftsTotal, 7);
+  assert.equal(c.runsOpen, 4);
+  assert.equal(c.runsTotal, 20);
+  assert.equal(c.surface, "Machine Groomed");
+  assert.equal(c.status, "open");
+});
+
+test("OnTheSnow closed page", () => {
+  const c = parseOnTheSnow("<p>Closed·Hatley Pointe is closed for the season. Projected reopening: Dec 26.</p>", "2026-11-28");
+  assert.equal(c.status, "closed");
+  assert.equal(c.projectedOpening, "Dec 26");
+});
+
+test("Sugar homepage parser", () => {
+  const html = `<table><tr><td>NUMBER OF LIFTS OPEN</td></tr><tr><td>3 (MAP)</td></tr><tr><td>NUMBER OF SLOPES OPEN</td></tr><tr><td>7 (MAP)</td></tr><tr><td>SNOWFALL LAST STORM</td></tr><tr><td>5″ (3-17-2026)</td></tr></table>`;
+  const c = parseOfficial(html);
+  assert.equal(c.liftsOpen, 3);
+  assert.equal(c.runsOpen, 7);
+  assert.equal(c.lastStorm, '5" on 3-17-2026');
+});
+
+test("merge prefers fresh OnTheSnow, falls back to resort site", () => {
+  const ots = parseOnTheSnow(OTS_SAMPLE, "2026-11-28");
+  const official = { source: "resort site", liftsOpen: 3, runsOpen: 7 };
+  const m = mergeConditions(ots, official, "2026-11-28"); // OTS is 6 days old
+  assert.equal(m.runsOpen, 7);
+  assert.equal(m.runsTotal, 20);
+  assert.equal(m.source, "resort site");
+  assert.equal(m.stale, false);
+});
+
+test("month-day year inference", () => {
+  assert.equal(monthDayToDate("Dec 26", "2026-11-28"), "2025-12-26");
+  assert.equal(monthDayToDate("Mar 16", "2026-11-28"), "2026-03-16");
+});

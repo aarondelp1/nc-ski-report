@@ -1,0 +1,347 @@
+// Pure functions: turning raw weather and resort data into the report.
+// No network calls here, so everything can be tested with sample data.
+
+export const TZ = "America/New_York";
+const HOUR = 3600 * 1000;
+
+// Thresholds. Tune these once we learn what actually makes a good day.
+export const SETTINGS = {
+  snowmakingWetBulbF: 28, // hours at or below this wet-bulb temp count as snowmaking hours
+  snowAlertInches: 2, // natural snow in a day that triggers the "snow coming" banner
+  windHoldGustMph: 40, // gusts that often put lifts on wind hold
+};
+
+// ---------- units and small helpers ----------
+
+const cToF = (c) => (c * 9) / 5 + 32;
+const mmToIn = (mm) => mm / 25.4;
+const kmhToMph = (k) => k * 0.621371;
+const round1 = (x) => Math.round(x * 10) / 10;
+
+function toF(value, uom = "") {
+  if (value == null) return null;
+  return /degF/i.test(uom) ? value : cToF(value);
+}
+function toIn(value, uom = "") {
+  if (value == null) return null;
+  if (/(^|:)(in|\[in_i\])$/i.test(uom)) return value;
+  if (/cm/i.test(uom)) return value / 2.54;
+  if (/\bm$/i.test(uom) || /wmoUnit:m$/i.test(uom)) return value * 39.37;
+  return mmToIn(value);
+}
+function toMph(value, uom = "") {
+  if (value == null) return null;
+  if (/mi_h|mph/i.test(uom)) return value;
+  if (/m_s/i.test(uom)) return value * 2.23694;
+  return kmhToMph(value);
+}
+
+const dateFmt = new Intl.DateTimeFormat("en-CA", {
+  timeZone: TZ,
+  year: "numeric",
+  month: "2-digit",
+  day: "2-digit",
+  hour: "2-digit",
+  hourCycle: "h23",
+});
+
+// Local (Eastern) date "YYYY-MM-DD" and hour 0-23 for a timestamp.
+export function localParts(ms) {
+  const p = Object.fromEntries(
+    dateFmt.formatToParts(new Date(ms)).map((x) => [x.type, x.value])
+  );
+  return { date: `${p.year}-${p.month}-${p.day}`, hour: Number(p.hour) % 24 };
+}
+
+export function addDays(dateStr, n) {
+  const d = new Date(dateStr + "T12:00:00Z");
+  d.setUTCDate(d.getUTCDate() + n);
+  return d.toISOString().slice(0, 10);
+}
+
+// ISO 8601 duration like PT6H, P1D, P1DT12H -> hours
+export function durationHours(iso) {
+  const m = /^P(?:(\d+)D)?(?:T(?:(\d+)H)?(?:(\d+)M)?)?$/.exec(iso);
+  if (!m) return 1;
+  return Math.max(1, Number(m[1] || 0) * 24 + Number(m[2] || 0) + Math.round(Number(m[3] || 0) / 60));
+}
+
+// Expand an NWS gridpoint layer into a Map of hourStartMs -> value.
+// mode "amount" splits the value evenly across the hours (snowfall, rain);
+// mode "state" repeats it (temperature, humidity, wind).
+export function expandLayer(layer, mode, convert) {
+  const out = new Map();
+  if (!layer || !Array.isArray(layer.values)) return out;
+  const uom = layer.uom || "";
+  for (const { validTime, value } of layer.values) {
+    if (value == null) continue;
+    const [start, dur] = validTime.split("/");
+    const t0 = Date.parse(start);
+    const hrs = durationHours(dur);
+    const v = convert(value, uom);
+    for (let i = 0; i < hrs; i++) {
+      out.set(t0 + i * HOUR, mode === "amount" ? v / hrs : v);
+    }
+  }
+  return out;
+}
+
+// Stull (2011) wet-bulb approximation. tempC in C, rh in %.
+export function wetBulbC(tempC, rh) {
+  const r = Math.min(99, Math.max(5, rh));
+  return (
+    tempC * Math.atan(0.151977 * Math.sqrt(r + 8.313659)) +
+    Math.atan(tempC + r) -
+    Math.atan(r - 1.676331) +
+    0.00391838 * Math.pow(r, 1.5) * Math.atan(0.023101 * r) -
+    4.686035
+  );
+}
+
+// ---------- forecast ----------
+
+// Build hourly rows from NWS gridpoint data.
+export function hourlyFromGrid(grid) {
+  const p = grid.properties || grid;
+  const temp = expandLayer(p.temperature, "state", toF);
+  const rh = expandLayer(p.relativeHumidity, "state", (v) => v);
+  const snow = expandLayer(p.snowfallAmount, "amount", toIn);
+  const qpf = expandLayer(p.quantitativePrecipitation, "amount", toIn);
+  const gust = expandLayer(p.windGust, "state", toMph);
+  const wind = expandLayer(p.windSpeed, "state", toMph);
+  const pop = expandLayer(p.probabilityOfPrecipitation, "state", (v) => v);
+
+  const rows = [];
+  for (const [t, tf] of [...temp.entries()].sort((a, b) => a[0] - b[0])) {
+    const { date, hour } = localParts(t);
+    const h = rh.get(t);
+    const wb = h == null ? null : cToF(wetBulbC(((tf - 32) * 5) / 9, h));
+    rows.push({
+      t,
+      date,
+      hour,
+      tempF: tf,
+      wetBulbF: wb,
+      snowIn: snow.get(t) || 0,
+      precipIn: qpf.get(t) || 0,
+      gustMph: gust.get(t) ?? wind.get(t) ?? null,
+      pop: pop.get(t) ?? null,
+    });
+  }
+  return rows;
+}
+
+const inWindow = (r, date, fromHour, toDate, toHour) => {
+  // true if row falls in [date fromHour, toDate toHour)
+  const a = date + String(fromHour).padStart(2, "0");
+  const b = toDate + String(toHour).padStart(2, "0");
+  const k = r.date + String(r.hour).padStart(2, "0");
+  return k >= a && k < b;
+};
+
+// Summarize hourly rows into ski days. periods = NWS text forecast periods.
+export function summarizeDays(rows, periods = [], todayDate) {
+  if (!rows.length) return [];
+  const dates = [...new Set(rows.map((r) => r.date))].filter((d) => d >= todayDate).sort();
+  const textFor = (date, day) =>
+    periods.find((p) => localParts(Date.parse(p.startTime)).date === date && p.isDaytime === day);
+
+  const days = [];
+  for (const date of dates) {
+    const prev = addDays(date, -1);
+    const prev2 = addDays(date, -2);
+    const ski = rows.filter((r) => r.date === date && r.hour >= 9 && r.hour < 17);
+    if (ski.length < 4) continue; // not enough forecast left for this day
+
+    const night = rows.filter((r) => inWindow(r, prev, 18, date, 9));
+    const fresh = rows.filter((r) => inWindow(r, prev2, 9, date, 9));
+    const threeNights = [0, 1, 2].flatMap((k) =>
+      rows.filter((r) => inWindow(r, addDays(date, -1 - k), 18, addDays(date, -k), 9))
+    );
+    const isMaking = (r) => r.wetBulbF != null && r.wetBulbF <= SETTINGS.snowmakingWetBulbF;
+
+    const temps = ski.map((r) => r.tempF);
+    const gusts = ski.map((r) => r.gustMph).filter((g) => g != null);
+    const rainHours = ski.filter((r) => r.precipIn > 0.005 && r.tempF > 34).length;
+    const dayText = textFor(date, true);
+    const nightText = textFor(prev, false);
+
+    days.push({
+      date,
+      snowDayIn: round1(rows.filter((r) => r.date === date).reduce((s, r) => s + r.snowIn, 0)),
+      snowDuringSkiIn: round1(ski.reduce((s, r) => s + r.snowIn, 0)),
+      freshIn: round1(fresh.reduce((s, r) => s + r.snowIn, 0)),
+      hiF: Math.round(Math.max(...temps)),
+      loF: night.length ? Math.round(Math.min(...night.map((r) => r.tempF))) : null,
+      snowmakingHrs: night.filter(isMaking).length,
+      snowmakingHrs3Nights: threeNights.filter(isMaking).length,
+      rainHours,
+      maxGustMph: gusts.length ? Math.round(Math.max(...gusts)) : null,
+      forecast: dayText ? dayText.shortForecast : null,
+      forecastDetail: dayText ? dayText.detailedForecast : null,
+      nightBefore: nightText ? nightText.shortForecast : null,
+    });
+  }
+  return days;
+}
+
+// ---------- scoring ----------
+
+// Score a ski day 0-100. Weighted toward natural snow, then snowmaking
+// weather, then the day itself, then how much of the mountain is open.
+export function scoreDay(day, conditions) {
+  const reasons = [];
+  let score = 0;
+
+  const fresh = day.freshIn + day.snowDuringSkiIn * 0.5;
+  const snowPts = Math.min(40, fresh * 10);
+  score += snowPts;
+  if (fresh >= 0.5) reasons.push(`${round1(fresh)}" fresh snow`);
+
+  const makePts = Math.min(25, day.snowmakingHrs3Nights * 0.8);
+  score += makePts;
+  if (day.snowmakingHrs3Nights >= 8) reasons.push(`${day.snowmakingHrs3Nights} snowmaking hrs in last 3 nights`);
+  else reasons.push("little snowmaking weather");
+
+  if (day.hiF <= 20) { score += 8; reasons.push(`very cold (high ${day.hiF}°)`); }
+  else if (day.hiF <= 40) score += 15;
+  else if (day.hiF <= 48) { score += 7; reasons.push(`mild (high ${day.hiF}°), softer snow`); }
+  else reasons.push(`warm (high ${day.hiF}°)`);
+
+  if (day.rainHours >= 2) { score -= 25; reasons.push("rain during the day"); }
+  if (day.maxGustMph != null && day.maxGustMph >= SETTINGS.windHoldGustMph) {
+    score -= 10;
+    reasons.push(`gusts to ${day.maxGustMph} mph, possible lift holds`);
+  }
+
+  const c = conditions || {};
+  if (c.status === "closed") {
+    reasons.push("resort not open yet");
+  } else if (c.runsOpen != null && c.runsTotal) {
+    const pct = c.runsOpen / c.runsTotal;
+    score += pct * 20;
+    reasons.push(`${c.runsOpen}/${c.runsTotal} runs open now`);
+  } else {
+    score += 10; // unknown: neutral
+  }
+
+  score = Math.max(0, Math.min(100, Math.round(score)));
+  let label = score >= 70 ? "Go" : score >= 50 ? "Good" : score >= 30 ? "Fair" : "Skip";
+  if (c.status === "closed") label = "Closed";
+  return { score: c.status === "closed" ? 0 : score, label, reasons };
+}
+
+// ---------- resort conditions (scraped pages) ----------
+
+export function htmlToText(html) {
+  return html
+    .replace(/<script[\s\S]*?<\/script>/gi, " ")
+    .replace(/<style[\s\S]*?<\/style>/gi, " ")
+    .replace(/<br\s*\/?>/gi, "\n")
+    .replace(/<\/(p|div|li|tr|h\d|td|th|span)>/gi, " \n")
+    .replace(/<[^>]+>/g, " ")
+    .replace(/&nbsp;/g, " ")
+    .replace(/&quot;|&#34;|&#x22;|&rdquo;|&ldquo;|&#8243;|&Prime;/g, '"')
+    .replace(/&amp;/g, "&")
+    .replace(/&#39;|&#x27;|&rsquo;|&#8217;/g, "'")
+    .replace(/&#\d+;/g, " ")
+    .replace(/[″”“]/g, '"')
+    .replace(/[ \t]+/g, " ")
+    .replace(/\s*\n\s*/g, "\n")
+    .trim();
+}
+
+const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+
+// "Nov 22" -> "2026-11-22", choosing the year that is not in the future.
+export function monthDayToDate(md, todayDate) {
+  const m = /([A-Z][a-z]{2})\w*\.?\s+(\d{1,2})/.exec(md || "");
+  if (!m) return null;
+  const mi = MONTHS.indexOf(m[1]);
+  if (mi < 0) return null;
+  let year = Number(todayDate.slice(0, 4));
+  const mk = (y) => `${y}-${String(mi + 1).padStart(2, "0")}-${String(m[2]).padStart(2, "0")}`;
+  if (mk(year) > addDays(todayDate, 1)) year -= 1;
+  return mk(year);
+}
+
+const SURFACES = [
+  "Powder", "Packed Powder", "Machine Groomed", "Hard Packed", "Frozen Granular",
+  "Loose Granular", "Wet Granular", "Variable Conditions", "Spring Snow", "Corn Snow", "Icy",
+];
+
+// OnTheSnow pages share one layout for every resort.
+export function parseOnTheSnow(html, todayDate) {
+  const text = htmlToText(html);
+  const out = { source: "OnTheSnow" };
+  let m;
+
+  if ((m = /snow report for ([A-Z][a-z]{2} \d{1,2}) is a (\d+)"\s*base depth with (\d+) of (\d+) lifts open/i.exec(text))) {
+    out.updated = monthDayToDate(m[1], todayDate);
+    out.baseIn = Number(m[2]);
+    out.liftsOpen = Number(m[3]);
+    out.liftsTotal = Number(m[4]);
+  }
+  if ((m = /Last Updated:?\s*([A-Z][a-z]{2} \d{1,2})/i.exec(text))) out.updated ??= monthDayToDate(m[1], todayDate);
+  if ((m = /Lifts Open\s*(\d+)\s*\/\s*(\d+)/i.exec(text))) { out.liftsOpen = Number(m[1]); out.liftsTotal = Number(m[2]); }
+  if ((m = /Runs Open\s*(\d+)\s*\/\s*(\d+)/i.exec(text))) { out.runsOpen = Number(m[1]); out.runsTotal = Number(m[2]); }
+  if (out.baseIn == null && (m = /\bBase\s*(?:[\d,]+'\s*)?(\d+)"/i.exec(text))) out.baseIn = Number(m[1]);
+  if ((m = /\bSummit\s*(?:[\d,]+'\s*)?(\d+)"/i.exec(text))) out.summitIn = Number(m[1]);
+
+  const surfaceHit = SURFACES.map((s) => [s, text.search(new RegExp(`\\b${s}\\b`, "i"))])
+    .filter(([, i]) => i >= 0)
+    .sort((a, b) => a[1] - b[1])[0];
+  if (surfaceHit) out.surface = surfaceHit[0];
+
+  if (/closed for the season/i.test(text)) out.status = "closed";
+  else if (out.liftsOpen > 0 || out.runsOpen > 0) out.status = "open";
+  if ((m = /Projected (?:reopening|opening):?\s*([A-Z][a-z]{2} \d{1,2})/i.exec(text))) out.projectedOpening = m[1];
+
+  return out;
+}
+
+// Each resort's own site. Layouts differ, so this tries common patterns.
+export function parseOfficial(html) {
+  const text = htmlToText(html);
+  const out = { source: "resort site" };
+  let m;
+  if ((m = /NUMBER OF LIFTS OPEN\W*(\d+)/i.exec(text))) out.liftsOpen = Number(m[1]);
+  if ((m = /NUMBER OF SLOPES OPEN\W*(\d+)/i.exec(text))) out.runsOpen = Number(m[1]);
+  if (out.runsOpen == null && (m = /(\d+)\s*(?:of|\/)\s*(\d+)\s*(?:slopes|trails|runs)\b/i.exec(text))) {
+    out.runsOpen = Number(m[1]);
+    out.runsTotal = Number(m[2]);
+  }
+  if (out.runsOpen == null && (m = /(?:slopes|trails|runs)\s*open\W{0,5}(\d+)(?:\s*(?:of|\/)\s*(\d+))?/i.exec(text))) {
+    out.runsOpen = Number(m[1]);
+    if (m[2]) out.runsTotal = Number(m[2]);
+  }
+  if (out.liftsOpen == null && (m = /lifts\s*open\W{0,5}(\d+)(?:\s*(?:of|\/)\s*(\d+))?/i.exec(text))) {
+    out.liftsOpen = Number(m[1]);
+    if (m[2]) out.liftsTotal = Number(m[2]);
+  }
+  if ((m = /(?:base|base depth)\W{0,5}(\d{1,3})\s*(?:"|in\b|inches)/i.exec(text))) out.baseIn = Number(m[1]);
+  if ((m = /SNOWFALL LAST STORM\W*(\d+(?:\.\d+)?)"?\s*\(([\d-]+)\)/i.exec(text))) out.lastStorm = `${m[1]}" on ${m[2]}`;
+  return out;
+}
+
+// Combine the two sources. OnTheSnow is preferred when it is recent.
+export function mergeConditions(ots, official, todayDate) {
+  const fresh = (c) => c && c.updated && c.updated >= addDays(todayDate, -3);
+  const hasData = (c) => c && (c.runsOpen != null || c.liftsOpen != null);
+  let primary = null;
+  if (hasData(ots) && fresh(ots)) primary = ots;
+  else if (hasData(official)) primary = official;
+  else if (hasData(ots)) primary = ots;
+
+  const merged = { ...(official || {}), ...(ots || {}), ...(primary || {}) };
+  if (primary && primary === official) {
+    // resort sites rarely print a date; they are fetched live, so treat as today
+    merged.updated = todayDate;
+    merged.source = official.source;
+  }
+  if (ots && ots.status === "closed" && !(hasData(official) && official.runsOpen > 0)) merged.status = "closed";
+  if (official && official.runsOpen > 0) merged.status = "open";
+  merged.stale = !!(merged.updated && merged.updated < addDays(todayDate, -3) && merged.status !== "closed");
+  merged.found = hasData(primary) || merged.status === "closed";
+  return merged;
+}

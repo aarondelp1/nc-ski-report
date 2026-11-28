@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>NC Ski Report</title>
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="NC Ski">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="theme-color" content="#0f3b5f">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="icon" href="icon-180.png">
+<link rel="manifest" href="manifest.webmanifest">
+<style>
+  :root {
+    --bg: #f3f6f9; --card: #ffffff; --ink: #14212b; --muted: #5d6b77; --line: #e2e8ee;
+    --accent: #0f3b5f; --go: #1f8a4c; --good: #2b7bb9; --fair: #c48a1a; --skip: #9aa5ae; --closed: #6b7680;
+    --snow: #e8f2fb; --snow-ink: #0f3b5f;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0d141a; --card: #16212b; --ink: #e8eef3; --muted: #93a3b0; --line: #24323e;
+      --accent: #7fb8e6; --go: #3cb371; --good: #4a9ad6; --fair: #d9a23a; --skip: #6c7a86; --closed: #56636e;
+      --snow: #15304a; --snow-ink: #cfe6fa;
+    }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink);
+    font: 16px/1.4 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, sans-serif;
+    padding: env(safe-area-inset-top) 0 calc(24px + env(safe-area-inset-bottom)); }
+  main { max-width: 640px; margin: 0 auto; padding: 0 14px; }
+  header { padding: 18px 2px 10px; display: flex; align-items: baseline; justify-content: space-between; gap: 8px; }
+  h1 { font-size: 24px; margin: 0; letter-spacing: -0.02em; }
+  .updated { color: var(--muted); font-size: 13px; text-align: right; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 14px; margin: 12px 0; }
+  .banner { background: var(--snow); color: var(--snow-ink); border: none; }
+  .banner h2, .best h2 { font-size: 13px; text-transform: uppercase; letter-spacing: .06em; margin: 0 0 6px; opacity: .8; }
+  .banner .line { font-weight: 600; margin: 2px 0; }
+  .best .big { font-size: 20px; font-weight: 700; margin: 2px 0 4px; }
+  .muted { color: var(--muted); }
+  .small { font-size: 13px; }
+  .chip { display: inline-block; min-width: 46px; text-align: center; padding: 3px 8px; border-radius: 999px;
+    font-size: 13px; font-weight: 700; color: #fff; }
+  .Go { background: var(--go); } .Good { background: var(--good); } .Fair { background: var(--fair); }
+  .Skip { background: var(--skip); } .Closed { background: var(--closed); }
+  /* week grid */
+  .grid { display: grid; grid-template-columns: 74px repeat(7, 1fr); gap: 4px; align-items: center; font-size: 12px; }
+  .grid .h { text-align: center; color: var(--muted); font-weight: 600; line-height: 1.15; }
+  .grid .h.we { color: var(--ink); }
+  .grid .name { font-weight: 600; font-size: 12px; line-height: 1.15; }
+  .cell { border-radius: 8px; text-align: center; padding: 6px 0 5px; color: #fff; font-weight: 700; cursor: pointer; border: 0; font: inherit; font-weight: 700; }
+  .cell .s { display: block; font-size: 10px; font-weight: 600; opacity: .9; }
+  .cell.empty { background: transparent; color: var(--muted); cursor: default; }
+  /* resort cards */
+  .rhead { display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; }
+  .rhead h3 { margin: 0; font-size: 18px; }
+  .status { font-size: 12px; font-weight: 700; padding: 3px 8px; border-radius: 6px; white-space: nowrap; }
+  .status.open { background: color-mix(in srgb, var(--go) 18%, transparent); color: var(--go); }
+  .status.closed { background: color-mix(in srgb, var(--closed) 20%, transparent); color: var(--muted); }
+  .status.unknown { background: color-mix(in srgb, var(--fair) 18%, transparent); color: var(--fair); }
+  .stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; margin: 12px 0 6px; }
+  .stat { background: var(--bg); border-radius: 10px; padding: 7px 4px; text-align: center; }
+  .stat b { display: block; font-size: 17px; }
+  .stat span { font-size: 11px; color: var(--muted); }
+  .links { display: flex; gap: 14px; flex-wrap: wrap; font-size: 14px; margin-top: 6px; }
+  a { color: var(--accent); text-decoration: none; font-weight: 600; }
+  .warn { color: var(--fair); font-size: 13px; margin-top: 6px; }
+  .days { margin-top: 10px; border-top: 1px solid var(--line); }
+  .day { border-bottom: 1px solid var(--line); }
+  .day summary { list-style: none; display: grid; grid-template-columns: 52px 1fr auto; gap: 8px; align-items: center; padding: 9px 0; cursor: pointer; }
+  .day summary::-webkit-details-marker { display: none; }
+  .day .dname { font-weight: 700; font-size: 14px; line-height: 1.1; }
+  .day .dname small { display: block; font-weight: 500; color: var(--muted); font-size: 12px; }
+  .day .wx { font-size: 13px; line-height: 1.3; }
+  .day .wx .snow { font-weight: 700; color: var(--accent); }
+  .day .more { font-size: 13px; color: var(--muted); padding: 0 0 10px 60px; }
+  .day .more ul { margin: 4px 0; padding-left: 18px; }
+  footer { color: var(--muted); font-size: 13px; padding: 8px 4px; }
+  footer h3 { font-size: 14px; color: var(--ink); margin: 14px 0 4px; }
+  .empty-state { text-align: center; padding: 40px 10px; color: var(--muted); }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>NC Ski Report</h1>
+    <div class="updated" id="updated"></div>
+  </header>
+  <div id="app"><div class="empty-state">Loading…</div></div>
+  <footer>
+    <h3>How the score works</h3>
+    <p>Each day gets 0 to 100 points: up to 40 for fresh natural snow (the 48 hours before the lifts open), up to 25 for snowmaking weather over the three nights before (hours with a wet-bulb temperature of <span id="wb">28</span>°F or colder), up to 15 for a good ski-day temperature, and up to 20 for how much of the mountain is open now. Rain and strong gusts take points off.</p>
+    <p><b>Go</b> 70+ · <b>Good</b> 50 to 69 · <b>Fair</b> 30 to 49 · <b>Skip</b> under 30.</p>
+    <h3>Where the data comes from</h3>
+    <p>Forecasts from the National Weather Service. Trail and lift counts from each resort's snow report and OnTheSnow. Checked about every 3 hours. Always confirm on the resort's own report before you drive.</p>
+  </footer>
+</main>
+<script>
+const $ = (s) => document.querySelector(s);
+const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const dayDate = (d) => new Date(d + "T12:00:00");
+const dow = (d) => dayDate(d).toLocaleDateString("en-US", { weekday: "short" });
+const md = (d) => dayDate(d).toLocaleDateString("en-US", { month: "short", day: "numeric" });
+const isWeekend = (d) => [0, 6].includes(dayDate(d).getDay());
+const todayStr = () => new Date().toLocaleDateString("en-CA", { timeZone: "America/New_York" });
+const relDay = (d) => {
+  const t = todayStr();
+  const tomorrow = new Date(dayDate(t).getTime() + 86400000).toLocaleDateString("en-CA");
+  return d === t ? "Today" : d === tomorrow ? "Tomorrow" : `${dow(d)} ${md(d)}`;
+};
+const ago = (iso) => {
+  const m = Math.round((Date.now() - Date.parse(iso)) / 60000);
+  if (m < 60) return `${m} min ago`;
+  const h = Math.round(m / 60);
+  return h < 36 ? `${h} hr ago` : `${Math.round(h / 24)} days ago`;
+};
+const short = { sugar: "Sugar", beech: "Beech", appski: "App Ski", hatley: "Hatley" };
+
+function render(data) {
+  $("#updated").innerHTML = `Updated ${ago(data.generatedAt)}<br>${new Date(data.generatedAt).toLocaleString("en-US", { weekday: "short", hour: "numeric", minute: "2-digit" })}`;
+  if (data.settings) $("#wb").textContent = data.settings.snowmakingWetBulbF;
+  const today = todayStr();
+  let html = "";
+
+  // Snow alert banner, grouped by date
+  const alerts = (data.snowAlerts || []).filter((a) => a.date >= today);
+  if (alerts.length) {
+    const byDate = {};
+    for (const a of alerts) (byDate[a.date] ||= []).push(a);
+    html += `<section class="card banner"><h2>❄ Snow in the forecast</h2>` +
+      Object.keys(byDate).sort().map((d) =>
+        `<div class="line">${relDay(d)}: ${byDate[d].map((a) => `${esc(short[data.resorts.find(r => r.name === a.resort)?.id] || a.resort)} ${a.inches}"`).join(", ")}</div>`
+      ).join("") + `</section>`;
+  }
+
+  // Best day
+  if (data.best && data.best.date >= today) {
+    const b = data.best;
+    html += `<section class="card best"><h2>Best day to go</h2>
+      <div class="big">${relDay(b.date)} · ${esc(b.resort)} <span class="chip ${b.label}">${b.label}</span></div>
+      <div class="muted small">${b.reasons.map(esc).join(" · ")}</div></section>`;
+  } else {
+    html += `<section class="card best"><h2>Best day to go</h2><div class="big">Nothing worth the drive yet</div>
+      <div class="muted small">No open resort with a decent day in the next week.</div></section>`;
+  }
+
+  // Week grid
+  const dates = [...new Set(data.resorts.flatMap((r) => (r.forecast?.days || []).map((d) => d.date)))].filter((d) => d >= today).sort().slice(0, 7);
+  if (dates.length) {
+    html += `<section class="card"><div class="grid"><div></div>` +
+      dates.map((d) => `<div class="h ${isWeekend(d) ? "we" : ""}">${dow(d)}<br>${dayDate(d).getDate()}</div>`).join("");
+    for (const r of data.resorts) {
+      html += `<div class="name">${esc(short[r.id] || r.name)}</div>`;
+      for (const d of dates) {
+        const day = r.forecast?.days?.find((x) => x.date === d);
+        html += day
+          ? `<button class="cell ${day.label}" data-jump="${r.id}-${d}">${day.label === "Closed" ? "—" : day.score}<span class="s">${day.snowDayIn >= 0.5 ? day.snowDayIn + '"' : day.label === "Closed" ? "&nbsp;" : day.label}</span></button>`
+          : `<div class="cell empty">·</div>`;
+      }
+    }
+    html += `</div><div class="muted small" style="margin-top:8px">Score for each day; snow amount shows when some is forecast. A dash means the resort isn't open. Tap a day for details.</div></section>`;
+  }
+
+  // Resort cards
+  for (const r of data.resorts) {
+    const c = r.conditions || {};
+    const status = c.status === "open" ? "open" : c.status === "closed" ? "closed" : "unknown";
+    const statusText = status === "open" ? "Open" : status === "closed" ? (c.projectedOpening ? `Opens ~${esc(c.projectedOpening)}` : "Closed") : "Status unknown";
+    const stat = (v, label) => `<div class="stat"><b>${v ?? "–"}</b><span>${label}</span></div>`;
+    html += `<section class="card" id="r-${r.id}">
+      <div class="rhead"><div><h3>${esc(r.name)}</h3><div class="muted small">${esc(r.town)} · ${esc(r.driveFromRaleigh)} from Raleigh</div></div>
+      <span class="status ${status}">${statusText}</span></div>
+      <div class="stats">
+        ${stat(c.runsOpen != null ? `${c.runsOpen}${c.runsTotal ? "/" + c.runsTotal : ""}` : null, "runs")}
+        ${stat(c.liftsOpen != null ? `${c.liftsOpen}${c.liftsTotal ? "/" + c.liftsTotal : ""}` : null, "lifts")}
+        ${stat(c.baseIn != null ? c.baseIn + '"' : null, "base")}
+        ${stat(c.summitIn != null ? c.summitIn + '"' : null, "summit")}
+      </div>
+      <div class="muted small">${[c.surface, c.lastStorm ? "last storm " + c.lastStorm : null, c.updated ? `report ${md(c.updated)}` : null, c.source ? "via " + c.source : null].filter(Boolean).map(esc).join(" · ")}</div>
+      ${c.stale ? `<div class="warn">This report is a few days old. Check the resort's page.</div>` : ""}
+      ${c.fromPreviousRun ? `<div class="warn">Couldn't refresh conditions this time. Showing the last good report.</div>` : ""}
+      ${!c.found && status === "unknown" ? `<div class="warn">Couldn't read this resort's report. Use the links below.</div>` : ""}
+      <div class="links"><a href="${esc(r.reportUrl)}" target="_blank" rel="noopener">Resort report ↗</a><a href="${esc(r.onTheSnowUrl)}" target="_blank" rel="noopener">OnTheSnow ↗</a></div>
+      <div class="days">` +
+      (r.forecast?.days || []).filter((d) => d.date >= today).map((d) => `
+        <details class="day" id="${r.id}-${d.date}">
+          <summary>
+            <div class="dname">${dow(d.date)}<small>${md(d.date)}</small></div>
+            <div class="wx">${esc(d.forecast || "")}${d.snowDayIn >= 0.1 ? ` · <span class="snow">${d.snowDayIn}" snow</span>` : ""}<br>
+              <span class="muted">${d.hiF}°${d.loF != null ? ` / ${d.loF}° overnight` : ""} · ${d.snowmakingHrs} hrs snowmaking</span></div>
+            <span class="chip ${d.label}">${d.label === "Closed" ? "Closed" : d.score}</span>
+          </summary>
+          <div class="more">
+            <ul>${d.reasons.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>
+            ${d.freshIn ? `Snow in the 48 hrs before lifts open: ${d.freshIn}". ` : ""}${d.nightBefore ? `Night before: ${esc(d.nightBefore)}. ` : ""}${d.maxGustMph != null ? `Gusts to ${d.maxGustMph} mph. ` : ""}
+            ${d.forecastDetail ? `<div style="margin-top:4px">${esc(d.forecastDetail)}</div>` : ""}
+          </div>
+        </details>`).join("") +
+      (r.forecast?.fromPreviousRun ? `<div class="warn">Forecast didn't refresh this time. Showing the last good one.</div>` : "") +
+      (!r.forecast ? `<div class="warn">No forecast available right now.</div>` : "") +
+      `</div></section>`;
+  }
+  $("#app").innerHTML = html;
+}
+
+document.addEventListener("click", (e) => {
+  const b = e.target.closest("[data-jump]");
+  if (!b) return;
+  const el = document.getElementById(b.dataset.jump);
+  if (el) { el.open = true; el.scrollIntoView({ behavior: "smooth", block: "center" }); }
+});
+
+async function load() {
+  try {
+    const res = await fetch("data.json?t=" + Date.now(), { cache: "no-store" });
+    if (!res.ok) throw new Error(res.status);
+    render(await res.json());
+  } catch (e) {
+    $("#app").innerHTML = `<div class="empty-state">No report yet. The first update runs shortly after setup.</div>`;
+  }
+}
+load();
+document.addEventListener("visibilitychange", () => { if (!document.hidden) load(); });
+</script>
+</body>
+</html>

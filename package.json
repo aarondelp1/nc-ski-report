@@ -1,0 +1,11 @@
+{
+  "name": "nc-ski-report",
+  "private": true,
+  "description": "Snow forecasts and ski conditions for North Carolina ski resorts",
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "update": "node scripts/update.mjs",
+    "sample": "node tests/sample-run.mjs"
+  },
+  "engines": { "node": ">=20" }
+}
