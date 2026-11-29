@@ -34,7 +34,7 @@
   .updated { color: var(--muted); font-size: 13px; text-align: right; }
   .card { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 14px; margin: 12px 0; }
   .banner { background: var(--snow); color: var(--snow-ink); border: none; }
-  .banner h2, .best h2 { font-size: 13px; text-transform: uppercase; letter-spacing: .06em; margin: 0 0 6px; opacity: .8; }
+  .banner h2, .best h2, h2.sec { font-size: 13px; text-transform: uppercase; letter-spacing: .06em; margin: 0 0 6px; opacity: .8; }
   .banner .line { font-weight: 600; margin: 2px 0; }
   .best .big { font-size: 20px; font-weight: 700; margin: 2px 0 4px; }
   .muted { color: var(--muted); }
@@ -64,6 +64,8 @@
   .stat span { font-size: 11px; color: var(--muted); }
   .links { display: flex; gap: 14px; flex-wrap: wrap; font-size: 14px; margin-top: 6px; }
   a { color: var(--accent); text-decoration: none; font-weight: 600; }
+  .legend { display: flex; flex-wrap: wrap; gap: 8px 14px; }
+  .legend > span { white-space: nowrap; }
   .note { font-size: 14px; font-style: italic; margin: 4px 0 6px; }
   .warn { color: var(--fair); font-size: 13px; margin-top: 6px; }
   .days { margin-top: 10px; border-top: 1px solid var(--line); }
@@ -89,9 +91,6 @@
   </header>
   <div id="app"><div class="empty-state">Loading…</div></div>
   <footer>
-    <h3>How the score works</h3>
-    <p>Each day gets 0 to 100 points: up to 40 for fresh natural snow (the 48 hours before the lifts open), up to 25 for snowmaking weather over the three nights before (hours with a wet-bulb temperature of <span id="wb">28</span>°F or colder), up to 15 for a good ski-day temperature, and up to 20 for how much of the mountain is open now. Rain and strong gusts take points off.</p>
-    <p><b>Go</b> 70+ · <b>Good</b> 50 to 69 · <b>Fair</b> 30 to 49 · <b>Skip</b> under 30.</p>
     <h3>Where the data comes from</h3>
     <p>Forecasts from the National Weather Service. Trail and lift counts from each resort's snow report and OnTheSnow. Checked about every 3 hours. Always confirm on the resort's own report before you drive.</p>
   </footer>
@@ -119,7 +118,6 @@ const short = { sugar: "Sugar", beech: "Beech", appski: "App Ski", hatley: "Hatl
 
 function render(data) {
   $("#updated").innerHTML = `Updated ${ago(data.generatedAt)}<br>${new Date(data.generatedAt).toLocaleString("en-US", { weekday: "short", hour: "numeric", minute: "2-digit" })}`;
-  if (data.settings) $("#wb").textContent = data.settings.snowmakingWetBulbF;
   const today = todayStr();
   let html = "";
 
@@ -144,6 +142,12 @@ function render(data) {
     html += `<section class="card best"><h2>Best day to go</h2><div class="big">Nothing worth the drive yet</div>
       <div class="muted small">No open resort has a decent day in the next week.${data.best && data.best.date >= today ? ` Top pick so far: ${relDay(data.best.date)} at ${esc(data.best.resort)} (score ${data.best.score}).` : ""}</div></section>`;
   }
+
+  // What the scores mean
+  const wb = data.settings?.snowmakingWetBulbF ?? 28;
+  html += `<section class="card"><h2 class="sec">How the score works</h2>
+    <p class="small" style="margin:0 0 8px">Each day gets 0 to 100 points: up to 40 for fresh natural snow (the 48 hours before the lifts open), up to 25 for snowmaking weather over the three nights before (hours with a wet-bulb temperature of ${wb}°F or colder), up to 15 for a good ski-day temperature, and up to 20 for how much of the mountain is open now. Rain and strong gusts take points off.</p>
+    <div class="legend small"><span><span class="chip Go">Go</span> 70+</span><span><span class="chip Good">Good</span> 50–69</span><span><span class="chip Fair">Fair</span> 30–49</span><span><span class="chip Skip">Skip</span> under 30</span></div></section>`;
 
   // Week grid
   const dates = [...new Set(data.resorts.flatMap((r) => (r.forecast?.days || []).map((d) => d.date)))].filter((d) => d >= today).sort().slice(0, 7);
