@@ -1,6 +1,7 @@
 // The resorts the report covers. Coordinates are near each summit so the
 // forecast reflects ski-area elevation rather than the valley below.
-// Drive times are rough estimates from Raleigh without traffic or snow.
+// Drive times are rough estimates without traffic or snow. Add another
+// starting point by adding a key to every resort's drives.
 export const RESORTS = [
   {
     id: "sugar",
@@ -9,7 +10,7 @@ export const RESORTS = [
     lat: 36.1286,
     lon: -81.8636,
     summitFt: 5300,
-    driveFromRaleigh: "about 3h 45m",
+    drives: { Raleigh: "about 3h 45m", Annapolis: "about 7h 45m" },
     reportUrl: "https://www.skisugar.com/",
     onTheSnow: "sugar-mountain-resort",
   },
@@ -20,7 +21,7 @@ export const RESORTS = [
     lat: 36.1878,
     lon: -81.8798,
     summitFt: 5506,
-    driveFromRaleigh: "about 3h 45m",
+    drives: { Raleigh: "about 3h 45m", Annapolis: "about 8h" },
     reportUrl: "https://www.beechmountainresort.com/",
     onTheSnow: "ski-beech-mountain-resort",
   },
@@ -31,7 +32,7 @@ export const RESORTS = [
     lat: 36.1745,
     lon: -81.663,
     summitFt: 4000,
-    driveFromRaleigh: "about 3h 30m",
+    drives: { Raleigh: "about 3h 30m", Annapolis: "about 7h 30m" },
     reportUrl: "https://appskimtn.com/",
     onTheSnow: "appalachian-ski-mtn",
   },
@@ -42,7 +43,7 @@ export const RESORTS = [
     lat: 36.004,
     lon: -82.497,
     summitFt: 4700,
-    driveFromRaleigh: "about 4h 15m",
+    drives: { Raleigh: "about 4h 15m", Annapolis: "about 7h 30m" },
     reportUrl: "https://hatleypointe.com/slope-report/",
     onTheSnow: "wolf-ridge-ski-resort",
   },

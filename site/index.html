@@ -169,7 +169,8 @@ function render(data) {
     const statusText = status === "open" ? "Open" : status === "closed" ? (c.projectedOpening ? `Opens ~${esc(c.projectedOpening)}` : "Closed") : "Status unknown";
     const stat = (v, label) => `<div class="stat"><b>${v ?? "–"}</b><span>${label}</span></div>`;
     html += `<section class="card" id="r-${r.id}">
-      <div class="rhead"><div><h3>${esc(r.name)}</h3><div class="muted small">${esc(r.town)} · ${esc(r.driveFromRaleigh)} from Raleigh</div></div>
+      <div class="rhead"><div><h3>${esc(r.name)}</h3><div class="muted small">${esc(r.town)}</div>
+      <div class="muted small">🚗 ${Object.entries(r.drives || (r.driveFromRaleigh ? { Raleigh: r.driveFromRaleigh } : {})).map(([from, t]) => `${esc(from)} ${esc(t.replace("about ", "~"))}`).join(" · ")}</div></div>
       <span class="status ${status}">${statusText}</span></div>
       <div class="stats">
         ${stat(c.runsOpen != null ? `${c.runsOpen}${c.runsTotal ? "/" + c.runsTotal : ""}` : null, "runs")}

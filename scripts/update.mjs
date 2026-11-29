@@ -84,7 +84,7 @@ async function main() {
     const prev = previous?.resorts?.find((p) => p.id === r.id);
     const entry = {
       id: r.id, name: r.name, town: r.town, summitFt: r.summitFt,
-      driveFromRaleigh: r.driveFromRaleigh,
+      drives: r.drives,
       reportUrl: r.reportUrl, onTheSnowUrl: onTheSnowUrl(r.onTheSnow),
       errors: [],
     };
