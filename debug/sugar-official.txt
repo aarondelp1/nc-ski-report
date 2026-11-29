@@ -91,12 +91,12 @@ Details
 Ice Skating is Open!
 Details
 BASE
-47.9&deg;
+48.5&deg;
 HI: 48.5&deg;
 LO: 36.7&deg;
 11/29/26 9:26am
 SUMMIT
-41.2&deg;
+41.7&deg;
 HI: 43.6&deg;
 LO: 34.6&deg;
 11/29/26 9:44am

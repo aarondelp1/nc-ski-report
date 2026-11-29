@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T14:56:59.248Z",
+  "generatedAt": "2026-11-29T14:59:47.161Z",
   "settings": {
     "snowmakingWetBulbF": 28,
     "snowAlertInches": 2,
@@ -212,16 +212,19 @@
       },
       "conditions": {
         "source": "OnTheSnow",
-        "runsOpen": 4,
         "liftsOpen": 1,
-        "updated": "2026-11-29",
+        "runsOpen": 4,
         "baseIn": 6,
+        "summitIn": 18,
+        "new24In": 2,
+        "lastStorm": "2\" on 11-27-2026",
+        "surface": "Loose Granular",
+        "note": "Snowmaking is in progress as temperatures allow. Thin spots and bare spots.",
+        "updated": "2026-11-29",
         "liftsTotal": 7,
         "runsTotal": 20,
-        "summitIn": 18,
-        "surface": "Powder",
         "status": "open",
-        "projectedOpening": "Mar 21",
+        "projectedOpening": "Nov 15",
         "stale": false,
         "found": true
       }
@@ -419,8 +422,8 @@
       },
       "conditions": {
         "source": "OnTheSnow",
+        "note": "Weather conditions continue to delay the start of our winter season. We are now tentatively targeting Friday, December 4, for opening day of skiing, snowboarding, and tubing. This date remains weather-dependent. We will resume snowmaking as soon as…",
         "updated": "2026-11-28",
-        "surface": "Powder",
         "status": "closed",
         "projectedOpening": "Dec 04",
         "stale": false,
@@ -621,7 +624,6 @@
       "conditions": {
         "source": "OnTheSnow",
         "updated": "2026-11-28",
-        "surface": "Powder",
         "status": "closed",
         "projectedOpening": "Dec 04",
         "stale": false,
@@ -822,8 +824,8 @@
       },
       "conditions": {
         "source": "OnTheSnow",
+        "note": "Snowmaking is underway as long as temperatures stay cold. Winter is here, & the opening date will be announced soon!",
         "updated": "2026-11-28",
-        "surface": "Powder",
         "status": "closed",
         "projectedOpening": "Dec 26",
         "stale": false,
