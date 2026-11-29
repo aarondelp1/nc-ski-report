@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T15:10:44.205Z",
+  "generatedAt": "2026-11-29T15:51:05.848Z",
   "settings": {
     "snowmakingWetBulbF": 28,
     "snowAlertInches": 2,
@@ -46,7 +46,7 @@
             "rainHours": 0,
             "maxGustMph": 30,
             "forecast": "Partly Sunny then Chance Rain Showers",
-            "forecastDetail": "A chance of rain showers after 3pm. Partly sunny. High near 47, with temperatures falling to around 40 in the afternoon. South southeast wind 9 to 21 mph, with gusts as high as 32 mph. Chance of precipitation is 30%. New rainfall amounts less than a tenth of an inch possible.",
+            "forecastDetail": "A chance of rain showers after 3pm. Partly sunny. High near 47, with temperatures falling to around 40 in the afternoon. South southeast wind 8 to 21 mph, with gusts as high as 32 mph. Chance of precipitation is 30%. New rainfall amounts less than a tenth of an inch possible.",
             "nightBefore": null,
             "score": 11,
             "label": "Skip",
