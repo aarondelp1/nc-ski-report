@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T14:59:47.161Z",
+  "generatedAt": "2026-11-29T15:10:44.205Z",
   "settings": {
     "snowmakingWetBulbF": 28,
     "snowAlertInches": 2,
@@ -24,7 +24,10 @@
       "name": "Sugar Mountain",
       "town": "Banner Elk",
       "summitFt": 5300,
-      "driveFromRaleigh": "about 3h 45m",
+      "drives": {
+        "Raleigh": "about 3h 45m",
+        "Annapolis": "about 7h 45m"
+      },
       "reportUrl": "https://www.skisugar.com/",
       "onTheSnowUrl": "https://www.onthesnow.com/north-carolina/sugar-mountain-resort/skireport",
       "errors": [],
@@ -43,7 +46,7 @@
             "rainHours": 0,
             "maxGustMph": 30,
             "forecast": "Partly Sunny then Chance Rain Showers",
-            "forecastDetail": "A chance of rain showers after 3pm. Partly sunny. High near 47, with temperatures falling to around 40 in the afternoon. South southeast wind 8 to 21 mph, with gusts as high as 32 mph. Chance of precipitation is 30%. New rainfall amounts less than a tenth of an inch possible.",
+            "forecastDetail": "A chance of rain showers after 3pm. Partly sunny. High near 47, with temperatures falling to around 40 in the afternoon. South southeast wind 9 to 21 mph, with gusts as high as 32 mph. Chance of precipitation is 30%. New rainfall amounts less than a tenth of an inch possible.",
             "nightBefore": null,
             "score": 11,
             "label": "Skip",
@@ -234,7 +237,10 @@
       "name": "Beech Mountain",
       "town": "Beech Mountain",
       "summitFt": 5506,
-      "driveFromRaleigh": "about 3h 45m",
+      "drives": {
+        "Raleigh": "about 3h 45m",
+        "Annapolis": "about 8h"
+      },
       "reportUrl": "https://www.beechmountainresort.com/",
       "onTheSnowUrl": "https://www.onthesnow.com/north-carolina/ski-beech-mountain-resort/skireport",
       "errors": [],
@@ -435,7 +441,10 @@
       "name": "Appalachian Ski Mtn",
       "town": "Blowing Rock",
       "summitFt": 4000,
-      "driveFromRaleigh": "about 3h 30m",
+      "drives": {
+        "Raleigh": "about 3h 30m",
+        "Annapolis": "about 7h 30m"
+      },
       "reportUrl": "https://appskimtn.com/",
       "onTheSnowUrl": "https://www.onthesnow.com/north-carolina/appalachian-ski-mtn/skireport",
       "errors": [],
@@ -454,7 +463,7 @@
             "rainHours": 0,
             "maxGustMph": 28,
             "forecast": "Partly Sunny then Chance Rain Showers",
-            "forecastDetail": "A chance of rain showers after 5pm. Partly sunny. High near 52, with temperatures falling to around 46 in the afternoon. South wind 5 to 15 mph, with gusts as high as 28 mph. Chance of precipitation is 30%.",
+            "forecastDetail": "A chance of rain showers after 5pm. Partly sunny. High near 52, with temperatures falling to around 46 in the afternoon. South wind 6 to 15 mph, with gusts as high as 28 mph. Chance of precipitation is 30%.",
             "nightBefore": null,
             "score": 0,
             "label": "Closed",
@@ -635,7 +644,10 @@
       "name": "Hatley Pointe",
       "town": "Mars Hill",
       "summitFt": 4700,
-      "driveFromRaleigh": "about 4h 15m",
+      "drives": {
+        "Raleigh": "about 4h 15m",
+        "Annapolis": "about 7h 30m"
+      },
       "reportUrl": "https://hatleypointe.com/slope-report/",
       "onTheSnowUrl": "https://www.onthesnow.com/north-carolina/wolf-ridge-ski-resort/skireport",
       "errors": [],
@@ -654,7 +666,7 @@
             "rainHours": 4,
             "maxGustMph": 38,
             "forecast": "Partly Sunny then Chance Rain Showers",
-            "forecastDetail": "A chance of rain showers after 2pm. Partly sunny. High near 54, with temperatures falling to around 47 in the afternoon. South wind 5 to 20 mph, with gusts as high as 40 mph. Chance of precipitation is 50%. New rainfall amounts less than a tenth of an inch possible.",
+            "forecastDetail": "A chance of rain showers after 2pm. Partly sunny. High near 54, with temperatures falling to around 47 in the afternoon. South wind 10 to 20 mph, with gusts as high as 40 mph. Chance of precipitation is 50%. New rainfall amounts less than a tenth of an inch possible.",
             "nightBefore": null,
             "score": 0,
             "label": "Closed",
