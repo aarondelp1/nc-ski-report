@@ -93,3 +93,27 @@ test("month-day year inference", () => {
   assert.equal(monthDayToDate("Dec 26", "2026-11-28"), "2025-12-26");
   assert.equal(monthDayToDate("Mar 16", "2026-11-28"), "2026-03-16");
 });
+
+test("real pages read correctly", async () => {
+  const { readFile } = await import("node:fs/promises");
+  const txt = (f) => readFile(new URL(`./pages/${f}.txt`, import.meta.url), "utf8");
+  // saved page text from the first live run (Nov 29, 2026)
+  const wrap = (t) => "<p>" + t.split("\n").join("</p><p>") + "</p>";
+  const ots = parseOnTheSnow(wrap(await txt("sugar-onthesnow")), "2026-11-29");
+  assert.equal(ots.baseIn, 6);
+  assert.equal(ots.summitIn, 18);
+  assert.equal(ots.runsOpen, 4);
+  assert.equal(ots.surface, undefined);
+  assert.equal(ots.projectedOpening, "Nov 15");
+  const off = parseOfficial(wrap(await txt("sugar-official")));
+  assert.equal(off.liftsOpen, 1);
+  assert.equal(off.runsOpen, 4);
+  assert.equal(off.baseIn, 6);
+  assert.equal(off.new24In, 2);
+  assert.equal(off.surface, "Loose Granular");
+  assert.match(off.note, /Thin spots/);
+  const beech = parseOfficial(wrap(await txt("beech-official")));
+  assert.match(beech.note, /December 4/);
+  const hatley = parseOfficial(wrap(await txt("hatley-official")));
+  assert.match(hatley.note, /Snowmaking is underway/);
+});

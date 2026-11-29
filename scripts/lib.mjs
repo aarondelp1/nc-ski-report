@@ -270,6 +270,25 @@ const SURFACES = [
   "Loose Granular", "Wet Granular", "Variable Conditions", "Spring Snow", "Corn Snow", "Icy",
 ];
 
+// First snow-surface phrase on the page ("Powder Alerts" is a signup box, not a surface).
+function findSurface(text) {
+  const hit = SURFACES.map((s) => [s, text.search(new RegExp(`\\b${s}\\b(?!\\s*Alert)`, "i"))])
+    .filter(([, i]) => i >= 0)
+    .sort((a, b) => a[1] - b[1] || b[0].length - a[0].length)[0];
+  return hit ? hit[0] : null;
+}
+
+// A short status line from the resort, e.g. "Snowmaking is in progress..."
+const NOTE_RE = /(snowmaking is|snowmaking in progress|opening day|targeting|thin spots|bare spots|opening date|as temperatures allow|conditions allow|now open|we're open|closed today|delayed)/i;
+const NOT_NOTE_RE = /(season pass|on sale|apply|hiring|\$\d|newsletter|subscribe|summer|tubing park|ice skating)/i;
+export function findNote(text) {
+  const lines = text.split("\n").map((l) => l.trim()).filter((l) => l.length >= 30 && l.length <= 500);
+  const hits = lines.filter((l) => NOTE_RE.test(l) && !NOT_NOTE_RE.test(l));
+  if (!hits.length) return null;
+  const note = hits.slice(0, 2).join(" ");
+  return note.length > 260 ? note.slice(0, 257).replace(/\s+\S*$/, "") + "…" : note;
+}
+
 // OnTheSnow pages share one layout for every resort.
 export function parseOnTheSnow(html, todayDate) {
   const text = htmlToText(html);
@@ -288,14 +307,13 @@ export function parseOnTheSnow(html, todayDate) {
   if (out.baseIn == null && (m = /\bBase\s*(?:[\d,]+'\s*)?(\d+)"/i.exec(text))) out.baseIn = Number(m[1]);
   if ((m = /\bSummit\s*(?:[\d,]+'\s*)?(\d+)"/i.exec(text))) out.summitIn = Number(m[1]);
 
-  const surfaceHit = SURFACES.map((s) => [s, text.search(new RegExp(`\\b${s}\\b`, "i"))])
-    .filter(([, i]) => i >= 0)
-    .sort((a, b) => a[1] - b[1])[0];
-  if (surfaceHit) out.surface = surfaceHit[0];
+  const surface = findSurface(text);
+  if (surface) out.surface = surface;
 
   if (/closed for the season/i.test(text)) out.status = "closed";
   else if (out.liftsOpen > 0 || out.runsOpen > 0) out.status = "open";
-  if ((m = /Projected (?:reopening|opening):?\s*([A-Z][a-z]{2} \d{1,2})/i.exec(text))) out.projectedOpening = m[1];
+  if ((m = /Projected reopening:?\s*([A-Z][a-z]{2} \d{1,2})/i.exec(text))) out.projectedOpening = m[1];
+  else if ((m = /([A-Z][a-z]{2} \d{1,2})\s*Projected Opening/i.exec(text))) out.projectedOpening = m[1];
 
   return out;
 }
@@ -305,8 +323,10 @@ export function parseOfficial(html) {
   const text = htmlToText(html);
   const out = { source: "resort site" };
   let m;
-  if ((m = /NUMBER OF LIFTS OPEN\W*(\d+)/i.exec(text))) out.liftsOpen = Number(m[1]);
-  if ((m = /NUMBER OF SLOPES OPEN\W*(\d+)/i.exec(text))) out.runsOpen = Number(m[1]);
+  if ((m = /NUMBER OF\s+LIFTS OPEN\W*(\d+)/i.exec(text))) out.liftsOpen = Number(m[1]);
+  if ((m = /NUMBER OF\s+SLOPES OPEN\W*(\d+)/i.exec(text))) out.runsOpen = Number(m[1]);
+  if ((m = /AVERAGE\s+DEPTH\s+(\d+)"\s*(\d+)"/i.exec(text))) { out.baseIn = Number(m[1]); out.summitIn = Number(m[2]); }
+  if ((m = /SNOWFALL\s+LAST 24 HOURS\s+(\d+(?:\.\d+)?)"/i.exec(text))) out.new24In = Number(m[1]);
   if (out.runsOpen == null && (m = /(\d+)\s*(?:of|\/)\s*(\d+)\s*(?:slopes|trails|runs)\b/i.exec(text))) {
     out.runsOpen = Number(m[1]);
     out.runsTotal = Number(m[2]);
@@ -320,7 +340,14 @@ export function parseOfficial(html) {
     if (m[2]) out.liftsTotal = Number(m[2]);
   }
   if ((m = /(?:base|base depth)\W{0,5}(\d{1,3})\s*(?:"|in\b|inches)/i.exec(text))) out.baseIn = Number(m[1]);
-  if ((m = /SNOWFALL LAST STORM\W*(\d+(?:\.\d+)?)"?\s*\(([\d-]+)\)/i.exec(text))) out.lastStorm = `${m[1]}" on ${m[2]}`;
+  if ((m = /SNOWFALL\s+LAST STORM\W*(\d+(?:\.\d+)?)"?\s*\(([\d-]+)\)/i.exec(text))) out.lastStorm = `${m[1]}" on ${m[2]}`;
+  // only trust a surface printed in a conditions block (Sugar's layout), not marketing copy
+  if ((m = /ANNUAL\s+SNOWFALL\s+\d+"\s+([^\n]{4,60})/i.exec(text))) {
+    const surface = findSurface(m[1]);
+    if (surface) out.surface = surface;
+  }
+  const note = findNote(text);
+  if (note) out.note = note;
   return out;
 }
 
@@ -334,6 +361,8 @@ export function mergeConditions(ots, official, todayDate) {
   else if (hasData(ots)) primary = ots;
 
   const merged = { ...(official || {}), ...(ots || {}), ...(primary || {}) };
+  // the resort's own words win for surface, notes and recent snow
+  for (const k of ["surface", "note", "lastStorm", "new24In"]) if (official && official[k] != null) merged[k] = official[k];
   if (primary && primary === official) {
     // resort sites rarely print a date; they are fetched live, so treat as today
     merged.updated = todayDate;
@@ -341,6 +370,7 @@ export function mergeConditions(ots, official, todayDate) {
   }
   if (ots && ots.status === "closed" && !(hasData(official) && official.runsOpen > 0)) merged.status = "closed";
   if (official && official.runsOpen > 0) merged.status = "open";
+  if (merged.status === "closed") delete merged.surface;
   merged.stale = !!(merged.updated && merged.updated < addDays(todayDate, -3) && merged.status !== "closed");
   merged.found = hasData(primary) || merged.status === "closed";
   return merged;

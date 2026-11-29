@@ -64,6 +64,7 @@
   .stat span { font-size: 11px; color: var(--muted); }
   .links { display: flex; gap: 14px; flex-wrap: wrap; font-size: 14px; margin-top: 6px; }
   a { color: var(--accent); text-decoration: none; font-weight: 600; }
+  .note { font-size: 14px; font-style: italic; margin: 4px 0 6px; }
   .warn { color: var(--fair); font-size: 13px; margin-top: 6px; }
   .days { margin-top: 10px; border-top: 1px solid var(--line); }
   .day { border-bottom: 1px solid var(--line); }
@@ -134,14 +135,14 @@ function render(data) {
   }
 
   // Best day
-  if (data.best && data.best.date >= today) {
+  if (data.best && data.best.date >= today && data.best.score >= 30) {
     const b = data.best;
     html += `<section class="card best"><h2>Best day to go</h2>
       <div class="big">${relDay(b.date)} · ${esc(b.resort)} <span class="chip ${b.label}">${b.label}</span></div>
       <div class="muted small">${b.reasons.map(esc).join(" · ")}</div></section>`;
   } else {
     html += `<section class="card best"><h2>Best day to go</h2><div class="big">Nothing worth the drive yet</div>
-      <div class="muted small">No open resort with a decent day in the next week.</div></section>`;
+      <div class="muted small">No open resort has a decent day in the next week.${data.best && data.best.date >= today ? ` Top pick so far: ${relDay(data.best.date)} at ${esc(data.best.resort)} (score ${data.best.score}).` : ""}</div></section>`;
   }
 
   // Week grid
@@ -176,7 +177,8 @@ function render(data) {
         ${stat(c.baseIn != null ? c.baseIn + '"' : null, "base")}
         ${stat(c.summitIn != null ? c.summitIn + '"' : null, "summit")}
       </div>
-      <div class="muted small">${[c.surface, c.lastStorm ? "last storm " + c.lastStorm : null, c.updated ? `report ${md(c.updated)}` : null, c.source ? "via " + c.source : null].filter(Boolean).map(esc).join(" · ")}</div>
+      ${c.note ? `<div class="note">“${esc(c.note)}”</div>` : ""}
+      <div class="muted small">${[c.surface, c.new24In ? `${c.new24In}" new in 24 hrs` : null, c.lastStorm ? "last storm " + c.lastStorm : null, c.updated ? `report ${md(c.updated)}` : null, c.source ? "via " + c.source : null].filter(Boolean).map(esc).join(" · ")}</div>
       ${c.stale ? `<div class="warn">This report is a few days old. Check the resort's page.</div>` : ""}
       ${c.fromPreviousRun ? `<div class="warn">Couldn't refresh conditions this time. Showing the last good report.</div>` : ""}
       ${!c.found && status === "unknown" ? `<div class="warn">Couldn't read this resort's report. Use the links below.</div>` : ""}
