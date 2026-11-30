@@ -94,12 +94,12 @@ BASE
 40.8&deg;
 HI: 50.7&deg;
 LO: 36.7&deg;
-11/29/26 7:36pm
+11/29/26 7:41pm
 SUMMIT
 36.8&deg;
 HI: 43.6&deg;
 LO: 34.0&deg;
-11/29/26 7:54pm
+11/29/26 7:59pm
 AveryWeather.com
 Weather.com
 NUMBER OF

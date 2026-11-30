@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T01:08:35.290Z",
+  "generatedAt": "2026-11-30T01:11:15.259Z",
   "settings": {
     "snowmakingWetBulbF": 28,
     "snowAlertInches": 2,
@@ -1067,7 +1067,6 @@
         "runsOpen": 5,
         "runsTotal": 18,
         "summitIn": 11,
-        "surface": "Powder",
         "status": "open",
         "projectedOpening": "Nov 18",
         "stale": false,
