@@ -110,7 +110,7 @@ Bike Park Map
 Lodging
 Events
 Summer Hours Pricing
-Comments
+URL
 This field is for validation purposes and should be left unchanged.
 Arrival
 (Required)
@@ -140,7 +140,7 @@ Winter Music Series With Ro-Sham-Bo
 Learn More
 Winter Music Series With The Feisty Dueling Pianos
 Learn More
-Midnight on the Mountain NYE with Eric Wayne Band
+Family New Year’s Eve at Beech Mountain Resort
 Learn More
 More Events
 More Ways
