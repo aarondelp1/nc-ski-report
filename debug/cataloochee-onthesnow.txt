@@ -50,24 +50,24 @@ Full Weather Forecast »
 0"
 Today
 0"
-48°F
-36°F
-Mon
-0"
-44°F
-34°F
+45°F
+33°F
 Tue
 0"
-51°F
-31°F
+50°F
+33°F
 Wed
 0"
-54°F
+55°F
 32°F
 Thu
 0"
-60°F
-39°F
+58°F
+40°F
+Fri
+0"
+55°F
+44°F
 Snow depth
 Base
 4,660'
@@ -75,7 +75,7 @@ Base
 Summit
 5,400'
 11"
-Base depth is at 39% of historical average for this time of year (typical: 15").
+Base depth is at 37% of historical average for this time of year (typical: 16").
 Snow Reporter Comments
 We appreciate your patience while we await the return of snowmaking temps. Anticipated opening day is Friday, November 27th, but subject to change based on weather and snowmaking.
 Lifts & terrain
@@ -95,7 +95,7 @@ SkiGPT
 How are conditions at Cataloochee Ski Area now? Is it worth skiing at Cataloochee Ski Area today?
 Firsthand Report
 All Firsthand Reports »
-4 hours ago
+12 hours ago
 Cover remains thin as the season gets started. Conditions are variable and day to day based on the weather. If they arent able to blow snow this week, be prepared for a few patches of brown snow.
 Resort Overview
 Overview »
@@ -126,10 +126,10 @@ Virginia
 Snowshoe Mountain
 West Virginia
 Related News
-The Greatest Snow on Earth®: Your Complete Guide to Skiing Utah
+Experience Telluride—the Soul of the Mountains
+Jackson Hole–Two Mountains, One Great Resort
+Crested Butte Is a Colorado Ski Trip at Its Best
 16 Resorts, Endless Powder: Discover the Pure Magic of Skiing in Utah
-The Best Après-Ski Bars in America
-The Perfect Family Ski Vacation: Ski Deer Valley, Stay in Heber Valley
 2026/27 Indy Pass Buyer's Guide
 Contact OnTheSnow /
 Advertise

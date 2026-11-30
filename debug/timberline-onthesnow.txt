@@ -53,27 +53,27 @@ Sun
 Forecasted Snow
 Full Weather Forecast »
 5-day forecast
-0.4"
+0.5"
 Today
-0"
-50°F
-32°F
-Mon
-0.3"
-44°F
+0.5"
+45°F
 28°F
 Tue
 0"
-45°F
-28°F
+44°F
+27°F
 Wed
 0"
 49°F
-32°F
+33°F
 Thu
 0"
 53°F
-38°F
+39°F
+Fri
+0"
+53°F
+42°F
 Provide Feedback on the Snow Report
 Powder Alerts for Timberline Mountain
 Get an email the day Timberline Mountain reports 2" or more of new snow.
@@ -88,7 +88,7 @@ Hugo
 Wonderful mid-week conditions with NO crowd.
 Webcams
 See All Cams »
-3 hours ago
+10 hours ago
 Summit Snow Cam
 Resort Overview
 Overview »
@@ -120,9 +120,9 @@ Virginia
 Wintergreen Resort
 Virginia
 Related News
-The Perfect Family Ski Vacation: Ski Deer Valley, Stay in Heber Valley
-The Greatest Snow on Earth®: Your Complete Guide to Skiing Utah
-From North America to Verbier: Make Your Epic Pass Truly Epic
+Mammoth Lakes: A Winter Destination Like No Other
+Discover Obertauern, Austria’s Snowiest Winter Sports Destination
+Enjoy the Best of Both Worlds in Innsbruck, Austria With the SKI Plus CITY Pass
 2026-27 Long-Range Winter Weather Forecast for North America
 Where to Ski Around the World in Summer
 Contact OnTheSnow /

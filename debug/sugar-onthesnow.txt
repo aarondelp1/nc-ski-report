@@ -47,13 +47,9 @@ Sun
 Forecasted Snow
 Full Weather Forecast »
 5-day forecast
-0.2"
+0.1"
 Today
-0"
-46°F
-36°F
-Mon
-0.2"
+0.1"
 45°F
 32°F
 Tue
@@ -63,11 +59,15 @@ Tue
 Wed
 0"
 56°F
-32°F
+31°F
 Thu
 0"
 62°F
-42°F
+43°F
+Fri
+0"
+54°F
+45°F
 Snow depth
 Base
 4,100'
@@ -75,7 +75,7 @@ Base
 Summit
 5,300'
 18"
-Base depth is at 48% of historical average for this time of year (typical: 13").
+Base depth is at 49% of historical average for this time of year (typical: 12").
 Lifts & terrain
 Lifts Open
 1 / 7
@@ -126,9 +126,9 @@ Virginia
 Snowshoe Mountain
 West Virginia
 Related News
-Alpe d'Huez and Les 2 Alpes: The French Resorts to Discover This Winter
-5 Ways To Experience a Montana Winter
+Discover Obertauern, Austria’s Snowiest Winter Sports Destination
 Whistler, British Columbia—More Than a Ski Vacation
+Ski, Explore, and Experience Innsbruck All on One Pass
 What's New for the 2025-26 Ski Season
 Top Ski Town Celebrations for New Year's Eve
 Contact OnTheSnow /
