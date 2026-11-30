@@ -123,9 +123,10 @@ const regionName = (data, id) => (data.regions && data.regions[id]) || (id === "
 const regionsOf = (data) => [...new Set(data.resorts.map((r) => r.region || "nc"))];
 
 function otherBest(data, today) {
-  return Object.entries(data.bestByRegion || {}).filter(([k]) => k !== "nc").map(([k, b]) => {
+  return regionsOf(data).filter((k) => k !== "nc").map((k) => {
+    const b = (data.bestByRegion || {})[k];
     const name = regionName(data, k);
-    return b.date >= today && b.score >= 30
+    return b && b.date >= today && b.score >= 30
       ? `<div class="other-best"><b>${esc(name)}:</b> ${relDay(b.date)} at ${esc(b.resort)} <span class="chip ${b.label}">${b.label}</span></div>`
       : `<div class="other-best"><b>${esc(name)}:</b> nothing worth the drive yet</div>`;
   }).join("");

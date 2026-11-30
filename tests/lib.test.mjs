@@ -117,3 +117,13 @@ test("real pages read correctly", async () => {
   const hatley = parseOfficial(wrap(await txt("hatley-official")));
   assert.match(hatley.note, /Snowmaking is underway/);
 });
+
+test("OnTheSnow ignores surfaces mentioned in ads", () => {
+  const html = "<p>Snow depth</p><p>Base</p><p>4,660'</p><p>6\"</p><p>Lifts Open</p><p>2 / 5</p><p>Powder Alerts</p><p>16 Resorts, Endless Powder: Discover Utah</p>";
+  assert.equal(parseOnTheSnow(html, "2026-11-29").surface, undefined);
+});
+
+test("resort notes skip old seasons", () => {
+  const html = "<p>2024-2025 OPENING DAY SATURDAY, DEC. 14TH! See you on the slopes soon everyone.</p>";
+  assert.equal(parseOfficial(html).note, undefined);
+});

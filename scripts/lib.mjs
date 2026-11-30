@@ -283,7 +283,12 @@ const NOTE_RE = /(snowmaking is|snowmaking in progress|opening day|targeting|thi
 const NOT_NOTE_RE = /(season pass|on sale|apply|hiring|\$\d|newsletter|subscribe|summer|tubing park|ice skating)/i;
 export function findNote(text) {
   const lines = text.split("\n").map((l) => l.trim()).filter((l) => l.length >= 30 && l.length <= 500);
-  const hits = lines.filter((l) => NOTE_RE.test(l) && !NOT_NOTE_RE.test(l));
+  const thisYear = new Date().getFullYear();
+  const stale = (l) => {
+    const years = (l.match(/\b20\d\d\b/g) || []).map(Number);
+    return years.length > 0 && Math.max(...years) < thisYear - (new Date().getMonth() < 6 ? 1 : 0);
+  };
+  const hits = lines.filter((l) => NOTE_RE.test(l) && !NOT_NOTE_RE.test(l) && !stale(l));
   if (!hits.length) return null;
   const note = hits.slice(0, 2).join(" ");
   return note.length > 260 ? note.slice(0, 257).replace(/\s+\S*$/, "") + "…" : note;
@@ -307,7 +312,10 @@ export function parseOnTheSnow(html, todayDate) {
   if (out.baseIn == null && (m = /\bBase\s*(?:[\d,]+'\s*)?(\d+)"/i.exec(text))) out.baseIn = Number(m[1]);
   if ((m = /\bSummit\s*(?:[\d,]+'\s*)?(\d+)"/i.exec(text))) out.summitIn = Number(m[1]);
 
-  const surface = findSurface(text);
+  // surface only from the snow-depth block, not ads or headlines further down
+  const depthStart = Math.max(0, text.search(/Snow depth/i));
+  const depthEndRaw = text.slice(depthStart).search(/Lifts Open|Powder Alerts/);
+  const surface = findSurface(text.slice(depthStart, depthEndRaw < 0 ? depthStart + 600 : depthStart + depthEndRaw));
   if (surface) out.surface = surface;
 
   if (/closed for the season/i.test(text)) out.status = "closed";
