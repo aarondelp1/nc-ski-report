@@ -1,7 +1,7 @@
 // Fetches forecasts and resort conditions, then writes site/data.json.
 // Runs on a schedule in GitHub Actions. Usage: node scripts/update.mjs
 import { readFile, writeFile, mkdir } from "node:fs/promises";
-import { RESORTS, onTheSnowUrl } from "./resorts.mjs";
+import { RESORTS, REGIONS, onTheSnowUrl } from "./resorts.mjs";
 import {
   SETTINGS, localParts, hourlyFromGrid, summarizeDays, scoreDay,
   parseOnTheSnow, parseOfficial, mergeConditions, htmlToText,
@@ -83,7 +83,7 @@ async function main() {
   for (const r of RESORTS) {
     const prev = previous?.resorts?.find((p) => p.id === r.id);
     const entry = {
-      id: r.id, name: r.name, town: r.town, summitFt: r.summitFt,
+      id: r.id, name: r.name, town: r.town, summitFt: r.summitFt, region: r.region,
       drives: r.drives,
       reportUrl: r.reportUrl, onTheSnowUrl: onTheSnowUrl(r.onTheSnow),
       errors: [],
@@ -123,17 +123,19 @@ async function main() {
     }
   }
 
-  // Best upcoming day across all resorts (skip today after 9am, you'd be late)
+  // Best upcoming day in each region (skip today after 9am, you'd be late)
   const startDate = localParts(now).hour >= 9 ? localParts(now + 86400000).date : todayDate;
-  let best = null;
+  const bestByRegion = {};
   for (const r of resorts) {
     for (const d of r.forecast?.days || []) {
       if (d.date < startDate || d.label === "Closed") continue;
-      if (!best || d.score > best.score) best = { resortId: r.id, resort: r.name, date: d.date, score: d.score, label: d.label, reasons: d.reasons };
+      const cur = bestByRegion[r.region];
+      if (!cur || d.score > cur.score) bestByRegion[r.region] = { resortId: r.id, resort: r.name, date: d.date, score: d.score, label: d.label, reasons: d.reasons };
     }
   }
+  const best = bestByRegion.nc || null;
 
-  const data = { generatedAt: new Date(now).toISOString(), settings: SETTINGS, best, snowAlerts, resorts };
+  const data = { generatedAt: new Date(now).toISOString(), settings: SETTINGS, regions: REGIONS, best, bestByRegion, snowAlerts, resorts };
   await mkdir(new URL("../site/", import.meta.url), { recursive: true });
   await writeFile(OUT, JSON.stringify(data, null, 2) + "\n");
   console.log(`wrote site/data.json, best day: ${best ? `${best.resort} ${best.date} (${best.score})` : "none"}`);

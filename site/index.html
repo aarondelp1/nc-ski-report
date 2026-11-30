@@ -44,10 +44,14 @@
   .Go { background: var(--go); } .Good { background: var(--good); } .Fair { background: var(--fair); }
   .Skip { background: var(--skip); } .Closed { background: var(--closed); }
   /* week grid */
-  .grid { display: grid; grid-template-columns: 74px repeat(7, 1fr); gap: 4px; align-items: center; font-size: 12px; }
+  .grid { display: grid; grid-template-columns: 82px repeat(7, 1fr); gap: 4px; align-items: center; font-size: 12px; }
   .grid .h { text-align: center; color: var(--muted); font-weight: 600; line-height: 1.15; }
   .grid .h.we { color: var(--ink); }
-  .grid .name { font-weight: 600; font-size: 12px; line-height: 1.15; }
+  .grid .name { font-weight: 600; font-size: 11.5px; line-height: 1.15; overflow-wrap: anywhere; }
+  .grid .gsec { grid-column: 1 / -1; font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); margin: 8px 0 0; }
+  .grid .gsec:first-of-type { margin-top: 2px; }
+  h2.region { font-size: 20px; margin: 26px 2px 4px; letter-spacing: -0.01em; }
+  .other-best { font-size: 14px; margin-top: 10px; padding-top: 10px; border-top: 1px solid var(--line); }
   .cell { border-radius: 8px; text-align: center; padding: 6px 0 5px; color: #fff; font-weight: 700; cursor: pointer; border: 0; font: inherit; font-weight: 700; }
   .cell .s { display: block; font-size: 10px; font-weight: 600; opacity: .9; }
   .cell.empty { background: transparent; color: var(--muted); cursor: default; }
@@ -114,7 +118,18 @@ const ago = (iso) => {
   const h = Math.round(m / 60);
   return h < 36 ? `${h} hr ago` : `${Math.round(h / 24)} days ago`;
 };
-const short = { sugar: "Sugar", beech: "Beech", appski: "App Ski", hatley: "Hatley" };
+const short = { sugar: "Sugar", beech: "Beech", appski: "App Ski", hatley: "Hatley", cataloochee: "Cataloochee", massanutten: "Massanutten", winterplace: "Winterplace", snowshoe: "Snowshoe", timberline: "Timberline" };
+const regionName = (data, id) => (data.regions && data.regions[id]) || (id === "nc" ? "North Carolina" : "Other states");
+const regionsOf = (data) => [...new Set(data.resorts.map((r) => r.region || "nc"))];
+
+function otherBest(data, today) {
+  return Object.entries(data.bestByRegion || {}).filter(([k]) => k !== "nc").map(([k, b]) => {
+    const name = regionName(data, k);
+    return b.date >= today && b.score >= 30
+      ? `<div class="other-best"><b>${esc(name)}:</b> ${relDay(b.date)} at ${esc(b.resort)} <span class="chip ${b.label}">${b.label}</span></div>`
+      : `<div class="other-best"><b>${esc(name)}:</b> nothing worth the drive yet</div>`;
+  }).join("");
+}
 
 function render(data) {
   $("#updated").innerHTML = `Updated ${ago(data.generatedAt)}<br>${new Date(data.generatedAt).toLocaleString("en-US", { weekday: "short", hour: "numeric", minute: "2-digit" })}`;
@@ -137,10 +152,10 @@ function render(data) {
     const b = data.best;
     html += `<section class="card best"><h2>Best day to go</h2>
       <div class="big">${relDay(b.date)} · ${esc(b.resort)} <span class="chip ${b.label}">${b.label}</span></div>
-      <div class="muted small">${b.reasons.map(esc).join(" · ")}</div></section>`;
+      <div class="muted small">${b.reasons.map(esc).join(" · ")}</div>${otherBest(data, today)}</section>`;
   } else {
     html += `<section class="card best"><h2>Best day to go</h2><div class="big">Nothing worth the drive yet</div>
-      <div class="muted small">No open resort has a decent day in the next week.${data.best && data.best.date >= today ? ` Top pick so far: ${relDay(data.best.date)} at ${esc(data.best.resort)} (score ${data.best.score}).` : ""}</div></section>`;
+      <div class="muted small">No open North Carolina resort has a decent day in the next week.${data.best && data.best.date >= today ? ` Top pick so far: ${relDay(data.best.date)} at ${esc(data.best.resort)} (score ${data.best.score}).` : ""}</div>${otherBest(data, today)}</section>`;
   }
 
   // What the scores mean
@@ -154,7 +169,13 @@ function render(data) {
   if (dates.length) {
     html += `<section class="card"><div class="grid"><div></div>` +
       dates.map((d) => `<div class="h ${isWeekend(d) ? "we" : ""}">${dow(d)}<br>${dayDate(d).getDate()}</div>`).join("");
+    let lastRegion = null;
     for (const r of data.resorts) {
+      const reg = r.region || "nc";
+      if (regionsOf(data).length > 1 && reg !== lastRegion) {
+        html += `<div class="gsec">${esc(regionName(data, reg))}</div>`;
+        lastRegion = reg;
+      }
       html += `<div class="name">${esc(short[r.id] || r.name)}</div>`;
       for (const d of dates) {
         const day = r.forecast?.days?.find((x) => x.date === d);
@@ -167,7 +188,13 @@ function render(data) {
   }
 
   // Resort cards
+  let cardRegion = null;
   for (const r of data.resorts) {
+    const reg = r.region || "nc";
+    if (regionsOf(data).length > 1 && reg !== cardRegion) {
+      html += `<h2 class="region">${esc(regionName(data, reg))}</h2>`;
+      cardRegion = reg;
+    }
     const c = r.conditions || {};
     const status = c.status === "open" ? "open" : c.status === "closed" ? "closed" : "unknown";
     const statusText = status === "open" ? "Open" : status === "closed" ? (c.projectedOpening ? `Opens ~${esc(c.projectedOpening)}` : "Closed") : "Status unknown";
