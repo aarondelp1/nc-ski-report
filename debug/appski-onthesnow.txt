@@ -28,7 +28,7 @@ Trail Map
 Snow Planner
 Lift Tickets
 Snow & Ski Conditions Appalachian Ski Mountain
-Snow Report Last Updated: Nov 29.
+Snow Report Last Updated: Nov 30.
 Before putting on your skis, check the snow conditions at Appalachian Ski Mountain one last time.
 Depth and quality of the snow, date of the last snowfall, today's weather, temperature, wind... all the information you are looking for to have a great day of skiing. Please note Appalachian Ski Mountain snow reports are sourced directly from the ski resort and are only recorded during the official ski season's opening to closing dates.
 Closed
@@ -40,8 +40,6 @@ Historical Data »
 5-day total
 0"
 0"
-Wed
-0"
 Thu
 0"
 Fri
@@ -49,29 +47,31 @@ Fri
 Sat
 0"
 Sun
+0"
+Today
 Forecasted Snow
 Full Weather Forecast »
 5-day forecast
 0"
 Today
 0"
-46°F
-31°F
+45°F
+32°F
 Tue
 0"
-44°F
-31°F
+43°F
+32°F
 Wed
 0"
-53°F
-32°F
+52°F
+34°F
 Thu
 0"
-60°F
-41°F
+57°F
+39°F
 Fri
 0"
-55°F
+54°F
 45°F
 Provide Feedback on the Snow Report
 Powder Alerts for Appalachian Ski Mountain
@@ -113,11 +113,11 @@ Virginia
 Snowshoe Mountain
 West Virginia
 Related News
-Alpe d'Huez and Les 2 Alpes: The French Resorts to Discover This Winter
-Crested Butte Is a Colorado Ski Trip at Its Best
-Park City, Utah—Year-Round Play, the Mountainkind™ Way
-Bucket-List-Worthy Ski Experiences in Oregon
+The Greatest Snow on Earth®: Your Complete Guide to Skiing Utah
+From North America to Verbier: Make Your Epic Pass Truly Epic
 Mammoth Lakes: A Winter Destination Like No Other
+Experience Telluride—the Soul of the Mountains
+Jackson Hole–Two Mountains, One Great Resort
 Contact OnTheSnow /
 Advertise
 Sign Up For Our Newsletter

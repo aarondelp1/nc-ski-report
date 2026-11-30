@@ -110,7 +110,7 @@ Bike Park Map
 Lodging
 Events
 Summer Hours Pricing
-LinkedIn
+Company
 This field is for validation purposes and should be left unchanged.
 Arrival
 (Required)
@@ -132,15 +132,15 @@ Discounts
 Lodging
 Upcoming
 Events
+Teton Gravity Research Film Premiere at Beech Mountain Resort
+Learn More
+S’mores with Santa at Beech Mountain
+Learn More
 Winter Music Series with Gage Saylor The Creekside Boys
 Learn More
 Winter Music Series with Ryder Casey Band
 Learn More
 Winter Music Series With Ro-Sham-Bo
-Learn More
-Winter Music Series With The Feisty Dueling Pianos
-Learn More
-Family New Year’s Eve at Beech Mountain Resort
 Learn More
 More Events
 More Ways
@@ -159,10 +159,8 @@ Tubing
 Learn More
 Opening Day Update
 Weather conditions continue to delay the start of our winter season. We are now tentatively targeting Friday, December 4, for opening day of skiing, snowboarding, and tubing. This date remains weather-dependent. We will resume snowmaking as soon as temperatures allow and continue preparing the mountain for opening. Updates will be shared as conditions permit.
-While we work toward opening day, several resort amenities are available beginning Friday, November 27:
+While we work toward opening day, several resort amenities are open:
 First Chair Coffee Shop: Open daily from 7 a.m. to 3 p.m.
-Beech Mountain Brewing Co.: Open daily from 9 a.m. to 5 p.m.
-Claudia’s Authentic Mexican Food Truck Friday through Sunday 10 a.m. to 5 p.m.
 Beech Mountain Outfitters Gear and Apparel Shop: Open daily from 9 a.m. to 5 p.m.
 Season Pass Office: Open daily from 8 a.m. to 4 p.m.
 We appreciate your patience and understanding as weather conditions guide our opening plans. We look forward to welcoming everyone back to Beech Mountain for the winter season.

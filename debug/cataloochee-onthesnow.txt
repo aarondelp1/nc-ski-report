@@ -28,14 +28,12 @@ Trail Map
 Snow Planner
 Lift Tickets
 Snow & Ski Conditions Cataloochee Ski Area
-Snow Report Last Updated: Nov 29.
-The Cataloochee Ski Area snow report for Nov 29 is a 6" base depth with 2 of 5 lifts open. Please note ski conditions and snowfall at Cataloochee Ski Area are sourced directly from the ski resort and are only recorded during the official ski season's opening to closing dates.
+Snow Report Last Updated: Nov 30.
+The Cataloochee Ski Area snow report for Nov 30 is a 6" base depth with 0 of 5 lifts open. Please note ski conditions and snowfall at Cataloochee Ski Area are sourced directly from the ski resort and are only recorded during the official ski season's opening to closing dates.
 Recent Snowfall
 Historical Data »
 5-day total
 1"
-0"
-Wed
 0"
 Thu
 1"
@@ -44,30 +42,32 @@ Fri
 Sat
 0"
 Sun
+0"
+Today
 Forecasted Snow
 Full Weather Forecast »
 5-day forecast
 0"
 Today
 0"
-45°F
-33°F
+44°F
+34°F
 Tue
 0"
-50°F
-33°F
+47°F
+36°F
 Wed
 0"
-55°F
-32°F
+54°F
+35°F
 Thu
 0"
-58°F
-40°F
+56°F
+39°F
 Fri
 0"
 55°F
-44°F
+43°F
 Snow depth
 Base
 4,660'
@@ -77,14 +77,14 @@ Summit
 11"
 Base depth is at 37% of historical average for this time of year (typical: 16").
 Snow Reporter Comments
-We appreciate your patience while we await the return of snowmaking temps. Anticipated opening day is Friday, November 27th, but subject to change based on weather and snowmaking.
+Will reopen once snowmaking resumes and conditions allow.
 Lifts & terrain
 Lifts Open
-2 / 5
+0 / 5
 Runs Open
-5 / 18
+0 / 18
 Percent open
-28
+0
 %
 Provide Feedback on the Snow Report
 Powder Alerts for Cataloochee Ski Area
@@ -95,7 +95,7 @@ SkiGPT
 How are conditions at Cataloochee Ski Area now? Is it worth skiing at Cataloochee Ski Area today?
 Firsthand Report
 All Firsthand Reports »
-12 hours ago
+1 day ago
 Cover remains thin as the season gets started. Conditions are variable and day to day based on the weather. If they arent able to blow snow this week, be prepared for a few patches of brown snow.
 Resort Overview
 Overview »
@@ -126,9 +126,9 @@ Virginia
 Snowshoe Mountain
 West Virginia
 Related News
+Ski South Tyrol: Where the Alps Meet Italian Dolce Vita
 Experience Telluride—the Soul of the Mountains
-Jackson Hole–Two Mountains, One Great Resort
-Crested Butte Is a Colorado Ski Trip at Its Best
+Ski, Explore, and Experience Innsbruck All on One Pass
 16 Resorts, Endless Powder: Discover the Pure Magic of Skiing in Utah
 2026/27 Indy Pass Buyer's Guide
 Contact OnTheSnow /
