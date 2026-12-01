@@ -29,7 +29,7 @@ Snow Planner
 Lift Tickets
 Ski Vacations
 Snow & Ski Conditions Winterplace Ski Resort
-Snow Report Last Updated: Nov 30.
+Snow Report Last Updated: Dec 01.
 Before putting on your skis, check the snow conditions at Winterplace Ski Resort one last time.
 Depth and quality of the snow, date of the last snowfall, today's weather, temperature, wind... all the information you are looking for to have a great day of skiing. Please note Winterplace Ski Resort snow reports are sourced directly from the ski resort and are only recorded during the official ski season's opening to closing dates.
 Closed
@@ -41,13 +41,13 @@ Historical Data »
 5-day total
 0"
 0"
-Thu
-0"
 Fri
 0"
 Sat
 0"
 Sun
+0"
+Mon
 0"
 Today
 Forecasted Snow
@@ -56,24 +56,24 @@ Full Weather Forecast »
 0"
 Today
 0"
-46°F
-31°F
-Tue
-0"
 47°F
 31°F
 Wed
 0"
-54°F
-33°F
+49°F
+36°F
 Thu
 0"
-59°F
-37°F
+61°F
+38°F
 Fri
 0"
-50°F
-41°F
+48°F
+42°F
+Sat
+0"
+57°F
+46°F
 Provide Feedback on the Snow Report
 Powder Alerts for Winterplace Ski Resort
 Get an email the day Winterplace Ski Resort reports 2" or more of new snow.
@@ -115,10 +115,10 @@ West Virginia
 Hatley Pointe
 North Carolina
 Related News
-Park City, Utah—Year-Round Play, the Mountainkind™ Way
-16 Resorts, Endless Powder: Discover the Pure Magic of Skiing in Utah
-The Best Après-Ski Bars in America
-5 Ways To Experience a Montana Winter
+Jackson Hole–Two Mountains, One Great Resort
+Experience British Columbia: Four Bucket-List-Worthy Ski Adventures
+Crested Butte Is a Colorado Ski Trip at Its Best
+Alpe d'Huez and Les 2 Alpes: The French Resorts to Discover This Winter
 2026/27 Indy Pass Buyer's Guide
 Contact OnTheSnow /
 Advertise

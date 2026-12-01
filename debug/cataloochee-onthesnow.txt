@@ -28,20 +28,20 @@ Trail Map
 Snow Planner
 Lift Tickets
 Snow & Ski Conditions Cataloochee Ski Area
-Snow Report Last Updated: Nov 30.
-The Cataloochee Ski Area snow report for Nov 30 is a 6" base depth with 0 of 5 lifts open. Please note ski conditions and snowfall at Cataloochee Ski Area are sourced directly from the ski resort and are only recorded during the official ski season's opening to closing dates.
+Snow Report Last Updated: Dec 01.
+The Cataloochee Ski Area snow report for Dec 01 is a 6" base depth with 0 of 5 lifts open. Please note ski conditions and snowfall at Cataloochee Ski Area are sourced directly from the ski resort and are only recorded during the official ski season's opening to closing dates.
 Recent Snowfall
 Historical Data »
 5-day total
 1"
-0"
-Thu
 1"
 Fri
 0"
 Sat
 0"
 Sun
+0"
+Mon
 0"
 Today
 Forecasted Snow
@@ -50,24 +50,24 @@ Full Weather Forecast »
 0"
 Today
 0"
-44°F
-34°F
-Tue
-0"
-47°F
+48°F
 36°F
 Wed
 0"
-54°F
-35°F
+53°F
+38°F
 Thu
 0"
-56°F
+58°F
 39°F
 Fri
 0"
-55°F
+51°F
 43°F
+Sat
+0"
+59°F
+46°F
 Snow depth
 Base
 4,660'
@@ -75,7 +75,7 @@ Base
 Summit
 5,400'
 11"
-Base depth is at 37% of historical average for this time of year (typical: 16").
+Base depth is at 38% of historical average for this time of year (typical: 16").
 Snow Reporter Comments
 Will reopen once snowmaking resumes and conditions allow.
 Lifts & terrain
@@ -126,10 +126,10 @@ Virginia
 Snowshoe Mountain
 West Virginia
 Related News
-Ski South Tyrol: Where the Alps Meet Italian Dolce Vita
-Experience Telluride—the Soul of the Mountains
 Ski, Explore, and Experience Innsbruck All on One Pass
-16 Resorts, Endless Powder: Discover the Pure Magic of Skiing in Utah
+Discover Obertauern, Austria’s Snowiest Winter Sports Destination
+Park City, Utah—Year-Round Play, the Mountainkind™ Way
+The Greatest Snow on Earth®: Your Complete Guide to Skiing Utah
 2026/27 Indy Pass Buyer's Guide
 Contact OnTheSnow /
 Advertise
