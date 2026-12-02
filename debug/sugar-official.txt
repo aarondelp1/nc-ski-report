@@ -48,18 +48,6 @@ Buy Skating Tickets
 Snowshoeing
 Sports Shop
 Village Ski Shuttle
-Summer Activities
-Summer Season Pass
-Summit Express Chairlift Rides and Bike Park
-Reload Tickets
-Food Truck Festival
-Summer Music Series
-4th of July Fireworks
-Summit Crawl
-Teen Tween Gravity Mountain Bike Camp
-Oktoberfest
-Weddings Events
-Sports Shop
 About Sugar
 Mountain Info
 Lodging
@@ -83,6 +71,18 @@ Media Room
 Sugar Mountain Ski Team
 Skiing History
 Privacy Policy
+Summer Activities
+Summer Season Pass
+Summit Express Chairlift Rides and Bike Park
+Reload Tickets
+Food Truck Festival
+Summer Music Series
+4th of July Fireworks
+Summit Crawl
+Teen Tween Gravity Mountain Bike Camp
+Oktoberfest
+Weddings Events
+Sports Shop
 Current Conditions
 Preseason Ski Clinic
 Details
@@ -91,15 +91,15 @@ Details
 Ice Skating is Open!
 Details
 BASE
-47.1&deg;
-HI: 47.1&deg;
-LO: 30.5&deg;
-12/1/26 10:36am
+44.9&deg;
+HI: 44.9&deg;
+LO: 33.9&deg;
+12/2/26 9:36am
 SUMMIT
-40.6&deg;
-HI: 41.3&deg;
-LO: 32.0&deg;
-12/1/26 10:54am
+38.4&deg;
+HI: 45.2&deg;
+LO: 34.7&deg;
+12/2/26 9:54am
 AveryWeather.com
 Weather.com
 NUMBER OF
@@ -117,7 +117,7 @@ SNOWFALL
 The slopes are temporarily closed and will reopen as soon as weather and conditions allow. Please continue to check back periodically.
 Ice skating is open with sessions at 10am, 12pm, 2pm, 4pm, 6pm.
 The Tubing Park will open as soon as temperatures and conditions allow.
-Tuesday, December 1, 2026 10:28am
+Wednesday, December 2, 2026 8:28am
 Sugar Mountain Resort, Inc.
 1009 Sugar Mountain Drive
 Sugar Mountain, NC 28604
@@ -136,7 +136,7 @@ Live: Classic Highway
 at 15:00PM, Saturday 12 December 2026
 See What's Open ~ Sugar Mountain Slopes and Lifts
 Day Session Report
-Last Updated: Tuesday, December 1, 2026 8:26am
+Last Updated: Wednesday, December 2, 2026 8:27am
 Lifts
 Summit Express
 Easy Street Express
