@@ -28,20 +28,20 @@ Trail Map
 Snow Planner
 Lift Tickets
 Snow & Ski Conditions Cataloochee Ski Area
-Snow Report Last Updated: Dec 02.
-The Cataloochee Ski Area snow report for Dec 02 is a 6" base depth with 0 of 5 lifts open. Please note ski conditions and snowfall at Cataloochee Ski Area are sourced directly from the ski resort and are only recorded during the official ski season's opening to closing dates.
+Snow Report Last Updated: Dec 03.
+The Cataloochee Ski Area snow report for Dec 03 is a 6" base depth with 0 of 5 lifts open. Please note ski conditions and snowfall at Cataloochee Ski Area are sourced directly from the ski resort and are only recorded during the official ski season's opening to closing dates.
 Recent Snowfall
 Historical Data »
 5-day total
 0"
-0"
-Sat
 0"
 Sun
 0"
 Mon
 0"
 Tue
+0"
+Wed
 0"
 Today
 Forecasted Snow
@@ -50,24 +50,24 @@ Full Weather Forecast »
 0"
 Today
 0"
-54°F
-38°F
-Thu
-0"
-57°F
-44°F
+58°F
+43°F
 Fri
 0"
-51°F
-43°F
+56°F
+45°F
 Sat
 0"
 58°F
 49°F
 Sun
 0"
-58°F
-47°F
+59°F
+48°F
+Mon
+0"
+56°F
+46°F
 Snow depth
 Base
 4,660'
@@ -75,7 +75,7 @@ Base
 Summit
 5,400'
 11"
-Base depth is at 41% of historical average for this time of year (typical: 15").
+Base depth is at 37% of historical average for this time of year (typical: 16").
 Snow Reporter Comments
 Will reopen once snowmaking resumes and conditions allow.
 Lifts & terrain
@@ -95,7 +95,7 @@ SkiGPT
 How are conditions at Cataloochee Ski Area now? Is it worth skiing at Cataloochee Ski Area today?
 Firsthand Report
 All Firsthand Reports »
-2 days ago
+3 days ago
 Cover remains thin as the season gets started. Conditions are variable and day to day based on the weather. If they arent able to blow snow this week, be prepared for a few patches of brown snow.
 Resort Overview
 Overview »
@@ -126,10 +126,10 @@ Virginia
 Snowshoe Mountain
 West Virginia
 Related News
-The Best Après-Ski Bars in America
-Ski, Explore, and Experience Innsbruck All on One Pass
+The Greatest Snow on Earth®: Your Complete Guide to Skiing Utah
+Experience British Columbia: Four Bucket-List-Worthy Ski Adventures
+Lake Placid: Where a Perfect Ski Getaway is Guaranteed, El Niño or Not
 Whistler, British Columbia—More Than a Ski Vacation
-Enjoy the Best of Both Worlds in Innsbruck, Austria With the SKI Plus CITY Pass
 2026/27 Indy Pass Buyer's Guide
 Contact OnTheSnow /
 Advertise

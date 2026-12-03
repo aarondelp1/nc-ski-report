@@ -28,7 +28,7 @@ Trail Map
 Snow Planner
 Lift Tickets
 Snow & Ski Conditions Massanutten
-Snow Report Last Updated: Dec 02.
+Snow Report Last Updated: Dec 03.
 Before putting on your skis, check the snow conditions at Massanutten one last time.
 Depth and quality of the snow, date of the last snowfall, today's weather, temperature, wind... all the information you are looking for to have a great day of skiing. Please note Massanutten snow reports are sourced directly from the ski resort and are only recorded during the official ski season's opening to closing dates.
 Closed
@@ -40,13 +40,13 @@ Historical Data »
 5-day total
 0"
 0"
-Sat
-0"
 Sun
 0"
 Mon
 0"
 Tue
+0"
+Wed
 0"
 Today
 Forecasted Snow
@@ -55,24 +55,24 @@ Full Weather Forecast »
 0"
 Today
 0"
-52°F
-31°F
-Thu
-0"
 59°F
-41°F
+39°F
 Fri
 0"
-56°F
-44°F
+57°F
+49°F
 Sat
 0"
 67°F
-50°F
+52°F
 Sun
 0"
-62°F
+58°F
 51°F
+Mon
+0"
+59°F
+39°F
 Provide Feedback on the Snow Report
 Powder Alerts for Massanutten
 Get an email the day Massanutten reports 2" or more of new snow.
@@ -87,7 +87,7 @@ Ryan from Virginia
 2/24/26. Snow coverage was good on all trails. Slick hard pack underneath some soft man made snow they blew last 24 hours. Long range forecast not looking good for Mid Atlantic, so get it while you can. Only a few weeks left, then 8 months of waiting for ski season to show back up again!
 Webcams
 See All Cams »
-3 minutes ago
+15 minutes ago
 Cloud Camera
 Resort Overview
 Overview »
@@ -120,10 +120,10 @@ Pennsylvania
 Seven Springs
 Pennsylvania
 Related News
-Crested Butte Is a Colorado Ski Trip at Its Best
-Ski South Tyrol: Where the Alps Meet Italian Dolce Vita
-Lake Placid: Where a Perfect Ski Getaway is Guaranteed, El Niño or Not
-Whistler, British Columbia—More Than a Ski Vacation
+Mammoth Lakes: A Winter Destination Like No Other
+5 Ways To Experience a Montana Winter
+Enjoy the Best of Both Worlds in Innsbruck, Austria With the SKI Plus CITY Pass
+Park City, Utah—Year-Round Play, the Mountainkind™ Way
 2026/27 Indy Pass Buyer's Guide
 Contact OnTheSnow /
 Advertise
