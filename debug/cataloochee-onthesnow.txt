@@ -28,14 +28,12 @@ Trail Map
 Snow Planner
 Lift Tickets
 Snow & Ski Conditions Cataloochee Ski Area
-Snow Report Last Updated: Dec 03.
-The Cataloochee Ski Area snow report for Dec 03 is a 6" base depth with 0 of 5 lifts open. Please note ski conditions and snowfall at Cataloochee Ski Area are sourced directly from the ski resort and are only recorded during the official ski season's opening to closing dates.
+Snow Report Last Updated: Dec 04.
+The Cataloochee Ski Area snow report for Dec 04 is a 6" base depth with 0 of 5 lifts open. Please note ski conditions and snowfall at Cataloochee Ski Area are sourced directly from the ski resort and are only recorded during the official ski season's opening to closing dates.
 Recent Snowfall
 Historical Data »
 5-day total
 0"
-0"
-Sun
 0"
 Mon
 0"
@@ -44,6 +42,8 @@ Tue
 Wed
 0"
 Thu
+0"
+Today
 Forecasted Snow
 Full Weather Forecast »
 5-day forecast
@@ -54,20 +54,20 @@ Today
 45°F
 Sat
 0"
-58°F
+56°F
 47°F
 Sun
 0"
-57°F
-48°F
+56°F
+46°F
 Mon
 0"
 58°F
-42°F
+41°F
 Tue
 0"
-53°F
-38°F
+52°F
+36°F
 Snow depth
 Base
 4,660'
@@ -95,7 +95,7 @@ SkiGPT
 How are conditions at Cataloochee Ski Area now? Is it worth skiing at Cataloochee Ski Area today?
 Firsthand Report
 All Firsthand Reports »
-4 days ago
+5 days ago
 Cover remains thin as the season gets started. Conditions are variable and day to day based on the weather. If they arent able to blow snow this week, be prepared for a few patches of brown snow.
 Resort Overview
 Overview »
@@ -126,9 +126,9 @@ Virginia
 Snowshoe Mountain
 West Virginia
 Related News
-You came for the game, Stay for The Greatest Snow on Earth®
-Discover Obertauern, Austria’s Snowiest Winter Sports Destination
-Ski South Tyrol: Where the Alps Meet Italian Dolce Vita
+Jackson Hole–Two Mountains, One Great Resort
+Experience Telluride—the Soul of the Mountains
+The Best Après-Ski Bars in America
 The Perfect Family Ski Vacation: Ski Deer Valley, Stay in Heber Valley
 2026/27 Indy Pass Buyer's Guide
 Contact OnTheSnow /
