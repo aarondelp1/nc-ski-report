@@ -48,27 +48,27 @@ Fri
 Forecasted Snow
 Full Weather Forecast »
 5-day forecast
-0"
+0.1"
 Today
 0"
 55°F
-43°F
-Sat
-0"
-56°F
-49°F
+47°F
 Sun
 0"
 57°F
-49°F
+46°F
 Mon
 0"
 57°F
-42°F
+47°F
 Tue
 0"
-50°F
-36°F
+51°F
+37°F
+Wed
+0.1"
+44°F
+32°F
 Lifts & terrain
 Lifts Open
 0 / 7
@@ -119,10 +119,10 @@ Virginia
 Snowshoe Mountain
 West Virginia
 Related News
+5 Ways To Experience a Montana Winter
+Experience Telluride—the Soul of the Mountains
 Jackson Hole–Two Mountains, One Great Resort
 16 Resorts, Endless Powder: Discover the Pure Magic of Skiing in Utah
-The Perfect Family Ski Vacation: Ski Deer Valley, Stay in Heber Valley
-Mammoth Lakes: A Winter Destination Like No Other
 What's New for the 2025-26 Ski Season
 Contact OnTheSnow /
 Advertise
