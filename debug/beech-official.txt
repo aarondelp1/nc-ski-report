@@ -117,7 +117,7 @@ Bike Park Map
 Lodging
 Events
 Summer Hours Pricing
-Instagram
+X/Twitter
 This field is for validation purposes and should be left unchanged.
 Arrival
 (Required)
@@ -139,8 +139,6 @@ Discounts
 Lodging
 Upcoming
 Events
-S’mores with Santa at Beech Mountain
-Learn More
 Santa Is Coming to First Chair Coffee Shop | December 12
 Learn More
 Winter Music Series with Gage Saylor The Creekside Boys
@@ -148,6 +146,8 @@ Learn More
 Winter Music Series with Ryder Casey Band
 Learn More
 Santa At The Lodge | Beech Mountain Resort
+Learn More
+Winter Music Series With Ro-Sham-Bo
 Learn More
 More Events
 More Ways
