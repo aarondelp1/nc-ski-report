@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T20:31:06.073Z",
+  "generatedAt": "2026-12-05T20:59:11.882Z",
   "settings": {
     "snowmakingWetBulbF": 28,
     "snowAlertInches": 2,
@@ -463,7 +463,7 @@
       "onTheSnowUrl": "https://www.onthesnow.com/north-carolina/appalachian-ski-mtn/skireport",
       "errors": [],
       "forecast": {
-        "updated": "2026-12-05T18:30:41+00:00",
+        "updated": "2026-12-05T20:30:48+00:00",
         "days": [
           {
             "date": "2026-12-05",
@@ -471,7 +471,7 @@
             "snowDuringSkiIn": 0,
             "freshIn": 0,
             "hiF": 62,
-            "loF": 55,
+            "loF": null,
             "snowmakingHrs": 0,
             "snowmakingHrs3Nights": 0,
             "rainHours": 0,
@@ -1054,7 +1054,6 @@
       },
       "conditions": {
         "source": "OnTheSnow",
-        "note": "As we head into week two, our goal is to continue operating as scheduled if conditions allow. Mother Nature can be cheeky this time of year so, as always, keep an eye on our social channels and website for the latest operational updates as we approach the…",
         "updated": "2026-12-05",
         "baseIn": 6,
         "liftsOpen": 0,
@@ -1079,7 +1078,7 @@
       "onTheSnowUrl": "https://www.onthesnow.com/virginia/massanutten/skireport",
       "errors": [],
       "forecast": {
-        "updated": "2026-12-05T18:23:02+00:00",
+        "updated": "2026-12-05T20:52:34+00:00",
         "days": [
           {
             "date": "2026-12-05",
@@ -1087,7 +1086,7 @@
             "snowDuringSkiIn": 0,
             "freshIn": 0,
             "hiF": 65,
-            "loF": 55,
+            "loF": null,
             "snowmakingHrs": 0,
             "snowmakingHrs3Nights": 0,
             "rainHours": 0,
@@ -1283,7 +1282,7 @@
       "onTheSnowUrl": "https://www.onthesnow.com/west-virginia/winterplace-ski-resort/skireport",
       "errors": [],
       "forecast": {
-        "updated": "2026-12-05T18:30:41+00:00",
+        "updated": "2026-12-05T20:30:48+00:00",
         "days": [
           {
             "date": "2026-12-05",
@@ -1291,7 +1290,7 @@
             "snowDuringSkiIn": 0,
             "freshIn": 0,
             "hiF": 59,
-            "loF": 55,
+            "loF": null,
             "snowmakingHrs": 0,
             "snowmakingHrs3Nights": 0,
             "rainHours": 0,
