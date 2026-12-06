@@ -32,7 +32,7 @@ Lift Tickets
 Lift Access
 Ski Vacations
 Snow & Ski Conditions Snowshoe Mountain
-Snow Report Last Updated: Dec 05.
+Snow Report Last Updated: Dec 06.
 Before putting on your skis, check the snow conditions at Snowshoe Mountain one last time.
 Depth and quality of the snow, date of the last snowfall, today's weather, temperature, wind... all the information you are looking for to have a great day of skiing. Please note Snowshoe Mountain snow reports are sourced directly from the ski resort and are only recorded during the official ski season's opening to closing dates.
 Closed
@@ -44,8 +44,6 @@ Historical Data »
 5-day total
 0"
 0"
-Tue
-0"
 Wed
 0"
 Thu
@@ -53,30 +51,32 @@ Thu
 Fri
 0"
 Sat
+0"
+Today
 Forecasted Snow
 Full Weather Forecast »
 5-day forecast
-3"
+1"
 Today
 0"
-48°F
-46°F
-Mon
-0.1"
 50°F
+44°F
+Mon
+0.6"
+51°F
 24°F
 Tue
 0"
-45°F
-24°F
+46°F
+25°F
 Wed
 0"
-42°F
+41°F
 27°F
 Thu
-2"
-35°F
-26°F
+0.6"
+34°F
+28°F
 Provide Feedback on the Snow Report
 Powder Alerts for Snowshoe Mountain
 Get an email the day Snowshoe Mountain reports 2" or more of new snow.
@@ -120,9 +120,9 @@ Maryland
 Seven Springs
 Pennsylvania
 Related News
-Alpe d'Huez and Les 2 Alpes: The French Resorts to Discover This Winter
-Jackson Hole–Two Mountains, One Great Resort
-Lake Placid: Where a Perfect Ski Getaway is Guaranteed, El Niño or Not
+You came for the game, Stay for The Greatest Snow on Earth®
+Experience Telluride—the Soul of the Mountains
+Sun Valley Resort: America’s Original Destination Ski Resort
 Ski Pass Comparison: Ikon Pass vs. Epic Pass
 12 of the Best Mountain Biking Trails in America
 Contact OnTheSnow /
