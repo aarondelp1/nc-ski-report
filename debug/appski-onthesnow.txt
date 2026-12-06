@@ -52,27 +52,27 @@ Sat
 Forecasted Snow
 Full Weather Forecast »
 5-day forecast
-0"
+0.1"
 Today
 0"
-59°F
-47°F
-Sun
-0"
 55°F
-46°F
+44°F
 Mon
 0"
 55°F
-39°F
+29°F
 Tue
 0"
-47°F
-35°F
+46°F
+31°F
 Wed
 0"
-45°F
-38°F
+46°F
+35°F
+Thu
+0.1"
+42°F
+31°F
 Provide Feedback on the Snow Report
 Powder Alerts for Appalachian Ski Mountain
 Get an email the day Appalachian Ski Mountain reports 2" or more of new snow.
@@ -113,11 +113,11 @@ Virginia
 Snowshoe Mountain
 West Virginia
 Related News
-Sun Valley Resort: America’s Original Destination Ski Resort
-Alpe d'Huez and Les 2 Alpes: The French Resorts to Discover This Winter
-Experience Telluride—the Soul of the Mountains
-The Best Après-Ski Bars in America
-Park City, Utah—Year-Round Play, the Mountainkind™ Way
+16 Resorts, Endless Powder: Discover the Pure Magic of Skiing in Utah
+The Greatest Snow on Earth®: Your Complete Guide to Skiing Utah
+Experience British Columbia: Four Bucket-List-Worthy Ski Adventures
+Bucket-List-Worthy Ski Experiences in Oregon
+Whistler, British Columbia—More Than a Ski Vacation
 Contact OnTheSnow /
 Advertise
 Sign Up For Our Newsletter

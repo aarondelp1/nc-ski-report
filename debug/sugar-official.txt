@@ -91,15 +91,15 @@ Details
 Ice Skating is Open!
 Details
 BASE
-48.5&deg;
-HI: 59.0&deg;
-LO: 48.4&deg;
-12/5/26 8:51pm
+55.2&deg;
+HI: 55.3&deg;
+LO: 47.3&deg;
+12/6/26 6:27am
 SUMMIT
-49.3&deg;
-HI: 53.6&deg;
-LO: 48.5&deg;
-12/5/26 9:09pm
+49.9&deg;
+HI: 51.4&deg;
+LO: 48.8&deg;
+12/6/26 6:44am
 AveryWeather.com
 Weather.com
 NUMBER OF

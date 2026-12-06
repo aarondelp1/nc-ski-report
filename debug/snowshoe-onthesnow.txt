@@ -56,27 +56,27 @@ Sat
 Forecasted Snow
 Full Weather Forecast »
 5-day forecast
-0"
+3"
 Today
 0"
-53°F
 48°F
-Sun
-0"
-49°F
 46°F
 Mon
-0"
-51°F
-26°F
+0.1"
+50°F
+24°F
 Tue
 0"
-44°F
-26°F
+45°F
+24°F
 Wed
 0"
-40°F
-25°F
+42°F
+27°F
+Thu
+2"
+35°F
+26°F
 Provide Feedback on the Snow Report
 Powder Alerts for Snowshoe Mountain
 Get an email the day Snowshoe Mountain reports 2" or more of new snow.
@@ -120,9 +120,9 @@ Maryland
 Seven Springs
 Pennsylvania
 Related News
-You came for the game, Stay for The Greatest Snow on Earth®
-5 Ways To Experience a Montana Winter
-Park City, Utah—Year-Round Play, the Mountainkind™ Way
+Alpe d'Huez and Les 2 Alpes: The French Resorts to Discover This Winter
+Jackson Hole–Two Mountains, One Great Resort
+Lake Placid: Where a Perfect Ski Getaway is Guaranteed, El Niño or Not
 Ski Pass Comparison: Ikon Pass vs. Epic Pass
 12 of the Best Mountain Biking Trails in America
 Contact OnTheSnow /

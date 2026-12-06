@@ -52,27 +52,27 @@ Sat
 Forecasted Snow
 Full Weather Forecast »
 5-day forecast
-0"
+0.3"
 Today
 0"
-57°F
-49°F
-Sun
-0"
-57°F
-48°F
+56°F
+46°F
 Mon
 0"
-57°F
-38°F
+55°F
+29°F
 Tue
 0"
-51°F
-38°F
+50°F
+32°F
 Wed
 0"
-45°F
-37°F
+47°F
+35°F
+Thu
+0.3"
+39°F
+30°F
 Provide Feedback on the Snow Report
 Powder Alerts for Hatley Pointe
 Get an email the day Hatley Pointe reports 2" or more of new snow.
@@ -113,11 +113,11 @@ Virginia
 Snowshoe Mountain
 West Virginia
 Related News
-Ski South Tyrol: Where the Alps Meet Italian Dolce Vita
-Experience British Columbia: Four Bucket-List-Worthy Ski Adventures
+The Perfect Family Ski Vacation: Ski Deer Valley, Stay in Heber Valley
+Lake Placid: Where a Perfect Ski Getaway is Guaranteed, El Niño or Not
+Ski, Explore, and Experience Innsbruck All on One Pass
+Bucket-List-Worthy Ski Experiences in Oregon
 The Greatest Snow on Earth®: Your Complete Guide to Skiing Utah
-Discover Obertauern, Austria’s Snowiest Winter Sports Destination
-You came for the game, Stay for The Greatest Snow on Earth®
 Contact OnTheSnow /
 Advertise
 Sign Up For Our Newsletter
