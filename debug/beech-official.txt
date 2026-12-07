@@ -117,7 +117,7 @@ Bike Park Map
 Lodging
 Events
 Summer Hours Pricing
-Company
+Name
 This field is for validation purposes and should be left unchanged.
 Arrival
 (Required)
@@ -165,7 +165,12 @@ Learn More
 Tubing
 Learn More
 Opening Day Update
-While we had hoped to begin winter operations this weekend, weather and snowmaking conditions have delayed our opening. Our team is closely monitoring the weather and making snow whenever conditions allow. We are evaluating conditions daily and working to open for skiing, snowboarding and tubing as quickly as possible.
+We are actively monitoring the weather and making snow whenever conditions allow. Colder temperatures are expected later this week, and our team is ready to take advantage of those snowmaking opportunities.
+Our opening date remains weather dependent. We will continue to assess conditions and share updates daily as we work to open for skiing, snowboarding and tubing as soon as possible.
+Open Daily
+Beech Mountain Outfitters | 9 a.m. to 5 p.m.
+Guest Services for season pass pickup | 8 a.m. to 4 p.m.
+First Chair Coffee Shop | 7 a.m. to 3 p.m.
 Tickets purchased for dates we are unable to operate will be automatically refunded.
 Please read the full update by clicking the Learn More button below.
 Learn More
