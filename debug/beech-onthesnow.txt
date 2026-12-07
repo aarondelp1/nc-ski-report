@@ -48,7 +48,7 @@ Fri
 0"
 Sat
 0"
-Today
+Sun
 Forecasted Snow
 Full Weather Forecast »
 5-day forecast
@@ -59,15 +59,15 @@ Today
 44°F
 Mon
 0"
-53°F
-29°F
+54°F
+30°F
 Tue
 0"
-45°F
-30°F
+47°F
+31°F
 Wed
 0"
-43°F
+44°F
 32°F
 Thu
 0.3"
@@ -117,10 +117,10 @@ Snowshoe Mountain
 West Virginia
 Related News
 Sun Valley Resort: America’s Original Destination Ski Resort
-Experience Telluride—the Soul of the Mountains
-From North America to Verbier: Make Your Epic Pass Truly Epic
 The Greatest Snow on Earth®: Your Complete Guide to Skiing Utah
-The Best Après-Ski Bars in America
+From North America to Verbier: Make Your Epic Pass Truly Epic
+Experience British Columbia: Four Bucket-List-Worthy Ski Adventures
+Jackson Hole–Two Mountains, One Great Resort
 Contact OnTheSnow /
 Advertise
 Sign Up For Our Newsletter

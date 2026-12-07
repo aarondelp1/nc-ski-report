@@ -49,29 +49,29 @@ Fri
 0"
 Sat
 0"
-Today
+Sun
 Forecasted Snow
 Full Weather Forecast »
 5-day forecast
-0.1"
+0.2"
 Today
 0"
 56°F
 47°F
 Mon
 0"
-55°F
-27°F
+56°F
+28°F
 Tue
 0"
 49°F
 27°F
 Wed
 0"
-44°F
-32°F
+45°F
+31°F
 Thu
-0.1"
+0.2"
 40°F
 33°F
 Provide Feedback on the Snow Report
@@ -115,10 +115,10 @@ West Virginia
 Hatley Pointe
 North Carolina
 Related News
-Experience Telluride—the Soul of the Mountains
 Ski South Tyrol: Where the Alps Meet Italian Dolce Vita
-From North America to Verbier: Make Your Epic Pass Truly Epic
+Alpe d'Huez and Les 2 Alpes: The French Resorts to Discover This Winter
 The Best Après-Ski Bars in America
+Sun Valley Resort: America’s Original Destination Ski Resort
 2026/27 Indy Pass Buyer's Guide
 Contact OnTheSnow /
 Advertise
