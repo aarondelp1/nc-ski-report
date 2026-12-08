@@ -32,19 +32,17 @@ Lift Tickets
 Lift Access
 Ski Vacations
 Snow & Ski Conditions Snowshoe Mountain
-Snow Report Last Updated: Dec 07.
+Snow Report Last Updated: Dec 08.
 Before putting on your skis, check the snow conditions at Snowshoe Mountain one last time.
 Depth and quality of the snow, date of the last snowfall, today's weather, temperature, wind... all the information you are looking for to have a great day of skiing. Please note Snowshoe Mountain snow reports are sourced directly from the ski resort and are only recorded during the official ski season's opening to closing dates.
 Closed
 ·
 Snowshoe Mountain is closed for the season.
-Projected reopening: Dec 11.
+Projected reopening: Dec 13.
 Recent Snowfall
 Historical Data »
 5-day total
 0"
-0"
-Thu
 0"
 Fri
 0"
@@ -53,30 +51,36 @@ Sat
 Sun
 0"
 Mon
+0"
+Today
 Forecasted Snow
 Full Weather Forecast »
 5-day forecast
-2"
+3"
 Today
-0.1"
-53°F
-28°F
-Tue
 0"
-44°F
-29°F
+43°F
+28°F
 Wed
 0"
 42°F
-31°F
+33°F
 Thu
-0.3"
-37°F
+0.1"
+38°F
 29°F
 Fri
-1"
-31°F
+3"
+30°F
 22°F
+Sat
+0"
+39°F
+15°F
+Snow Reporter Comments
+OPERATIONAL UPDATE 12/8/26: We’ve got one of those "good news, bad news" updates for you this morning. The good news is that the weather is finally starting to trend colder and more promising snowmaking conditions are starting to creep into the forecast, particularly next week. The bad news is that we will not be able to open this weekend as hoped. The recent rain depleted our base significantly and while we will be able to do some overnight snowmaking this week, it won’t be enough to get us up and running by Friday. The Winter Brewfest slated for this Saturday is also cancelled.
+Rather than set a new target date, we will simply be opening as soon as we’re possibly able to do so. Check back with us near the end of the week for another update. If you have Snowshoe lodging or ticket reservations for any dates through this Sunday, our reservations team will be reaching out to you directly soon. We do expect longer than usual wait times on the phones so please sit tight and we’ll be contacting you in the order of your reservations.
+We’ve seen seasons like this before, and that’s why we remain optimistic. Strong El Niño winters in our neck of the woods are often backloaded, with a late start followed by some incredible snow totals in the peak and late season. Thank you for bearing with us, and stay tuned for updates!
 Provide Feedback on the Snow Report
 Powder Alerts for Snowshoe Mountain
 Get an email the day Snowshoe Mountain reports 2" or more of new snow.
@@ -91,7 +95,7 @@ DM
 It is purely awesome !!
 Resort Overview
 Overview »
-Dec 11
+Dec 13
 Projected Opening
 Mar 21
 Projected Closing
@@ -120,9 +124,9 @@ Maryland
 Seven Springs
 Pennsylvania
 Related News
-Park City, Utah—Year-Round Play, the Mountainkind™ Way
-The Perfect Family Ski Vacation: Ski Deer Valley, Stay in Heber Valley
 Ski, Explore, and Experience Innsbruck All on One Pass
+5 Ways To Experience a Montana Winter
+Discover Obertauern, Austria’s Snowiest Winter Sports Destination
 Ski Pass Comparison: Ikon Pass vs. Epic Pass
 12 of the Best Mountain Biking Trails in America
 Contact OnTheSnow /
