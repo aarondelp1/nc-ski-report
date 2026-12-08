@@ -28,18 +28,12 @@ Trail Map
 Snow Planner
 Lift Tickets
 Snow & Ski Conditions Cataloochee Ski Area
-Snow Report Last Updated: Dec 06.
-The Cataloochee Ski Area snow report for Dec 06 is a 6" base depth with 0 of 5 lifts open. Please note ski conditions and snowfall at Cataloochee Ski Area are sourced directly from the ski resort and are only recorded during the official ski season's opening to closing dates.
-Closed
-·
-Cataloochee Ski Area is closed for the season.
-Projected reopening: Nov 18.
+Snow Report Last Updated: Dec 07.
+The Cataloochee Ski Area snow report for Dec 07 is a 6" base depth with 0 of 5 lifts open. Please note ski conditions and snowfall at Cataloochee Ski Area are sourced directly from the ski resort and are only recorded during the official ski season's opening to closing dates.
 Recent Snowfall
 Historical Data »
 5-day total
 0"
-0"
-Wed
 0"
 Thu
 0"
@@ -48,32 +42,50 @@ Fri
 Sat
 0"
 Sun
+0"
+Mon
 Forecasted Snow
 Full Weather Forecast »
 5-day forecast
-0.7"
+1"
 Today
 0"
 56°F
 34°F
 Tue
 0"
-47°F
-35°F
+48°F
+36°F
 Wed
 0"
-41°F
-34°F
-Thu
-0.2"
 43°F
-31°F
-Fri
+36°F
+Thu
 0.4"
-34°F
-23°F
+41°F
+25°F
+Fri
+0.9"
+31°F
+20°F
+Snow depth
+Base
+4,660'
+6"
+Summit
+5,400'
+11"
+Base depth is at 32% of historical average for this time of year (typical: 19").
 Snow Reporter Comments
 Will reopen once snowmaking resumes and conditions allow.
+Lifts & terrain
+Lifts Open
+0 / 5
+Runs Open
+0 / 18
+Percent open
+0
+%
 Provide Feedback on the Snow Report
 Powder Alerts for Cataloochee Ski Area
 Get an email the day Cataloochee Ski Area reports 2" or more of new snow.
@@ -83,7 +95,7 @@ SkiGPT
 How are conditions at Cataloochee Ski Area now? Is it worth skiing at Cataloochee Ski Area today?
 Firsthand Report
 All Firsthand Reports »
-7 days ago
+8 days ago
 Cover remains thin as the season gets started. Conditions are variable and day to day based on the weather. If they arent able to blow snow this week, be prepared for a few patches of brown snow.
 Resort Overview
 Overview »
@@ -114,9 +126,9 @@ Virginia
 Snowshoe Mountain
 West Virginia
 Related News
-Mammoth Lakes: A Winter Destination Like No Other
-Alpe d'Huez and Les 2 Alpes: The French Resorts to Discover This Winter
-Jackson Hole–Two Mountains, One Great Resort
+From North America to Verbier: Make Your Epic Pass Truly Epic
+Bucket-List-Worthy Ski Experiences in Oregon
+Whistler, British Columbia—More Than a Ski Vacation
 The Perfect Family Ski Vacation: Ski Deer Valley, Stay in Heber Valley
 2026/27 Indy Pass Buyer's Guide
 Contact OnTheSnow /

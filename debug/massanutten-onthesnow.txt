@@ -28,19 +28,17 @@ Trail Map
 Snow Planner
 Lift Tickets
 Snow & Ski Conditions Massanutten
-Snow Report Last Updated: Dec 06.
+Snow Report Last Updated: Dec 07.
 Before putting on your skis, check the snow conditions at Massanutten one last time.
 Depth and quality of the snow, date of the last snowfall, today's weather, temperature, wind... all the information you are looking for to have a great day of skiing. Please note Massanutten snow reports are sourced directly from the ski resort and are only recorded during the official ski season's opening to closing dates.
 Closed
 ·
 Massanutten is closed for the season.
-Projected reopening: Dec 18.
+Projected reopening: Dec 19.
 Recent Snowfall
 Historical Data »
 5-day total
 0"
-0"
-Wed
 0"
 Thu
 0"
@@ -49,30 +47,32 @@ Fri
 Sat
 0"
 Sun
+0"
+Mon
 Forecasted Snow
 Full Weather Forecast »
 5-day forecast
 0"
 Today
 0"
-58°F
-34°F
+57°F
+35°F
 Tue
 0"
 48°F
 33°F
 Wed
 0"
-47°F
-33°F
+49°F
+38°F
 Thu
 0"
-40°F
-36°F
+46°F
+35°F
 Fri
 0"
 42°F
-30°F
+28°F
 Provide Feedback on the Snow Report
 Powder Alerts for Massanutten
 Get an email the day Massanutten reports 2" or more of new snow.
@@ -87,11 +87,11 @@ Ryan from Virginia
 2/24/26. Snow coverage was good on all trails. Slick hard pack underneath some soft man made snow they blew last 24 hours. Long range forecast not looking good for Mid Atlantic, so get it while you can. Only a few weeks left, then 8 months of waiting for ski season to show back up again!
 Webcams
 See All Cams »
-24 minutes ago
+6 hours ago
 Cloud Camera
 Resort Overview
 Overview »
-Dec 18
+Dec 19
 Projected Opening
 Mar 14
 Projected Closing
@@ -121,8 +121,8 @@ Seven Springs
 Pennsylvania
 Related News
 Jackson Hole–Two Mountains, One Great Resort
-Ski, Explore, and Experience Innsbruck All on One Pass
 Sun Valley Resort: America’s Original Destination Ski Resort
+Alpe d'Huez and Les 2 Alpes: The French Resorts to Discover This Winter
 Crested Butte Is a Colorado Ski Trip at Its Best
 2026/27 Indy Pass Buyer's Guide
 Contact OnTheSnow /
