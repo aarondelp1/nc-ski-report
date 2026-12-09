@@ -49,7 +49,7 @@ Sun
 0"
 Mon
 0"
-Today
+Tue
 Forecasted Snow
 Full Weather Forecast »
 5-day forecast
@@ -57,23 +57,23 @@ Full Weather Forecast »
 Today
 0"
 47°F
-30°F
-Wed
-0"
-45°F
-34°F
+38°F
 Thu
-0.1"
-44°F
-31°F
+0"
+43°F
+32°F
 Fri
 1"
-30°F
-24°F
+32°F
+25°F
 Sat
 0"
-44°F
-18°F
+42°F
+17°F
+Sun
+0"
+45°F
+24°F
 Provide Feedback on the Snow Report
 Powder Alerts for Winterplace Ski Resort
 Get an email the day Winterplace Ski Resort reports 2" or more of new snow.
@@ -115,10 +115,10 @@ West Virginia
 Hatley Pointe
 North Carolina
 Related News
-Sun Valley Resort: America’s Original Destination Ski Resort
 The Perfect Family Ski Vacation: Ski Deer Valley, Stay in Heber Valley
+Mammoth Lakes: A Winter Destination Like No Other
 Alpe d'Huez and Les 2 Alpes: The French Resorts to Discover This Winter
-Ski, Explore, and Experience Innsbruck All on One Pass
+Sun Valley Resort: America’s Original Destination Ski Resort
 2026/27 Indy Pass Buyer's Guide
 Contact OnTheSnow /
 Advertise

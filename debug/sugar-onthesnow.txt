@@ -44,7 +44,7 @@ Sun
 0"
 Mon
 0"
-Today
+Tue
 Forecasted Snow
 Full Weather Forecast »
 5-day forecast
@@ -52,23 +52,23 @@ Full Weather Forecast »
 Today
 0"
 46°F
-33°F
-Wed
-0"
-46°F
-34°F
+36°F
 Thu
-0.5"
-42°F
-26°F
+0.3"
+43°F
+30°F
 Fri
-1"
-26°F
-18°F
+2"
+30°F
+16°F
 Sat
 0"
-44°F
-18°F
+40°F
+15°F
+Sun
+0.2"
+38°F
+25°F
 Lifts & terrain
 Lifts Open
 0 / 7
@@ -86,7 +86,7 @@ SkiGPT
 How are conditions at Sugar Mountain Resort now? Is it worth skiing at Sugar Mountain Resort today?
 Firsthand Report
 All Firsthand Reports »
-16 days ago
+17 days ago
 A great Friday day trip 11/20
 Resort Overview
 Overview »
@@ -119,9 +119,9 @@ Virginia
 Snowshoe Mountain
 West Virginia
 Related News
-Alpe d'Huez and Les 2 Alpes: The French Resorts to Discover This Winter
-Experience British Columbia: Four Bucket-List-Worthy Ski Adventures
-Discover Obertauern, Austria’s Snowiest Winter Sports Destination
+The Best Après-Ski Bars in America
+Bucket-List-Worthy Ski Experiences in Oregon
+From North America to Verbier: Make Your Epic Pass Truly Epic
 Top Ski Town Celebrations for New Year's Eve
 What's New for the 2025-26 Ski Season
 Contact OnTheSnow /
