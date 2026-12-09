@@ -28,14 +28,12 @@ Trail Map
 Snow Planner
 Lift Tickets
 Snow & Ski Conditions Cataloochee Ski Area
-Snow Report Last Updated: Dec 08.
-The Cataloochee Ski Area snow report for Dec 08 is a 6" base depth with 0 of 5 lifts open. Please note ski conditions and snowfall at Cataloochee Ski Area are sourced directly from the ski resort and are only recorded during the official ski season's opening to closing dates.
+Snow Report Last Updated: Dec 09.
+The Cataloochee Ski Area snow report for Dec 09 is a 6" base depth with 0 of 5 lifts open. Please note ski conditions and snowfall at Cataloochee Ski Area are sourced directly from the ski resort and are only recorded during the official ski season's opening to closing dates.
 Recent Snowfall
 Historical Data »
 5-day total
 0"
-0"
-Fri
 0"
 Sat
 0"
@@ -44,30 +42,32 @@ Sun
 Mon
 0"
 Tue
+0"
+Today
 Forecasted Snow
 Full Weather Forecast »
 5-day forecast
 1"
 Today
 0"
-43°F
-36°F
+44°F
+35°F
 Thu
-1"
-42°F
-28°F
+0.6"
+40°F
+29°F
 Fri
-0.4"
-30°F
-16°F
+0.8"
+32°F
+20°F
 Sat
 0"
 46°F
-18°F
+22°F
 Sun
 0"
-44°F
-27°F
+43°F
+28°F
 Snow depth
 Base
 4,660'
@@ -95,7 +95,7 @@ SkiGPT
 How are conditions at Cataloochee Ski Area now? Is it worth skiing at Cataloochee Ski Area today?
 Firsthand Report
 All Firsthand Reports »
-9 days ago
+10 days ago
 Cover remains thin as the season gets started. Conditions are variable and day to day based on the weather. If they arent able to blow snow this week, be prepared for a few patches of brown snow.
 Resort Overview
 Overview »
@@ -126,10 +126,10 @@ Virginia
 Snowshoe Mountain
 West Virginia
 Related News
-Mammoth Lakes: A Winter Destination Like No Other
-The Greatest Snow on Earth®: Your Complete Guide to Skiing Utah
-Whistler, British Columbia—More Than a Ski Vacation
 Alpe d'Huez and Les 2 Alpes: The French Resorts to Discover This Winter
+Whistler, British Columbia—More Than a Ski Vacation
+5 Ways To Experience a Montana Winter
+Ski South Tyrol: Where the Alps Meet Italian Dolce Vita
 2026/27 Indy Pass Buyer's Guide
 Contact OnTheSnow /
 Advertise
