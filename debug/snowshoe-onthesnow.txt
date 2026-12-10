@@ -52,31 +52,31 @@ Mon
 0"
 Tue
 0"
-Today
+Wed
 Forecasted Snow
 Full Weather Forecast »
 5-day forecast
-3"
+2"
 Today
 0"
-42°F
-32°F
-Thu
-0.1"
-37°F
+38°F
 30°F
 Fri
-3"
-30°F
-23°F
+2"
+29°F
+20°F
 Sat
 0"
-40°F
-14°F
+42°F
+17°F
 Sun
 0"
-40°F
-22°F
+41°F
+24°F
+Mon
+0"
+47°F
+36°F
 Snow Reporter Comments
 OPERATIONAL UPDATE 12/8/26: We’ve got one of those "good news, bad news" updates for you this morning. The good news is that the weather is finally starting to trend colder and more promising snowmaking conditions are starting to creep into the forecast, particularly next week. The bad news is that we will not be able to open this weekend as hoped. The recent rain depleted our base significantly and while we will be able to do some overnight snowmaking this week, it won’t be enough to get us up and running by Friday. The Winter Brewfest slated for this Saturday is also cancelled.
 Rather than set a new target date, we will simply be opening as soon as we’re possibly able to do so. Check back with us near the end of the week for another update. If you have Snowshoe lodging or ticket reservations for any dates through this Sunday, our reservations team will be reaching out to you directly soon. We do expect longer than usual wait times on the phones so please sit tight and we’ll be contacting you in the order of your reservations.
@@ -124,9 +124,9 @@ Maryland
 Seven Springs
 Pennsylvania
 Related News
-16 Resorts, Endless Powder: Discover the Pure Magic of Skiing in Utah
-Whistler, British Columbia—More Than a Ski Vacation
-Experience Telluride—the Soul of the Mountains
+Lake Placid: Where a Perfect Ski Getaway is Guaranteed, El Niño or Not
+Bucket-List-Worthy Ski Experiences in Oregon
+Ski South Tyrol: Where the Alps Meet Italian Dolce Vita
 The Best North America Ski Resorts for the Holidays
 Ski Pass Comparison: Ikon Pass vs. Epic Pass
 Contact OnTheSnow /
