@@ -48,27 +48,27 @@ Thu
 Forecasted Snow
 Full Weather Forecast »
 5-day forecast
-1"
+0.8"
 Today
-1"
+0.6"
 34°F
-22°F
+26°F
 Sat
 0"
-46°F
-29°F
+44°F
+34°F
 Sun
 0"
-46°F
-29°F
+44°F
+30°F
 Mon
 0"
-47°F
-33°F
+49°F
+35°F
 Tue
-0"
-32°F
-22°F
+0.2"
+35°F
+23°F
 Snow Reporter Comments
 Will reopen once snowmaking resumes and conditions allow.
 Lifts & terrain
@@ -118,12 +118,6 @@ The Omni Homestead Resort
 Virginia
 Snowshoe Mountain
 West Virginia
-Related News
-Crested Butte Is a Colorado Ski Trip at Its Best
-Jackson Hole–Two Mountains, One Great Resort
-Bucket-List-Worthy Ski Experiences in Oregon
-Ski South Tyrol: Where the Alps Meet Italian Dolce Vita
-2026/27 Indy Pass Buyer's Guide
 Contact OnTheSnow /
 Advertise
 Sign Up For Our Newsletter

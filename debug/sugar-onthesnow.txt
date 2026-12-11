@@ -28,15 +28,13 @@ Trail Map
 Snow Planner
 Lift Tickets
 Snow & Ski Conditions Sugar Mountain Resort
-Snow Report Last Updated: Dec 10.
+Snow Report Last Updated: Dec 11.
 Before putting on your skis, check the snow conditions at Sugar Mountain Resort one last time.
 Depth and quality of the snow, date of the last snowfall, today's weather, temperature, wind... all the information you are looking for to have a great day of skiing. Please note Sugar Mountain Resort snow reports are sourced directly from the ski resort and are only recorded during the official ski season's opening to closing dates.
 Recent Snowfall
 Historical Data »
 5-day total
-0"
-0"
-Sun
+3"
 0"
 Mon
 0"
@@ -45,30 +43,32 @@ Tue
 Wed
 0"
 Thu
+3"
+Today
 Forecasted Snow
 Full Weather Forecast »
 5-day forecast
-2"
+1"
 Today
-2"
+1"
 31°F
-25°F
+26°F
 Sat
 0"
-44°F
-26°F
+43°F
+31°F
 Sun
 0"
-42°F
-29°F
+43°F
+28°F
 Mon
 0"
-49°F
-42°F
+50°F
+35°F
 Tue
 0"
-34°F
-21°F
+33°F
+25°F
 Lifts & terrain
 Lifts Open
 0 / 7
@@ -118,12 +118,6 @@ The Omni Homestead Resort
 Virginia
 Snowshoe Mountain
 West Virginia
-Related News
-Sun Valley Resort: America’s Original Destination Ski Resort
-Bucket-List-Worthy Ski Experiences in Oregon
-Trade Lift Lines for Laps in Snowmass
-Top Ski Town Celebrations for New Year's Eve
-What's New for the 2025-26 Ski Season
 Contact OnTheSnow /
 Advertise
 Sign Up For Our Newsletter

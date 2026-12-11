@@ -55,24 +55,24 @@ Full Weather Forecast »
 0.7"
 Today
 0.7"
-32°F
-27°F
+33°F
+29°F
 Sat
 0"
-44°F
+43°F
 30°F
 Sun
 0"
-42°F
+40°F
 31°F
 Mon
 0"
-48°F
-42°F
+49°F
+40°F
 Tue
 0"
-44°F
-24°F
+36°F
+26°F
 Provide Feedback on the Snow Report
 Powder Alerts for Appalachian Ski Mountain
 Get an email the day Appalachian Ski Mountain reports 2" or more of new snow.
@@ -112,12 +112,6 @@ The Omni Homestead Resort
 Virginia
 Snowshoe Mountain
 West Virginia
-Related News
-Alpe d'Huez and Les 2 Alpes: The French Resorts to Discover This Winter
-Bucket-List-Worthy Ski Experiences in Oregon
-From North America to Verbier: Make Your Epic Pass Truly Epic
-16 Resorts, Endless Powder: Discover the Pure Magic of Skiing in Utah
-Mammoth Lakes: A Winter Destination Like No Other
 Contact OnTheSnow /
 Advertise
 Sign Up For Our Newsletter

@@ -52,27 +52,27 @@ Thu
 Forecasted Snow
 Full Weather Forecast »
 5-day forecast
-2"
+1"
 Today
-2"
+1"
 29°F
-22°F
+24°F
 Sat
 0"
 41°F
-25°F
+26°F
 Sun
 0"
-40°F
+41°F
 26°F
 Mon
 0"
-46°F
-40°F
+48°F
+33°F
 Tue
 0"
-32°F
-19°F
+30°F
+22°F
 Provide Feedback on the Snow Report
 Powder Alerts for Beech Mountain Resort
 Get an email the day Beech Mountain Resort reports 2" or more of new snow.
@@ -115,12 +115,6 @@ The Omni Homestead Resort
 Virginia
 Snowshoe Mountain
 West Virginia
-Related News
-Enjoy the Best of Both Worlds in Innsbruck, Austria With the SKI Plus CITY Pass
-16 Resorts, Endless Powder: Discover the Pure Magic of Skiing in Utah
-Sun Valley Resort: America’s Original Destination Ski Resort
-Bucket-List-Worthy Ski Experiences in Oregon
-From North America to Verbier: Make Your Epic Pass Truly Epic
 Contact OnTheSnow /
 Advertise
 Sign Up For Our Newsletter
