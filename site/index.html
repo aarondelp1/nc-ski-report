@@ -161,8 +161,10 @@ function render(data) {
 
   // What the scores mean
   const wb = data.settings?.snowmakingWetBulbF ?? 28;
+  const fullBase = data.settings?.fullBaseInches ?? 24;
   html += `<section class="card"><h2 class="sec">How the score works</h2>
     <p class="small" style="margin:0 0 8px">Each day gets 0 to 100 points: up to 40 for fresh natural snow (the 48 hours before the lifts open), up to 25 for snowmaking weather over the three nights before (hours with a wet-bulb temperature of ${wb}°F or colder), up to 15 for a good ski-day temperature, and up to 20 for how much of the mountain is open now. Rain and strong gusts take points off.</p>
+    <p class="small" style="margin:0 0 8px">Fresh snow only gets full credit on a base of ${fullBase}" or more. On a thinner base it counts for less (a 6" base gets a quarter of the credit, 12" gets half), and cold nights for snowmaking count for more instead.</p>
     <div class="legend small"><span><span class="chip Go">Go</span> 70+</span><span><span class="chip Good">Good</span> 50–69</span><span><span class="chip Fair">Fair</span> 30–49</span><span><span class="chip Skip">Skip</span> under 30</span></div></section>`;
 
   // Week grid

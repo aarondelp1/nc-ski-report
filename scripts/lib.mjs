@@ -9,7 +9,16 @@ export const SETTINGS = {
   snowmakingWetBulbF: 28, // hours at or below this wet-bulb temp count as snowmaking hours
   snowAlertInches: 2, // natural snow in a day that triggers the "snow coming" banner
   windHoldGustMph: 40, // gusts that often put lifts on wind hold
+  fullBaseInches: 24, // base depth where fresh snow gets full credit; less base, less credit
+  unknownBaseCredit: 0.5, // share of fresh-snow credit when an open resort reports no base
 };
+
+// How much a fresh snowfall is worth given the base underneath it (0.2 to 1).
+// Scales smoothly instead of a cutoff: 6" base = 25%, 12" = 50%, 24"+ = full.
+export function baseCredit(baseIn) {
+  if (baseIn == null) return SETTINGS.unknownBaseCredit;
+  return Math.max(0.2, Math.min(1, baseIn / SETTINGS.fullBaseInches));
+}
 
 // ---------- units and small helpers ----------
 
@@ -193,12 +202,21 @@ export function scoreDay(day, conditions) {
   const reasons = [];
   let score = 0;
 
+  const c = conditions || {};
+  const credit = baseCredit(c.baseIn);
   const fresh = day.freshIn + day.snowDuringSkiIn * 0.5;
-  const snowPts = Math.min(40, fresh * 10);
+  const snowPts = Math.min(40, fresh * 10) * credit;
   score += snowPts;
-  if (fresh >= 0.5) reasons.push(`${round1(fresh)}" fresh snow`);
+  if (fresh >= 0.5) {
+    if (credit < 1) {
+      const why = c.baseIn == null ? "no base reported" : `thin ${c.baseIn}" base`;
+      reasons.push(`${round1(fresh)}" fresh snow, counted at ${Math.round(credit * 100)}% (${why})`);
+    } else reasons.push(`${round1(fresh)}" fresh snow on a solid base`);
+  }
 
-  const makePts = Math.min(25, day.snowmakingHrs3Nights * 0.8);
+  // with a thin base, cold nights matter more: snowmaking gets the points fresh snow can't
+  const makeMax = 25 + (1 - credit) * 15;
+  const makePts = Math.min(makeMax, day.snowmakingHrs3Nights * 0.8);
   score += makePts;
   if (day.snowmakingHrs3Nights >= 8) reasons.push(`${day.snowmakingHrs3Nights} snowmaking hrs in last 3 nights`);
   else reasons.push("little snowmaking weather");
@@ -214,7 +232,6 @@ export function scoreDay(day, conditions) {
     reasons.push(`gusts to ${day.maxGustMph} mph, possible lift holds`);
   }
 
-  const c = conditions || {};
   if (c.status === "closed") {
     reasons.push("resort not open yet");
   } else if (c.runsOpen != null && c.runsTotal) {

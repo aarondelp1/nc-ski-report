@@ -134,3 +134,17 @@ test("zero runs open after opening means closed for now", () => {
   assert.equal(m.status, "closed");
   assert.equal(m.temporarily, true);
 });
+
+test("fresh snow counts less on a thin base", async () => {
+  const { baseCredit } = await import("../scripts/lib.mjs");
+  assert.equal(baseCredit(6), 0.25);
+  assert.equal(baseCredit(12), 0.5);
+  assert.equal(baseCredit(40), 1);
+  assert.equal(baseCredit(0), 0.2);
+  assert.equal(baseCredit(null), 0.5);
+  const day = { freshIn: 4, snowDuringSkiIn: 0, snowmakingHrs3Nights: 0, hiF: 30, rainHours: 0, maxGustMph: 10 };
+  const thin = scoreDay(day, { status: "open", runsOpen: 5, runsTotal: 20, baseIn: 6 });
+  const deep = scoreDay(day, { status: "open", runsOpen: 5, runsTotal: 20, baseIn: 40 });
+  assert.ok(deep.score - thin.score >= 25, `${thin.score} vs ${deep.score}`);
+  assert.match(thin.reasons[0], /counted at 25%/);
+});
