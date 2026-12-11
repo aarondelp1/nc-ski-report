@@ -32,7 +32,7 @@ Lift Tickets
 Lift Access
 Ski Vacations
 Snow & Ski Conditions Snowshoe Mountain
-Snow Report Last Updated: Dec 09.
+Snow Report Last Updated: Dec 10.
 Before putting on your skis, check the snow conditions at Snowshoe Mountain one last time.
 Depth and quality of the snow, date of the last snowfall, today's weather, temperature, wind... all the information you are looking for to have a great day of skiing. Please note Snowshoe Mountain snow reports are sourced directly from the ski resort and are only recorded during the official ski season's opening to closing dates.
 Closed
@@ -44,8 +44,6 @@ Historical Data »
 5-day total
 0"
 0"
-Sat
-0"
 Sun
 0"
 Mon
@@ -53,30 +51,32 @@ Mon
 Tue
 0"
 Wed
+0"
+Thu
 Forecasted Snow
 Full Weather Forecast »
 5-day forecast
-2"
+3"
 Today
-0"
-38°F
-30°F
-Fri
 2"
-29°F
-20°F
+30°F
+22°F
 Sat
 0"
 42°F
-17°F
+20°F
 Sun
 0"
-41°F
-24°F
+42°F
+26°F
 Mon
 0"
-47°F
-36°F
+45°F
+37°F
+Tue
+0.5"
+46°F
+20°F
 Snow Reporter Comments
 OPERATIONAL UPDATE 12/8/26: We’ve got one of those "good news, bad news" updates for you this morning. The good news is that the weather is finally starting to trend colder and more promising snowmaking conditions are starting to creep into the forecast, particularly next week. The bad news is that we will not be able to open this weekend as hoped. The recent rain depleted our base significantly and while we will be able to do some overnight snowmaking this week, it won’t be enough to get us up and running by Friday. The Winter Brewfest slated for this Saturday is also cancelled.
 Rather than set a new target date, we will simply be opening as soon as we’re possibly able to do so. Check back with us near the end of the week for another update. If you have Snowshoe lodging or ticket reservations for any dates through this Sunday, our reservations team will be reaching out to you directly soon. We do expect longer than usual wait times on the phones so please sit tight and we’ll be contacting you in the order of your reservations.
@@ -124,9 +124,9 @@ Maryland
 Seven Springs
 Pennsylvania
 Related News
-Lake Placid: Where a Perfect Ski Getaway is Guaranteed, El Niño or Not
-Bucket-List-Worthy Ski Experiences in Oregon
 Ski South Tyrol: Where the Alps Meet Italian Dolce Vita
+5 Ways To Experience a Montana Winter
+Mammoth Lakes: A Winter Destination Like No Other
 The Best North America Ski Resorts for the Holidays
 Ski Pass Comparison: Ikon Pass vs. Epic Pass
 Contact OnTheSnow /

@@ -28,7 +28,7 @@ Trail Map
 Snow Planner
 Lift Tickets
 Snow & Ski Conditions Massanutten
-Snow Report Last Updated: Dec 09.
+Snow Report Last Updated: Dec 10.
 Before putting on your skis, check the snow conditions at Massanutten one last time.
 Depth and quality of the snow, date of the last snowfall, today's weather, temperature, wind... all the information you are looking for to have a great day of skiing. Please note Massanutten snow reports are sourced directly from the ski resort and are only recorded during the official ski season's opening to closing dates.
 Closed
@@ -40,8 +40,6 @@ Historical Data »
 5-day total
 0"
 0"
-Sat
-0"
 Sun
 0"
 Mon
@@ -49,30 +47,32 @@ Mon
 Tue
 0"
 Wed
+0"
+Thu
 Forecasted Snow
 Full Weather Forecast »
 5-day forecast
 0"
 Today
 0"
-50°F
-39°F
-Fri
-0"
 41°F
-31°F
+32°F
 Sat
 0"
-47°F
-26°F
+48°F
+31°F
 Sun
 0"
 51°F
-34°F
+33°F
 Mon
 0"
-51°F
-43°F
+54°F
+44°F
+Tue
+0"
+52°F
+27°F
 Provide Feedback on the Snow Report
 Powder Alerts for Massanutten
 Get an email the day Massanutten reports 2" or more of new snow.
@@ -87,7 +87,7 @@ Ryan from Virginia
 2/24/26. Snow coverage was good on all trails. Slick hard pack underneath some soft man made snow they blew last 24 hours. Long range forecast not looking good for Mid Atlantic, so get it while you can. Only a few weeks left, then 8 months of waiting for ski season to show back up again!
 Webcams
 See All Cams »
-12 hours ago
+8 hours ago
 Cloud Camera
 Resort Overview
 Overview »
@@ -120,10 +120,10 @@ Pennsylvania
 Seven Springs
 Pennsylvania
 Related News
-Alpe d'Huez and Les 2 Alpes: The French Resorts to Discover This Winter
+Ski South Tyrol: Where the Alps Meet Italian Dolce Vita
+Mammoth Lakes: A Winter Destination Like No Other
 Experience British Columbia: Four Bucket-List-Worthy Ski Adventures
-Bucket-List-Worthy Ski Experiences in Oregon
-Park City, Utah—Year-Round Play, the Mountainkind™ Way
+Lake Placid: Where a Perfect Ski Getaway is Guaranteed, El Niño or Not
 2026/27 Indy Pass Buyer's Guide
 Contact OnTheSnow /
 Advertise

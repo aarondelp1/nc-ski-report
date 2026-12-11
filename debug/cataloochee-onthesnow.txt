@@ -28,14 +28,13 @@ Trail Map
 Snow Planner
 Lift Tickets
 Snow & Ski Conditions Cataloochee Ski Area
-Snow Report Last Updated: Dec 09.
-The Cataloochee Ski Area snow report for Dec 09 is a 6" base depth with 0 of 5 lifts open. Please note ski conditions and snowfall at Cataloochee Ski Area are sourced directly from the ski resort and are only recorded during the official ski season's opening to closing dates.
+Snow Report Last Updated: Dec 10.
+Before putting on your skis, check the snow conditions at Cataloochee Ski Area one last time.
+Depth and quality of the snow, date of the last snowfall, today's weather, temperature, wind... all the information you are looking for to have a great day of skiing. Please note Cataloochee Ski Area snow reports are sourced directly from the ski resort and are only recorded during the official ski season's opening to closing dates.
 Recent Snowfall
 Historical Data »
 5-day total
 0"
-0"
-Sat
 0"
 Sun
 0"
@@ -44,38 +43,32 @@ Mon
 Tue
 0"
 Wed
+0"
+Thu
 Forecasted Snow
 Full Weather Forecast »
 5-day forecast
-2"
-Today
-0.4"
-41°F
-29°F
-Fri
 1"
-33°F
-26°F
+Today
+1"
+34°F
+22°F
 Sat
 0"
-47°F
-25°F
+46°F
+29°F
 Sun
 0"
-45°F
+46°F
 29°F
 Mon
-0.2"
-46°F
-28°F
-Snow depth
-Base
-4,660'
-6"
-Summit
-5,400'
-11"
-Base depth is at 29% of historical average for this time of year (typical: 21").
+0"
+47°F
+33°F
+Tue
+0"
+32°F
+22°F
 Snow Reporter Comments
 Will reopen once snowmaking resumes and conditions allow.
 Lifts & terrain
@@ -95,7 +88,7 @@ SkiGPT
 How are conditions at Cataloochee Ski Area now? Is it worth skiing at Cataloochee Ski Area today?
 Firsthand Report
 All Firsthand Reports »
-10 days ago
+11 days ago
 Cover remains thin as the season gets started. Conditions are variable and day to day based on the weather. If they arent able to blow snow this week, be prepared for a few patches of brown snow.
 Resort Overview
 Overview »
@@ -126,10 +119,10 @@ Virginia
 Snowshoe Mountain
 West Virginia
 Related News
-Enjoy the Best of Both Worlds in Innsbruck, Austria With the SKI Plus CITY Pass
+Crested Butte Is a Colorado Ski Trip at Its Best
+Jackson Hole–Two Mountains, One Great Resort
+Bucket-List-Worthy Ski Experiences in Oregon
 Ski South Tyrol: Where the Alps Meet Italian Dolce Vita
-Experience British Columbia: Four Bucket-List-Worthy Ski Adventures
-Ski, Explore, and Experience Innsbruck All on One Pass
 2026/27 Indy Pass Buyer's Guide
 Contact OnTheSnow /
 Advertise
