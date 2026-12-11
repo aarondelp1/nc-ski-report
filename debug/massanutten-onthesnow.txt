@@ -28,7 +28,7 @@ Trail Map
 Snow Planner
 Lift Tickets
 Snow & Ski Conditions Massanutten
-Snow Report Last Updated: Dec 10.
+Snow Report Last Updated: Dec 11.
 Before putting on your skis, check the snow conditions at Massanutten one last time.
 Depth and quality of the snow, date of the last snowfall, today's weather, temperature, wind... all the information you are looking for to have a great day of skiing. Please note Massanutten snow reports are sourced directly from the ski resort and are only recorded during the official ski season's opening to closing dates.
 Closed
@@ -40,8 +40,6 @@ Historical Data »
 5-day total
 0"
 0"
-Sun
-0"
 Mon
 0"
 Tue
@@ -49,30 +47,32 @@ Tue
 Wed
 0"
 Thu
+0"
+Today
 Forecasted Snow
 Full Weather Forecast »
 5-day forecast
 0"
 Today
 0"
-44°F
+43°F
 32°F
 Sat
 0"
-50°F
-28°F
+49°F
+27°F
 Sun
 0"
-50°F
-33°F
+53°F
+34°F
 Mon
 0"
-50°F
+54°F
 44°F
 Tue
 0"
-50°F
-29°F
+55°F
+30°F
 Provide Feedback on the Snow Report
 Powder Alerts for Massanutten
 Get an email the day Massanutten reports 2" or more of new snow.
@@ -87,7 +87,7 @@ Ryan from Virginia
 2/24/26. Snow coverage was good on all trails. Slick hard pack underneath some soft man made snow they blew last 24 hours. Long range forecast not looking good for Mid Atlantic, so get it while you can. Only a few weeks left, then 8 months of waiting for ski season to show back up again!
 Webcams
 See All Cams »
-13 minutes ago
+2 hours ago
 Cloud Camera
 Resort Overview
 Overview »
@@ -119,6 +119,12 @@ Whitetail Resort
 Pennsylvania
 Seven Springs
 Pennsylvania
+Related News
+Mammoth Lakes: A Winter Destination Like No Other
+Park City, Utah—Year-Round Play, the Mountainkind™ Way
+Alpe d'Huez and Les 2 Alpes: The French Resorts to Discover This Winter
+Ski South Tyrol: Where the Alps Meet Italian Dolce Vita
+2026/27 Indy Pass Buyer's Guide
 Contact OnTheSnow /
 Advertise
 Sign Up For Our Newsletter

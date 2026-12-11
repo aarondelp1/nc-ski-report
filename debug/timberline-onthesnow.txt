@@ -29,7 +29,7 @@ Snow Planner
 Lift Tickets
 Ski Vacations
 Snow & Ski Conditions Timberline Mountain
-Snow Report Last Updated: Dec 10.
+Snow Report Last Updated: Dec 11.
 Before putting on your skis, check the snow conditions at Timberline Mountain one last time.
 Depth and quality of the snow, date of the last snowfall, today's weather, temperature, wind... all the information you are looking for to have a great day of skiing. Please note Timberline Mountain snow reports are sourced directly from the ski resort and are only recorded during the official ski season's opening to closing dates.
 Closed
@@ -41,8 +41,6 @@ Historical Data »
 5-day total
 0"
 0"
-Sun
-0"
 Mon
 0"
 Tue
@@ -50,6 +48,8 @@ Tue
 Wed
 0"
 Thu
+0"
+Today
 Forecasted Snow
 Full Weather Forecast »
 5-day forecast
@@ -57,22 +57,22 @@ Full Weather Forecast »
 Today
 2"
 32°F
-27°F
+25°F
 Sat
 0"
-44°F
+43°F
 25°F
 Sun
 0"
-50°F
-30°F
+51°F
+32°F
 Mon
 0"
-48°F
+51°F
 43°F
 Tue
-0.8"
-41°F
+0.3"
+50°F
 24°F
 Provide Feedback on the Snow Report
 Powder Alerts for Timberline Mountain
@@ -88,7 +88,7 @@ Hugo
 Wonderful mid-week conditions with NO crowd.
 Webcams
 See All Cams »
-13 minutes ago
+2 hours ago
 Summit Snow Cam
 Resort Overview
 Overview »
@@ -119,6 +119,12 @@ The Omni Homestead Resort
 Virginia
 Wintergreen Resort
 Virginia
+Related News
+Park City, Utah—Year-Round Play, the Mountainkind™ Way
+16 Resorts, Endless Powder: Discover the Pure Magic of Skiing in Utah
+Jackson Hole–Two Mountains, One Great Resort
+2026-27 Long-Range Winter Weather Forecast for North America
+Where to Ski Around the World in Summer
 Contact OnTheSnow /
 Advertise
 Sign Up For Our Newsletter

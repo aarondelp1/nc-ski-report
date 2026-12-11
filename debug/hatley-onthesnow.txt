@@ -28,7 +28,7 @@ Trail Map
 Snow Planner
 Lift Tickets
 Snow & Ski Conditions Hatley Pointe
-Snow Report Last Updated: Dec 10.
+Snow Report Last Updated: Dec 11.
 Before putting on your skis, check the snow conditions at Hatley Pointe one last time.
 Depth and quality of the snow, date of the last snowfall, today's weather, temperature, wind... all the information you are looking for to have a great day of skiing. Please note Hatley Pointe snow reports are sourced directly from the ski resort and are only recorded during the official ski season's opening to closing dates.
 Closed
@@ -40,8 +40,6 @@ Historical Data »
 5-day total
 0"
 0"
-Sun
-0"
 Mon
 0"
 Tue
@@ -49,30 +47,32 @@ Tue
 Wed
 0"
 Thu
+0"
+Today
 Forecasted Snow
 Full Weather Forecast »
 5-day forecast
-4"
+3"
 Today
 3"
 31°F
 27°F
 Sat
 0"
-44°F
-31°F
+45°F
+30°F
 Sun
 0"
 46°F
-28°F
+30°F
 Mon
-0.1"
-52°F
-35°F
+0"
+54°F
+43°F
 Tue
-0.8"
-33°F
-25°F
+0.1"
+44°F
+24°F
 Provide Feedback on the Snow Report
 Powder Alerts for Hatley Pointe
 Get an email the day Hatley Pointe reports 2" or more of new snow.
@@ -113,11 +113,11 @@ Virginia
 Snowshoe Mountain
 West Virginia
 Related News
-The Best Après-Ski Bars in America
-Mammoth Lakes: A Winter Destination Like No Other
-Experience British Columbia: Four Bucket-List-Worthy Ski Adventures
-Jackson Hole–Two Mountains, One Great Resort
-Bucket-List-Worthy Ski Experiences in Oregon
+The Perfect Family Ski Vacation: Ski Deer Valley, Stay in Heber Valley
+Park City, Utah—Year-Round Play, the Mountainkind™ Way
+Trade Lift Lines for Laps in Snowmass
+Crested Butte Is a Colorado Ski Trip at Its Best
+From North America to Verbier: Make Your Epic Pass Truly Epic
 Contact OnTheSnow /
 Advertise
 Sign Up For Our Newsletter
