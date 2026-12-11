@@ -1,9 +1,11 @@
 {
-  "generatedAt": "2026-12-11T13:54:47.461Z",
+  "generatedAt": "2026-12-11T14:17:52.883Z",
   "settings": {
     "snowmakingWetBulbF": 28,
     "snowAlertInches": 2,
-    "windHoldGustMph": 40
+    "windHoldGustMph": 40,
+    "fullBaseInches": 24,
+    "unknownBaseCredit": 0.5
   },
   "regions": {
     "nc": "North Carolina",
@@ -67,7 +69,7 @@
             "score": 0,
             "label": "Closed",
             "reasons": [
-              "1.4\" fresh snow",
+              "1.4\" fresh snow, counted at 50% (no base reported)",
               "little snowmaking weather",
               "gusts to 40 mph, possible lift holds",
               "resort not open yet"
@@ -90,7 +92,7 @@
             "score": 0,
             "label": "Closed",
             "reasons": [
-              "1.6\" fresh snow",
+              "1.6\" fresh snow, counted at 50% (no base reported)",
               "16 snowmaking hrs in last 3 nights",
               "mild (high 42°), softer snow",
               "resort not open yet"
@@ -113,7 +115,7 @@
             "score": 0,
             "label": "Closed",
             "reasons": [
-              "0.5\" fresh snow",
+              "0.5\" fresh snow, counted at 50% (no base reported)",
               "16 snowmaking hrs in last 3 nights",
               "mild (high 42°), softer snow",
               "resort not open yet"
@@ -276,7 +278,7 @@
             "score": 0,
             "label": "Closed",
             "reasons": [
-              "2.1\" fresh snow",
+              "2.1\" fresh snow, counted at 50% (no base reported)",
               "9 snowmaking hrs in last 3 nights",
               "resort not open yet"
             ]
@@ -298,7 +300,7 @@
             "score": 0,
             "label": "Closed",
             "reasons": [
-              "2.4\" fresh snow",
+              "2.4\" fresh snow, counted at 50% (no base reported)",
               "24 snowmaking hrs in last 3 nights",
               "mild (high 42°), softer snow",
               "resort not open yet"
@@ -321,7 +323,7 @@
             "score": 0,
             "label": "Closed",
             "reasons": [
-              "0.7\" fresh snow",
+              "0.7\" fresh snow, counted at 50% (no base reported)",
               "32 snowmaking hrs in last 3 nights",
               "mild (high 41°), softer snow",
               "resort not open yet"
@@ -479,7 +481,7 @@
             "score": 0,
             "label": "Closed",
             "reasons": [
-              "0.9\" fresh snow",
+              "0.9\" fresh snow, counted at 50% (no base reported)",
               "little snowmaking weather",
               "gusts to 41 mph, possible lift holds",
               "resort not open yet"
@@ -502,7 +504,7 @@
             "score": 0,
             "label": "Closed",
             "reasons": [
-              "1\" fresh snow",
+              "1\" fresh snow, counted at 50% (no base reported)",
               "16 snowmaking hrs in last 3 nights",
               "mild (high 45°), softer snow",
               "resort not open yet"
@@ -682,7 +684,7 @@
             "score": 0,
             "label": "Closed",
             "reasons": [
-              "2.3\" fresh snow",
+              "2.3\" fresh snow, counted at 50% (no base reported)",
               "little snowmaking weather",
               "resort not open yet"
             ]
@@ -704,7 +706,7 @@
             "score": 0,
             "label": "Closed",
             "reasons": [
-              "2.4\" fresh snow",
+              "2.4\" fresh snow, counted at 50% (no base reported)",
               "15 snowmaking hrs in last 3 nights",
               "mild (high 47°), softer snow",
               "resort not open yet"
@@ -793,7 +795,7 @@
             "score": 0,
             "label": "Closed",
             "reasons": [
-              "0.9\" fresh snow",
+              "0.9\" fresh snow, counted at 50% (no base reported)",
               "15 snowmaking hrs in last 3 nights",
               "resort not open yet"
             ]
@@ -815,7 +817,7 @@
             "score": 0,
             "label": "Closed",
             "reasons": [
-              "1\" fresh snow",
+              "1\" fresh snow, counted at 50% (no base reported)",
               "30 snowmaking hrs in last 3 nights",
               "resort not open yet"
             ]
@@ -886,7 +888,7 @@
             "score": 0,
             "label": "Closed",
             "reasons": [
-              "0.5\" fresh snow",
+              "0.5\" fresh snow, counted at 50% (no base reported)",
               "9 snowmaking hrs in last 3 nights",
               "resort not open yet"
             ]
@@ -908,7 +910,7 @@
             "score": 0,
             "label": "Closed",
             "reasons": [
-              "0.5\" fresh snow",
+              "0.5\" fresh snow, counted at 50% (no base reported)",
               "24 snowmaking hrs in last 3 nights",
               "mild (high 45°), softer snow",
               "resort not open yet"
@@ -1294,7 +1296,7 @@
             "score": 0,
             "label": "Closed",
             "reasons": [
-              "0.9\" fresh snow",
+              "0.9\" fresh snow, counted at 50% (no base reported)",
               "little snowmaking weather",
               "resort not open yet"
             ]
@@ -1316,7 +1318,7 @@
             "score": 0,
             "label": "Closed",
             "reasons": [
-              "1.1\" fresh snow",
+              "1.1\" fresh snow, counted at 50% (no base reported)",
               "15 snowmaking hrs in last 3 nights",
               "mild (high 48°), softer snow",
               "resort not open yet"
@@ -1339,7 +1341,7 @@
             "score": 0,
             "label": "Closed",
             "reasons": [
-              "0.5\" fresh snow",
+              "0.5\" fresh snow, counted at 50% (no base reported)",
               "17 snowmaking hrs in last 3 nights",
               "warm (high 50°)",
               "resort not open yet"
@@ -1495,7 +1497,7 @@
             "score": 0,
             "label": "Closed",
             "reasons": [
-              "1.7\" fresh snow",
+              "1.7\" fresh snow, counted at 50% (no base reported)",
               "little snowmaking weather",
               "gusts to 40 mph, possible lift holds",
               "resort not open yet"
@@ -1518,7 +1520,7 @@
             "score": 0,
             "label": "Closed",
             "reasons": [
-              "2.8\" fresh snow",
+              "2.8\" fresh snow, counted at 50% (no base reported)",
               "20 snowmaking hrs in last 3 nights",
               "mild (high 42°), softer snow",
               "resort not open yet"
@@ -1541,7 +1543,7 @@
             "score": 0,
             "label": "Closed",
             "reasons": [
-              "2\" fresh snow",
+              "2\" fresh snow, counted at 50% (no base reported)",
               "34 snowmaking hrs in last 3 nights",
               "mild (high 43°), softer snow",
               "resort not open yet"
@@ -1698,7 +1700,7 @@
             "score": 0,
             "label": "Closed",
             "reasons": [
-              "1\" fresh snow",
+              "1\" fresh snow, counted at 50% (no base reported)",
               "little snowmaking weather",
               "resort not open yet"
             ]
@@ -1720,7 +1722,7 @@
             "score": 0,
             "label": "Closed",
             "reasons": [
-              "2\" fresh snow",
+              "2\" fresh snow, counted at 50% (no base reported)",
               "15 snowmaking hrs in last 3 nights",
               "mild (high 44°), softer snow",
               "resort not open yet"
@@ -1743,7 +1745,7 @@
             "score": 0,
             "label": "Closed",
             "reasons": [
-              "1.6\" fresh snow",
+              "1.6\" fresh snow, counted at 50% (no base reported)",
               "15 snowmaking hrs in last 3 nights",
               "warm (high 52°)",
               "resort not open yet"

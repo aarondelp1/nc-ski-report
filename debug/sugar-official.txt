@@ -91,15 +91,15 @@ Details
 Slopes Reopen Tomorrow!
 Details
 BASE
-28.6&deg;
+28.5&deg;
 HI: 30.5&deg;
-LO: 28.6&deg;
-12/11/26 8:22am
+LO: 28.4&deg;
+12/11/26 8:47am
 SUMMIT
-24.9&deg;
+24.7&deg;
 HI: 27.0&deg;
-LO: 24.8&deg;
-12/11/26 8:39am
+LO: 24.5&deg;
+12/11/26 9:04am
 AveryWeather.com
 Weather.com
 SNOWMAKING IN PROGRESS
