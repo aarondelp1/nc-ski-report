@@ -378,6 +378,11 @@ export function mergeConditions(ots, official, todayDate) {
   }
   if (ots && ots.status === "closed" && !(hasData(official) && official.runsOpen > 0)) merged.status = "closed";
   if (official && official.runsOpen > 0) merged.status = "open";
+  // open earlier in the season but nothing running now (warm spell, rain): closed for now
+  if (!merged.status && merged.runsOpen === 0 && !(merged.liftsOpen > 0)) {
+    merged.status = "closed";
+    merged.temporarily = true;
+  }
   if (merged.status === "closed") delete merged.surface;
   merged.stale = !!(merged.updated && merged.updated < addDays(todayDate, -3) && merged.status !== "closed");
   merged.found = hasData(primary) || merged.status === "closed";

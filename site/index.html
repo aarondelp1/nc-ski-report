@@ -198,7 +198,7 @@ function render(data) {
     }
     const c = r.conditions || {};
     const status = c.status === "open" ? "open" : c.status === "closed" ? "closed" : "unknown";
-    const statusText = status === "open" ? "Open" : status === "closed" ? (c.projectedOpening ? `Opens ~${esc(c.projectedOpening)}` : "Closed") : "Status unknown";
+    const statusText = status === "open" ? "Open" : status === "closed" ? (c.temporarily ? "Closed for now" : c.projectedOpening ? `Opens ~${esc(c.projectedOpening)}` : "Closed") : "Status unknown";
     const stat = (v, label) => `<div class="stat"><b>${v ?? "–"}</b><span>${label}</span></div>`;
     html += `<section class="card" id="r-${r.id}">
       <div class="rhead"><div><h3>${esc(r.name)}</h3><div class="muted small">${esc(r.town)}</div>

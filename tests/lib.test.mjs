@@ -127,3 +127,10 @@ test("resort notes skip old seasons", () => {
   const html = "<p>2024-2025 OPENING DAY SATURDAY, DEC. 14TH! See you on the slopes soon everyone.</p>";
   assert.equal(parseOfficial(html).note, undefined);
 });
+
+test("zero runs open after opening means closed for now", () => {
+  const ots = { source: "OnTheSnow", updated: "2026-12-10", runsOpen: 0, runsTotal: 20 };
+  const m = mergeConditions(ots, { source: "resort site" }, "2026-12-11");
+  assert.equal(m.status, "closed");
+  assert.equal(m.temporarily, true);
+});
