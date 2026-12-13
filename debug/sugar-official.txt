@@ -91,27 +91,24 @@ Details
 We re Open!
 Details
 BASE
-33.1&deg;
-HI: 33.1&deg;
-LO: 25.8&deg;
-12/12/26 9:21am
+35.1&deg;
+HI: 36.3&deg;
+LO: 35.1&deg;
+12/13/26 12:27am
 SUMMIT
-35.2&deg;
-HI: 35.5&deg;
-LO: 21.1&deg;
-12/12/26 9:39am
+31.8&deg;
+HI: 32.6&deg;
+LO: 31.1&deg;
+12/13/26 12:44am
 AveryWeather.com
 Weather.com
 SNOWMAKING IN PROGRESS
 NUMBER OF
 LIFTS OPEN
-4 ( MAP )
+3 ( MAP )
 NUMBER OF
 SLOPES OPEN
-7 ( MAP )
-SNOWFALL
-LAST 24 HOURS
-3"
+6 ( MAP )
 SNOWFALL
 LAST STORM
 3" (12-11-2026)
@@ -124,19 +121,14 @@ SNOWFALL
 Manmade Powder
 & Thin Areas Possible
 Snowmaking is in progress.
-Skiing and riding from 9am-4:30pm and 6-10pm.
 Ice skating is open with sessions at 10am, 12pm, 2pm, 4pm, 6pm, and 8pm.
 The Tubing Park will open as soon as temperatures and conditions allow.
 SugarFest this weekend!
-Classic Highway performs today from 3-5pm.
-Saturday, December 12, 2026 7:12am
+Saturday, December 12, 2026 4:15pm
 Sugar Mountain Resort, Inc.
 1009 Sugar Mountain Drive
 Sugar Mountain, NC 28604
 828-898-4521
-12 Dec
-Live: Classic Highway
-at 15:00PM, Saturday 12 December 2026
 15 Dec
 Santa at Sugar
 at 00:00AM, Tuesday 15 December 2026
@@ -146,9 +138,12 @@ at 00:00AM, Wednesday 16 December 2026
 19 Dec
 Live: Toe River Bandits
 at 16:00PM, Saturday 19 December 2026
+26 Dec
+Live: The Lucky Strikes
+at 16:00PM, Saturday 26 December 2026
 See What's Open ~ Sugar Mountain Slopes and Lifts
-Day Session Report
-Last Updated: Saturday, December 12, 2026 7:09am
+Night Session Report
+Last Updated: Saturday, December 12, 2026 4:14pm
 Lifts
 Summit Express
 Easy Street Express
