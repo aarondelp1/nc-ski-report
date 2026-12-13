@@ -28,15 +28,13 @@ Trail Map
 Snow Planner
 Lift Tickets
 Snow & Ski Conditions Beech Mountain Resort
-Snow Report Last Updated: Dec 12.
+Snow Report Last Updated: Dec 13.
 Before putting on your skis, check the snow conditions at Beech Mountain Resort one last time.
 Depth and quality of the snow, date of the last snowfall, today's weather, temperature, wind... all the information you are looking for to have a great day of skiing. Please note Beech Mountain Resort snow reports are sourced directly from the ski resort and are only recorded during the official ski season's opening to closing dates.
 Recent Snowfall
 Historical Data »
 5-day total
 0"
-0"
-Tue
 0"
 Wed
 0"
@@ -45,29 +43,31 @@ Thu
 Fri
 0"
 Sat
+0"
+Today
 Forecasted Snow
 Full Weather Forecast »
 5-day forecast
-0.1"
+0.2"
 Today
 0"
-44°F
-31°F
+46°F
+30°F
 Mon
 0"
-50°F
+52°F
 43°F
 Tue
-0"
+0.2"
 47°F
-22°F
+21°F
 Wed
 0"
 26°F
-15°F
+13°F
 Thu
-0.1"
-35°F
+0"
+33°F
 19°F
 Snow depth
 Mid Mountain
@@ -76,9 +76,9 @@ Lifts & terrain
 Lifts Open
 5 / 10
 Runs Open
-6 / 17
+5 / 17
 Percent open
-35
+29
 %
 Provide Feedback on the Snow Report
 Powder Alerts for Beech Mountain Resort
@@ -123,10 +123,10 @@ Virginia
 Snowshoe Mountain
 West Virginia
 Related News
-Experience Telluride—the Soul of the Mountains
-From North America to Verbier: Make Your Epic Pass Truly Epic
-16 Resorts, Endless Powder: Discover the Pure Magic of Skiing in Utah
-Mammoth Lakes: A Winter Destination Like No Other
+Experience British Columbia: Four Bucket-List-Worthy Ski Adventures
+You came for the game, Stay for The Greatest Snow on Earth®
+Crested Butte Is a Colorado Ski Trip at Its Best
+Ski, Explore, and Experience Innsbruck All on One Pass
 Trade Lift Lines for Laps in Snowmass
 Contact OnTheSnow /
 Advertise

@@ -28,14 +28,12 @@ Trail Map
 Snow Planner
 Lift Tickets
 Snow & Ski Conditions Sugar Mountain Resort
-Snow Report Last Updated: Dec 12.
-The Sugar Mountain Resort snow report for Dec 12 is a 15" base depth with 3 of 7 lifts open. Please note ski conditions and snowfall at Sugar Mountain Resort are sourced directly from the ski resort and are only recorded during the official ski season's opening to closing dates.
+Snow Report Last Updated: Dec 13.
+The Sugar Mountain Resort snow report for Dec 13 is a 15" base depth with 4 of 7 lifts open. Please note ski conditions and snowfall at Sugar Mountain Resort are sourced directly from the ski resort and are only recorded during the official ski season's opening to closing dates.
 Recent Snowfall
 Historical Data »
 5-day total
 3"
-0"
-Tue
 0"
 Wed
 0"
@@ -44,29 +42,31 @@ Thu
 Fri
 0"
 Sat
+0"
+Today
 Forecasted Snow
 Full Weather Forecast »
 5-day forecast
-0.1"
+0.2"
 Today
 0"
-46°F
-35°F
+48°F
+34°F
 Mon
 0"
-52°F
+53°F
 45°F
 Tue
-0"
+0.2"
 49°F
-24°F
+23°F
 Wed
 0"
 28°F
-17°F
+15°F
 Thu
-0.1"
-38°F
+0"
+35°F
 21°F
 Snow depth
 Base
@@ -78,11 +78,11 @@ Summit
 Base depth is at 71% of historical average for this time of year (typical: 21").
 Lifts & terrain
 Lifts Open
-3 / 7
+4 / 7
 Runs Open
-6 / 20
+7 / 20
 Percent open
-30
+35
 %
 Provide Feedback on the Snow Report
 Powder Alerts for Sugar Mountain Resort
@@ -93,7 +93,7 @@ SkiGPT
 How are conditions at Sugar Mountain Resort now? Is it worth skiing at Sugar Mountain Resort today?
 Firsthand Report
 All Firsthand Reports »
-21 days ago
+22 days ago
 A great Friday day trip 11/20
 Resort Overview
 Overview »
@@ -126,9 +126,9 @@ Virginia
 Snowshoe Mountain
 West Virginia
 Related News
-16 Resorts, Endless Powder: Discover the Pure Magic of Skiing in Utah
-Lake Placid: Where a Perfect Ski Getaway is Guaranteed, El Niño or Not
-You came for the game, Stay for The Greatest Snow on Earth®
+Mammoth Lakes: A Winter Destination Like No Other
+Jackson Hole–Two Mountains, One Great Resort
+Sun Valley Resort: America’s Original Destination Ski Resort
 Top Ski Town Celebrations for New Year's Eve
 What's New for the 2025-26 Ski Season
 Contact OnTheSnow /
