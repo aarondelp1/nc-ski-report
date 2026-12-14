@@ -28,20 +28,21 @@ Trail Map
 Snow Planner
 Lift Tickets
 Snow & Ski Conditions Sugar Mountain Resort
-Snow Report Last Updated: Dec 13.
-The Sugar Mountain Resort snow report for Dec 13 is a 15" base depth with 4 of 7 lifts open. Please note ski conditions and snowfall at Sugar Mountain Resort are sourced directly from the ski resort and are only recorded during the official ski season's opening to closing dates.
+Snow Report Last Updated: Dec 14.
+Before putting on your skis, check the snow conditions at Sugar Mountain Resort one last time.
+Depth and quality of the snow, date of the last snowfall, today's weather, temperature, wind... all the information you are looking for to have a great day of skiing. Please note Sugar Mountain Resort snow reports are sourced directly from the ski resort and are only recorded during the official ski season's opening to closing dates.
 Recent Snowfall
 Historical Data »
 5-day total
 3"
-0"
-Wed
 0"
 Thu
 3"
 Fri
 0"
 Sat
+0"
+Sun
 0"
 Today
 Forecasted Snow
@@ -50,40 +51,29 @@ Full Weather Forecast »
 0.2"
 Today
 0"
-48°F
-34°F
-Mon
-0"
-53°F
-45°F
+55°F
+44°F
 Tue
-0.2"
-49°F
+0"
+51°F
 23°F
 Wed
 0"
-28°F
-15°F
+26°F
+18°F
 Thu
-0"
+0.2"
 35°F
-21°F
-Snow depth
-Base
-4,100'
-15"
-Summit
-5,300'
-30"
-Base depth is at 71% of historical average for this time of year (typical: 21").
+20°F
+Fri
+0"
+34°F
+20°F
 Lifts & terrain
 Lifts Open
-4 / 7
+0 / 7
 Runs Open
-7 / 20
-Percent open
-35
-%
+- / 20
 Provide Feedback on the Snow Report
 Powder Alerts for Sugar Mountain Resort
 Get an email the day Sugar Mountain Resort reports 2" or more of new snow.
@@ -126,9 +116,9 @@ Virginia
 Snowshoe Mountain
 West Virginia
 Related News
-Mammoth Lakes: A Winter Destination Like No Other
-Jackson Hole–Two Mountains, One Great Resort
-Sun Valley Resort: America’s Original Destination Ski Resort
+The Greatest Snow on Earth®: Your Complete Guide to Skiing Utah
+Alpe d'Huez and Les 2 Alpes: The French Resorts to Discover This Winter
+Enjoy the Best of Both Worlds in Innsbruck, Austria With the SKI Plus CITY Pass
 Top Ski Town Celebrations for New Year's Eve
 What's New for the 2025-26 Ski Season
 Contact OnTheSnow /
