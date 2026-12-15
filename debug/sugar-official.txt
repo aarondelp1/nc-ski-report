@@ -91,15 +91,15 @@ Details
 Ski and Snowboard Adult Race League
 Details
 BASE
-50.5&deg;
-HI: 51.1&deg;
-LO: 46.4&deg;
-12/14/26 8:36am
+46.5&deg;
+HI: 51.9&deg;
+LO: 46.5&deg;
+12/15/26 6:31am
 SUMMIT
-46.0&deg;
-HI: 47.6&deg;
-LO: -21.7&deg;
-12/14/26 8:54am
+43.9&deg;
+HI: 47.5&deg;
+LO: 43.8&deg;
+12/15/26 6:49am
 AveryWeather.com
 Weather.com
 NUMBER OF
@@ -122,9 +122,6 @@ Sugar Mountain Resort, Inc.
 1009 Sugar Mountain Drive
 Sugar Mountain, NC 28604
 828-898-4521
-15 Dec
-Santa at Sugar
-at 00:00AM, Tuesday 15 December 2026
 16 Dec
 Santa Ski Snowboard Day
 at 00:00AM, Wednesday 16 December 2026
@@ -134,6 +131,9 @@ at 16:00PM, Saturday 19 December 2026
 26 Dec
 Live: The Lucky Strikes
 at 16:00PM, Saturday 26 December 2026
+27 Dec
+Live: Ethan White
+at 16:00PM, Sunday 27 December 2026
 See What's Open ~ Sugar Mountain Slopes and Lifts
 Day Session Report
 Last Updated: Monday, December 14, 2026 8:30am

@@ -28,7 +28,7 @@ Trail Map
 Snow Planner
 Lift Tickets
 Snow & Ski Conditions Massanutten
-Snow Report Last Updated: Dec 13.
+Snow Report Last Updated: Dec 14.
 Before putting on your skis, check the snow conditions at Massanutten one last time.
 Depth and quality of the snow, date of the last snowfall, today's weather, temperature, wind... all the information you are looking for to have a great day of skiing. Please note Massanutten snow reports are sourced directly from the ski resort and are only recorded during the official ski season's opening to closing dates.
 Closed
@@ -40,8 +40,6 @@ Historical Data »
 5-day total
 0"
 0"
-Wed
-0"
 Thu
 0"
 Fri
@@ -49,30 +47,32 @@ Fri
 Sat
 0"
 Sun
+0"
+Mon
 Forecasted Snow
 Full Weather Forecast »
 5-day forecast
-0"
+0.1"
 Today
-0"
-55°F
-50°F
-Tue
-0"
-57°F
-36°F
+0.1"
+58°F
+38°F
 Wed
 0"
-38°F
-26°F
+37°F
+30°F
 Thu
 0"
 40°F
 24°F
 Fri
 0"
-44°F
-28°F
+42°F
+27°F
+Sat
+0"
+36°F
+29°F
 Provide Feedback on the Snow Report
 Powder Alerts for Massanutten
 Get an email the day Massanutten reports 2" or more of new snow.
@@ -87,7 +87,7 @@ Ryan from Virginia
 2/24/26. Snow coverage was good on all trails. Slick hard pack underneath some soft man made snow they blew last 24 hours. Long range forecast not looking good for Mid Atlantic, so get it while you can. Only a few weeks left, then 8 months of waiting for ski season to show back up again!
 Webcams
 See All Cams »
-5 minutes ago
+14 hours ago
 Cloud Camera
 Resort Overview
 Overview »
@@ -121,9 +121,9 @@ Seven Springs
 Pennsylvania
 Related News
 5 Ways To Experience a Montana Winter
-16 Resorts, Endless Powder: Discover the Pure Magic of Skiing in Utah
-The Perfect Family Ski Vacation: Ski Deer Valley, Stay in Heber Valley
-Bucket-List-Worthy Ski Experiences in Oregon
+Park City, Utah—Year-Round Play, the Mountainkind™ Way
+Experience British Columbia: Four Bucket-List-Worthy Ski Adventures
+The Best Après-Ski Bars in America
 2026/27 Indy Pass Buyer's Guide
 Contact OnTheSnow /
 Advertise

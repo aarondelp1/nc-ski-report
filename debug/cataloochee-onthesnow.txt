@@ -28,14 +28,12 @@ Trail Map
 Snow Planner
 Lift Tickets
 Snow & Ski Conditions Cataloochee Ski Area
-Snow Report Last Updated: Dec 13.
-The Cataloochee Ski Area snow report for Dec 13 is a 4" base depth with 2 of 5 lifts open. Please note ski conditions and snowfall at Cataloochee Ski Area are sourced directly from the ski resort and are only recorded during the official ski season's opening to closing dates.
+Snow Report Last Updated: Dec 14.
+The Cataloochee Ski Area snow report for Dec 14 is a 4" base depth with 0 of 5 lifts open. Please note ski conditions and snowfall at Cataloochee Ski Area are sourced directly from the ski resort and are only recorded during the official ski season's opening to closing dates.
 Recent Snowfall
 Historical Data »
 5-day total
 0"
-0"
-Wed
 0"
 Thu
 0"
@@ -44,30 +42,32 @@ Fri
 Sat
 0"
 Sun
+0"
+Mon
 Forecasted Snow
 Full Weather Forecast »
 5-day forecast
-0"
+0.3"
 Today
-0"
-54°F
-46°F
-Tue
 0"
 49°F
 22°F
 Wed
 0"
-31°F
-22°F
+30°F
+17°F
 Thu
+0.3"
+32°F
+21°F
+Fri
+0"
+42°F
+20°F
+Sat
 0"
 32°F
 22°F
-Fri
-0"
-40°F
-20°F
 Snow depth
 Base
 4,660'
@@ -75,16 +75,16 @@ Base
 Summit
 5,400'
 8"
-Base depth is at 15% of historical average for this time of year (typical: 26").
+Base depth is at 17% of historical average for this time of year (typical: 23").
 Snow Reporter Comments
 Will reopen once snowmaking resumes and conditions allow.
 Lifts & terrain
 Lifts Open
-2 / 5
+0 / 5
 Runs Open
-5 / 18
+0 / 18
 Percent open
-28
+0
 %
 Provide Feedback on the Snow Report
 Powder Alerts for Cataloochee Ski Area
@@ -95,7 +95,7 @@ SkiGPT
 How are conditions at Cataloochee Ski Area now? Is it worth skiing at Cataloochee Ski Area today?
 Firsthand Report
 All Firsthand Reports »
-14 days ago
+15 days ago
 Cover remains thin as the season gets started. Conditions are variable and day to day based on the weather. If they arent able to blow snow this week, be prepared for a few patches of brown snow.
 Resort Overview
 Overview »
@@ -126,10 +126,10 @@ Virginia
 Snowshoe Mountain
 West Virginia
 Related News
-Alpe d'Huez and Les 2 Alpes: The French Resorts to Discover This Winter
-5 Ways To Experience a Montana Winter
 Experience Telluride—the Soul of the Mountains
-Ski, Explore, and Experience Innsbruck All on One Pass
+Lake Placid: Where a Perfect Ski Getaway is Guaranteed, El Niño or Not
+Bucket-List-Worthy Ski Experiences in Oregon
+16 Resorts, Endless Powder: Discover the Pure Magic of Skiing in Utah
 2026/27 Indy Pass Buyer's Guide
 Contact OnTheSnow /
 Advertise
