@@ -28,14 +28,12 @@ Trail Map
 Snow Planner
 Lift Tickets
 Snow & Ski Conditions Cataloochee Ski Area
-Snow Report Last Updated: Dec 15.
-The Cataloochee Ski Area snow report for Dec 15 is a 4" base depth with 0 of 5 lifts open. Please note ski conditions and snowfall at Cataloochee Ski Area are sourced directly from the ski resort and are only recorded during the official ski season's opening to closing dates.
+Snow Report Last Updated: Dec 16.
+The Cataloochee Ski Area snow report for Dec 16 is a 10" base depth with 3 of 5 lifts open. Please note ski conditions and snowfall at Cataloochee Ski Area are sourced directly from the ski resort and are only recorded during the official ski season's opening to closing dates.
 Recent Snowfall
 Historical Data »
 5-day total
-0"
-0"
-Fri
+2"
 0"
 Sat
 0"
@@ -44,6 +42,8 @@ Sun
 Mon
 0"
 Tue
+2"
+Today
 Forecasted Snow
 Full Weather Forecast »
 5-day forecast
@@ -54,37 +54,37 @@ Today
 18°F
 Thu
 0.6"
-31°F
-24°F
+34°F
+28°F
 Fri
 0"
-40°F
-21°F
+39°F
+19°F
 Sat
 0"
-35°F
-22°F
+37°F
+21°F
 Sun
 0"
 46°F
-23°F
+22°F
 Snow depth
 Base
 4,660'
-4"
+10"
 Summit
 5,400'
-8"
-Base depth is at 17% of historical average for this time of year (typical: 23").
+15"
+Base depth is at 43% of historical average for this time of year (typical: 23").
 Snow Reporter Comments
 Will reopen once snowmaking resumes and conditions allow.
 Lifts & terrain
 Lifts Open
-0 / 5
+3 / 5
 Runs Open
-0 / 18
+6 / 18
 Percent open
-0
+33
 %
 Provide Feedback on the Snow Report
 Powder Alerts for Cataloochee Ski Area
@@ -126,10 +126,10 @@ Virginia
 Snowshoe Mountain
 West Virginia
 Related News
-5 Ways To Experience a Montana Winter
-16 Resorts, Endless Powder: Discover the Pure Magic of Skiing in Utah
-Ski, Explore, and Experience Innsbruck All on One Pass
-From North America to Verbier: Make Your Epic Pass Truly Epic
+The Perfect Family Ski Vacation: Ski Deer Valley, Stay in Heber Valley
+Alpe d'Huez and Les 2 Alpes: The French Resorts to Discover This Winter
+Sushi, Shopping and Onsen: The Perfect End to a Hokkaido Ski Trip at New Chitose Airport
+Enjoy the Best of Both Worlds in Innsbruck, Austria With the SKI Plus CITY Pass
 2026/27 Indy Pass Buyer's Guide
 Contact OnTheSnow /
 Advertise
