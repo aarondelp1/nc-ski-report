@@ -88,20 +88,21 @@ New Year s Eve Celebration
 Details
 Santa Ski & Snowboard Day
 Details
-Ski and Snowboard Adult Race League
+Reopening December 16!
 Details
 BASE
-46.5&deg;
-HI: 51.9&deg;
-LO: 46.5&deg;
-12/15/26 6:31am
+20.8&deg;
+HI: 21.1&deg;
+LO: 20.6&deg;
+12/16/26 12:26am
 SUMMIT
-43.9&deg;
-HI: 47.5&deg;
-LO: 43.8&deg;
-12/15/26 6:49am
+15.8&deg;
+HI: 16.2&deg;
+LO: 15.8&deg;
+12/16/26 12:44am
 AveryWeather.com
 Weather.com
+SNOWMAKING IN PROGRESS
 NUMBER OF
 LIFTS OPEN
 0 ( MAP )
@@ -109,22 +110,23 @@ NUMBER OF
 SLOPES OPEN
 0 ( MAP )
 SNOWFALL
+LAST 24 HOURS
+Snowing
+SNOWFALL
 LAST STORM
 3" (12-11-2026)
 ANNUAL
 SNOWFALL
 14"
-The slopes are temporarily closed, but expect to reopen this Wednesday. Snowmaking will resume as soon as temperatures allow.
+Reopening Wednesday, December 16 with skiing and riding from 9am-4:30pm and 6-10pm!
+Snowmaking is in progress.
 Ice skating is open with sessions at 10am, 12pm, 2pm, 4pm, 6pm, and 8pm.
 The Tubing Park is expected to open this weekend.
-Monday, December 14, 2026 8:31am
+Tuesday, December 15, 2026 3:35pm
 Sugar Mountain Resort, Inc.
 1009 Sugar Mountain Drive
 Sugar Mountain, NC 28604
 828-898-4521
-16 Dec
-Santa Ski Snowboard Day
-at 00:00AM, Wednesday 16 December 2026
 19 Dec
 Live: Toe River Bandits
 at 16:00PM, Saturday 19 December 2026
@@ -134,9 +136,12 @@ at 16:00PM, Saturday 26 December 2026
 27 Dec
 Live: Ethan White
 at 16:00PM, Sunday 27 December 2026
+31 Dec
+New Year's Eve Celebration
+at 21:00PM, Thursday 31 December 2026
 See What's Open ~ Sugar Mountain Slopes and Lifts
 Day Session Report
-Last Updated: Monday, December 14, 2026 8:30am
+Last Updated: Tuesday, December 15, 2026 8:03am
 Lifts
 Summit Express
 Easy Street Express
