@@ -28,14 +28,12 @@ Trail Map
 Snow Planner
 Lift Tickets
 Snow & Ski Conditions Sugar Mountain Resort
-Snow Report Last Updated: Dec 16.
-The Sugar Mountain Resort snow report for Dec 16 is a 15" base depth with 4 of 7 lifts open. Please note ski conditions and snowfall at Sugar Mountain Resort are sourced directly from the ski resort and are only recorded during the official ski season's opening to closing dates.
+Snow Report Last Updated: Dec 17.
+The Sugar Mountain Resort snow report for Dec 17 is a 20" base depth with 4 of 7 lifts open. Please note ski conditions and snowfall at Sugar Mountain Resort are sourced directly from the ski resort and are only recorded during the official ski season's opening to closing dates.
 Recent Snowfall
 Historical Data »
 5-day total
 3"
-0"
-Sat
 0"
 Sun
 0"
@@ -44,45 +42,47 @@ Mon
 Tue
 3"
 Wed
+0"
+Today
 Forecasted Snow
 Full Weather Forecast »
 5-day forecast
 0.1"
 Today
 0.1"
-30°F
-23°F
+31°F
+20°F
 Fri
 0"
-33°F
-20°F
+30°F
+24°F
 Sat
 0"
-33°F
-22°F
+32°F
+21°F
 Sun
 0"
-38°F
+43°F
 22°F
 Mon
 0"
-51°F
-28°F
+50°F
+31°F
 Snow depth
 Base
 4,100'
-15"
+20"
 Summit
 5,300'
-40"
-Base depth is at 71% of historical average for this time of year (typical: 21").
+50"
+Base depth is at 94% of historical average for this time of year (typical: 21").
 Lifts & terrain
 Lifts Open
 4 / 7
 Runs Open
-7 / 20
+9 / 20
 Percent open
-35
+45
 %
 Provide Feedback on the Snow Report
 Powder Alerts for Sugar Mountain Resort
@@ -126,9 +126,9 @@ Virginia
 Snowshoe Mountain
 West Virginia
 Related News
-Park City, Utah—Year-Round Play, the Mountainkind™ Way
-Sun Valley Resort: America’s Original Destination Ski Resort
 Trade Lift Lines for Laps in Snowmass
+16 Resorts, Endless Powder: Discover the Pure Magic of Skiing in Utah
+Ski South Tyrol: Where the Alps Meet Italian Dolce Vita
 Top Ski Town Celebrations for New Year's Eve
 What's New for the 2025-26 Ski Season
 Contact OnTheSnow /

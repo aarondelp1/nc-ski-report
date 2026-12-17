@@ -91,15 +91,15 @@ Details
 We re Open!
 Details
 BASE
-24.8&deg;
-HI: 25.2&deg;
-LO: 24.8&deg;
-12/17/26 12:21am
+24.9&deg;
+HI: 25.8&deg;
+LO: 20.7&deg;
+12/17/26 7:36am
 SUMMIT
-20.7&deg;
-HI: 20.9&deg;
-LO: 20.4&deg;
-12/17/26 12:39am
+21.4&deg;
+HI: 27.2&deg;
+LO: 20.0&deg;
+12/17/26 7:54am
 AveryWeather.com
 Weather.com
 SNOWMAKING IN PROGRESS
@@ -108,7 +108,7 @@ LIFTS OPEN
 4 ( MAP )
 NUMBER OF
 SLOPES OPEN
-7 ( MAP )
+9 ( MAP )
 SNOWFALL
 LAST 24 HOURS
 3"
@@ -117,16 +117,17 @@ LAST STORM
 3" (12-16-2026)
 AVERAGE
 DEPTH
-15" 40"
+20" 50"
 ANNUAL
 SNOWFALL
 17"
 Manmade Powder
 & Frozen Granular
 Snowmaking is in progress.
+Holiday rates begin today.
 Ice skating is open with sessions at 10am, 12pm, 2pm, 4pm, 6pm, and 8pm.
 The Tubing Park is expected to open this weekend.
-Wednesday, December 16, 2026 4:19pm
+Thursday, December 17, 2026 7:47am
 Sugar Mountain Resort, Inc.
 1009 Sugar Mountain Drive
 Sugar Mountain, NC 28604
@@ -144,8 +145,8 @@ at 16:00PM, Sunday 27 December 2026
 New Year's Eve Celebration
 at 21:00PM, Thursday 31 December 2026
 See What's Open ~ Sugar Mountain Slopes and Lifts
-Night Session Report
-Last Updated: Wednesday, December 16, 2026 4:16pm
+Day Session Report
+Last Updated: Thursday, December 17, 2026 7:46am
 Lifts
 Summit Express
 Easy Street Express
