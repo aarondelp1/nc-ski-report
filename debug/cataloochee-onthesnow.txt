@@ -43,23 +43,23 @@ Mon
 0"
 Tue
 2"
-Today
+Wed
 Forecasted Snow
 Full Weather Forecast »
 5-day forecast
-0.6"
+0.7"
 Today
 0"
 31°F
-18°F
+17°F
 Thu
-0.6"
-34°F
-28°F
+0.7"
+32°F
+24°F
 Fri
 0"
-39°F
-19°F
+40°F
+21°F
 Sat
 0"
 37°F
@@ -95,7 +95,7 @@ SkiGPT
 How are conditions at Cataloochee Ski Area now? Is it worth skiing at Cataloochee Ski Area today?
 Firsthand Report
 All Firsthand Reports »
-16 days ago
+17 days ago
 Cover remains thin as the season gets started. Conditions are variable and day to day based on the weather. If they arent able to blow snow this week, be prepared for a few patches of brown snow.
 Resort Overview
 Overview »
@@ -126,10 +126,10 @@ Virginia
 Snowshoe Mountain
 West Virginia
 Related News
-The Perfect Family Ski Vacation: Ski Deer Valley, Stay in Heber Valley
-Alpe d'Huez and Les 2 Alpes: The French Resorts to Discover This Winter
-Sushi, Shopping and Onsen: The Perfect End to a Hokkaido Ski Trip at New Chitose Airport
+Sun Valley Resort: America’s Original Destination Ski Resort
 Enjoy the Best of Both Worlds in Innsbruck, Austria With the SKI Plus CITY Pass
+Park City, Utah—Year-Round Play, the Mountainkind™ Way
+From North America to Verbier: Make Your Epic Pass Truly Epic
 2026/27 Indy Pass Buyer's Guide
 Contact OnTheSnow /
 Advertise

@@ -86,20 +86,20 @@ Sports Shop
 Current Conditions
 New Year s Eve Celebration
 Details
-Santa Ski & Snowboard Day
+Take A Lesson!
 Details
 We re Open!
 Details
 BASE
-19.5&deg;
-HI: 21.1&deg;
+19.2&deg;
+HI: 23.3&deg;
 LO: 18.7&deg;
-12/16/26 11:41am
+12/16/26 6:36pm
 SUMMIT
-15.4&deg;
-HI: 16.6&deg;
+15.3&deg;
+HI: 20.6&deg;
 LO: 13.8&deg;
-12/16/26 11:59am
+12/16/26 6:54pm
 AveryWeather.com
 Weather.com
 SNOWMAKING IN PROGRESS
@@ -111,13 +111,13 @@ SLOPES OPEN
 7 ( MAP )
 SNOWFALL
 LAST 24 HOURS
-Snowing
+3"
 SNOWFALL
 LAST STORM
 3" (12-16-2026)
 AVERAGE
 DEPTH
-10" 30"
+15" 40"
 ANNUAL
 SNOWFALL
 17"
@@ -126,9 +126,7 @@ Manmade Powder
 Snowmaking is in progress.
 Ice skating is open with sessions at 10am, 12pm, 2pm, 4pm, 6pm, and 8pm.
 The Tubing Park is expected to open this weekend.
-It’s Santa Ski and Snowboard Day!
-Watauga, Mitchell, Johnson, and Carter County Schools receive snow day rates today.
-Wednesday, December 16, 2026 7:15am
+Wednesday, December 16, 2026 4:19pm
 Sugar Mountain Resort, Inc.
 1009 Sugar Mountain Drive
 Sugar Mountain, NC 28604
@@ -146,8 +144,8 @@ at 16:00PM, Sunday 27 December 2026
 New Year's Eve Celebration
 at 21:00PM, Thursday 31 December 2026
 See What's Open ~ Sugar Mountain Slopes and Lifts
-Day Session Report
-Last Updated: Wednesday, December 16, 2026 7:08am
+Night Session Report
+Last Updated: Wednesday, December 16, 2026 4:16pm
 Lifts
 Summit Express
 Easy Street Express

@@ -52,7 +52,7 @@ Mon
 0"
 Tue
 0"
-Today
+Wed
 Forecasted Snow
 Full Weather Forecast »
 5-day forecast
@@ -60,23 +60,23 @@ Full Weather Forecast »
 Today
 1"
 23°F
-16°F
+18°F
 Thu
 0.5"
-28°F
+29°F
 19°F
 Fri
-0.8"
-27°F
+1"
+29°F
 14°F
 Sat
 0"
-31°F
-10°F
+32°F
+12°F
 Sun
 0"
-37°F
-13°F
+35°F
+15°F
 Snow Reporter Comments
 OPERATIONAL UPDATE 12/15/26: Let’s get this party started! We’re officially kicking off our winter season this Friday, Dec. 18th at 9AM! Our mountain operations team has been doing everything in their power to make it happen for us, and Mother Nature is finally cooperating, with an extended snowmaking window arriving this evening and lasting into the weekend.
 Terrain will be limited in the early going, but the good times will not! Expect Ballhooter and Skidder to be our first lifts to spin, with Powder Monkey likely coming along at some point over the weekend. We’ll be starting off with one primary, green route down the mountain but our snowmakers will be taking advantage of every minute of cold temperatures to expand terrain as quickly as possible.
@@ -126,9 +126,9 @@ Maryland
 Seven Springs
 Pennsylvania
 Related News
-Experience Telluride—the Soul of the Mountains
-Enjoy the Best of Both Worlds in Innsbruck, Austria With the SKI Plus CITY Pass
-Sushi, Shopping and Onsen: The Perfect End to a Hokkaido Ski Trip at New Chitose Airport
+From North America to Verbier: Make Your Epic Pass Truly Epic
+Experience British Columbia: Four Bucket-List-Worthy Ski Adventures
+The Best Après-Ski Bars in America
 The Best North America Ski Resorts for the Holidays
 Ski Pass Comparison: Ikon Pass vs. Epic Pass
 Contact OnTheSnow /
