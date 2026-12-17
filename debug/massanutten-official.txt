@@ -42,9 +42,9 @@ Lodging Options
 Groups
 FAQs
 Event Calendar
-Featured Events
 All Upcoming Events
 New
+Featured Events
 Classes
 Things to Do
 Skiing & Snowboarding
@@ -115,9 +115,9 @@ Lodging Options
 Groups
 FAQs
 Event Calendar
-Featured Events
 All Upcoming Events
 New
+Featured Events
 Classes
 Things to Do
 Waterpark
@@ -189,9 +189,9 @@ Lodging Options
 Groups
 FAQs
 Event Calendar
-Featured Events
 All Upcoming Events
 New
+Featured Events
 Classes
 Things to Do
 Waterpark
@@ -263,9 +263,9 @@ Lodging Options
 Groups
 FAQs
 Event Calendar
-Featured Events
 All Upcoming Events
 New
+Featured Events
 Classes
 Things to Do
 Skiing & Snowboarding
@@ -336,9 +336,9 @@ Lodging Options
 Groups
 FAQs
 Event Calendar
-Featured Events
 All Upcoming Events
 New
+Featured Events
 Classes
 Things to Do
 Waterpark
