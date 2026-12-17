@@ -91,15 +91,15 @@ Details
 We re Open!
 Details
 BASE
-19.2&deg;
-HI: 23.3&deg;
-LO: 18.7&deg;
-12/16/26 6:36pm
+24.8&deg;
+HI: 25.2&deg;
+LO: 24.8&deg;
+12/17/26 12:21am
 SUMMIT
-15.3&deg;
-HI: 20.6&deg;
-LO: 13.8&deg;
-12/16/26 6:54pm
+20.7&deg;
+HI: 20.9&deg;
+LO: 20.4&deg;
+12/17/26 12:39am
 AveryWeather.com
 Weather.com
 SNOWMAKING IN PROGRESS
