@@ -29,8 +29,8 @@ Trail Map
 Snow Planner
 Lift Tickets
 Closed for the day · First chair tomorrow 9:00 AM
-Surface: Packed Powder
-Snow Report Last Updated: Dec 17
+Surface: Machine Groomed
+Updated today
 No new snow in the last three days. Little or no snow is forecast over the next 7 days.
 0"
 new snow in 24 hr
@@ -41,7 +41,7 @@ Usually 29"
 lifts open today
 6 of 9
 runs open today · 100%
-2 months ago
+10 minutes ago
 Slope Cam
 Lift and run breakdown Provide Feedback on the Snow Report
 Appalachian Ski Mountain snowfall
@@ -50,7 +50,7 @@ Last 7 days
 0"
 Reported by the resort
 Next 7 days
-0"
+1"
 Dec 19 to Dec 25
 Reported
 Forecast · Select a day for details
@@ -81,6 +81,7 @@ We
 23
 Th
 24
+1"
 Fr
 25
 Powder Alerts for Appalachian Ski Mountain
@@ -118,17 +119,17 @@ Wind
 Summit
 3,999'
 26°
-Feels like 16°
-Wind 11 mph NW , Gusts 33 mph
-11 mph NW
-Gusts 33 mph
+Feels like 18°
+Wind 10 mph NW , Gusts 32 mph
+10 mph NW
+Gusts 32 mph
 Base
 3,635'
-27°
-Feels like 18°
-Wind 10 mph NW , Gusts 33 mph
-10 mph NW
-Gusts 33 mph
+28°
+Feels like 20°
+Wind 9 mph NW , Gusts 32 mph
+9 mph NW
+Gusts 32 mph
 Full forecast and hourly detail
 Ask about Appalachian Ski Mountain
 SkiGPT knows this resort’s report, forecast, terrain and season history.
@@ -138,7 +139,7 @@ Cameras
 4 cameras
 All cameras
 Slope Cam
-79 days ago
+10 min ago
 Slope Cam
 Slope Cam
 Slope Image
@@ -164,14 +165,14 @@ Virginia
 Snowshoe Mountain
 West Virginia
 Snow & Ski Conditions Appalachian Ski Mountain
-Snow Report Last Updated: Dec 17.
-The Appalachian Ski Mountain snow report for Dec 17 is a 24" snow depth with 5 of 6 lifts open. Please note ski conditions and snowfall at Appalachian Ski Mountain are sourced directly from the ski resort and are only recorded during the official ski season's opening to closing dates.
+Snow Report Last Updated: Dec 18.
+The Appalachian Ski Mountain snow report for Dec 18 is a 24" snow depth with 5 of 6 lifts open. Please note ski conditions and snowfall at Appalachian Ski Mountain are sourced directly from the ski resort and are only recorded during the official ski season's opening to closing dates.
 Related News
-Alpe d'Huez and Les 2 Alpes: The French Resorts to Discover This Winter
-Trade Lift Lines for Laps in Snowmass
-5 Ways To Experience a Montana Winter
-Crested Butte Is a Colorado Ski Trip at Its Best
-Lake Placid: Where a Perfect Ski Getaway is Guaranteed, El Niño or Not
+Mammoth Lakes: A Winter Destination Like No Other
+16 Resorts, Endless Powder: Discover the Pure Magic of Skiing in Utah
+Bucket-List-Worthy Ski Experiences in Oregon
+Ski, Explore, and Experience Innsbruck All on One Pass
+Experience British Columbia: Four Bucket-List-Worthy Ski Adventures
 Contact OnTheSnow /
 Advertise
 Sign Up For Our Newsletter

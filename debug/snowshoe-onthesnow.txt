@@ -32,20 +32,31 @@ Snow Planner
 Lift Tickets
 Lift Access
 Ski Vacations
-Closed
-·
-Snowshoe Mountain is closed for the season.
-Projected reopening: Dec 18.
+Open · 9:00 AM to 4:30 PM
+Surface: Machine Groomed
+Updated today
+1" of fresh snow today.
+1"
+new snow in 24 hr
+0"
+base
+Usually 31"
+3 of 14
+lifts open
+5 of 61
+runs open · 8%
+Lift and run breakdown Provide Feedback on the Snow Report
 A note from Snowshoe Mountain
 See Snowshoe offers
-Can't wait to see you around the mountain soon!
+Hip hip hooray, it's FINALLY Opening Day folks! We're stoked to be back out on the slopes with you all. We're starting the season with limited terrain, so be mindful of those around you and keep the safety code in mind. The stoke is high, but let's look out for one another and enjoy the long awaited joys of being back on the snow. Our Mountain Ops crew has worked hard to make today happen and will continue to expand terrain as quickly as possible. Here's to a great first day back! We'll catch you all at that first rope drop party on Heisler. See you out there! Cross Cut will open with some features as a hike park for today.
+Read more
 Snowshoe Mountain snowfall
 Snow history
 Last 7 days
-0"
+1"
 Reported by the resort
 Next 7 days
-0"
+5"
 Dec 19 to Dec 25 · forecast at 3,799' mid-mountain
 Reported
 Forecast · Select a day for details
@@ -75,39 +86,76 @@ Tu
 22
 We
 23
+1"
 Th
 24
+4"
 Fr
 25
+Today:
+1" reported by the resort in the past 24 hours, and 1" forecast for the whole day.
 Powder Alerts for Snowshoe Mountain
 Get an email the day Snowshoe Mountain reports 2" or more of new snow.
 Email Address Alert me
 You'll be signed up for Powder Alerts and our weekly newsletter. Unsubscribe anytime. Privacy Policy
 Snowshoe Mountain lifts and terrain
-Currently closed.
 Skiable terrain
 257 acres
+12 acres open
 Terrain parks
 4
+0 of 4 open
 Terrain by difficulty
 Beginner
-40% · 24 runs
+4 of 24 open
+16%
 Intermediate
-33% · 20 runs
+1 of 20 open
+5%
 Advanced
-25% · 15 runs
+0 of 15 open
+0%
 Expert
-2% · 1 runs
+0 of 1 open
+0%
 Lift hours
-Closed today
-Usual hours
 9:00 AM to 4:30 PM
 Every day
 Night skiing
 4:30 PM to 9:00 PM Every day
 View trail map
+Lift and run status
+From Snowshoe Mountain's report, updated 11:14 AM
+Lifts
+3 of 14 running
+Ballhooter
+High-speed quad
+Skidder
+Triple
+Wonder Carpet
+Surface lift
+Powder Monkey
+Quad
+Delayed
+Show closed lifts (10)
+Runs
+5 of 65 open
+Open 5
+Beginner 4/25
+Intermediate 1/20
+Expert 0/16
+Beginner
+Heisler Way
+Beginner
+Mid Whistlepunk
+Beginner
+Skidder
+Beginner
+Whiffletree
+Intermediate
+Cross Cut
 On the mountain today
-Lifts 9:00 AM to 4:30 PM
+Now until last chair at 4:30 PM
 Fog from base to summit
 No snow expected before last chair.
 Elevation
@@ -115,15 +163,15 @@ Temperature
 Wind
 Summit
 4,849'
-21°
-Feels like 7°
-Wind 13 mph W , Gusts 30 mph
+20°
+Feels like 6°
+Wind 13 mph W , Gusts 29 mph
 13 mph W
-Gusts 30 mph
+Gusts 29 mph
 Base
 3,346'
-23°
-Feels like 12°
+22°
+Feels like 11°
 Wind 9 mph W , Gusts 33 mph
 9 mph W
 Gusts 33 mph
@@ -131,7 +179,7 @@ Full forecast and hourly detail
 Ask about Snowshoe Mountain
 SkiGPT knows this resort’s report, forecast, terrain and season history.
 SkiGPT
-When does Snowshoe Mountain open? Which resorts near Snowshoe Mountain are open now? How much snow does Snowshoe Mountain get in a typical season?
+Is Snowshoe Mountain worth skiing today? Which runs at Snowshoe Mountain hold the best snow today? Snowshoe Mountain or a nearby resort today?
 Plan Your Trip
 Lift tickets at snowshoemtn.com
 Ski Rental
@@ -157,29 +205,14 @@ Wisp
 Maryland
 Seven Springs
 Pennsylvania
-Cameras
-No cameras at this resort
-Cameras near Snowshoe
-OnTheSnow TV · Live
-No live camera at Snowshoe Mountain
-Watch OnTheSnow TV for live conditions across West Virginia. Or browse cameras at nearby resorts below.
-Watch live
-Watch OnTheSnow TV for live conditions across West Virginia. Or browse cameras at nearby resorts below.
-Live
-OnTheSnow TV (live)
-Canaan Valley: Cam 1
-Timberline: Summit Snow Cam
-Wintergreen: Wintergreen Resort Cam
-Massanutten: Cloud Camera
-Wisp: Base Cam
 Snow & Ski Conditions Snowshoe Mountain
-Snow Report Last Updated: Dec 17.
+Snow Report Last Updated: Dec 18.
 Before putting on your skis, check the snow conditions at Snowshoe Mountain one last time.
 Depth and quality of the snow, date of the last snowfall, today's weather, temperature, wind... all the information you are looking for to have a great day of skiing. Please note Snowshoe Mountain snow reports are sourced directly from the ski resort and are only recorded during the official ski season's opening to closing dates.
 Related News
-Enjoy the Best of Both Worlds in Innsbruck, Austria With the SKI Plus CITY Pass
-You came for the game, Stay for The Greatest Snow on Earth®
-From North America to Verbier: Make Your Epic Pass Truly Epic
+Jackson Hole–Two Mountains, One Great Resort
+The Perfect Family Ski Vacation: Ski Deer Valley, Stay in Heber Valley
+Crested Butte Is a Colorado Ski Trip at Its Best
 The Best North America Ski Resorts for the Holidays
 Ski Pass Comparison: Ikon Pass vs. Epic Pass
 Contact OnTheSnow /
