@@ -30,7 +30,7 @@ Snow Planner
 Lift Tickets
 Temporarily Closed
 Surface: Frozen Granular
-Updated today
+Snow Report Last Updated: Dec 17
 No new snow in the last three days. Little or no snow is forecast over the next 7 days.
 0"
 new snow in 24 hr
@@ -49,11 +49,9 @@ Last 7 days
 Reported by the resort
 Next 7 days
 0"
-Dec 18 to Dec 24
+Dec 19 to Dec 25
 Reported
 Forecast · Select a day for details
-Fr
-11
 Sa
 12
 Su
@@ -64,9 +62,9 @@ Tu
 15
 We
 16
-Today
 Th
 17
+Today
 Fr
 18
 Sa
@@ -81,6 +79,8 @@ We
 23
 Th
 24
+Fr
+25
 Powder Alerts for Beech Mountain Resort
 Get an email the day Beech Mountain Resort reports 2" or more of new snow.
 Email Address Alert me
@@ -105,24 +105,25 @@ Night skiing
 Night skiing
 5:00 PM to 10:00 PM Thu and Fri
 View trail map
-On the mountain tomorrow
-Friday, Dec 18 · whole day
+On the mountain today
+Lifts 9:00 AM to 5:00 PM
 Sunny from base to summit
 Elevation
 Temperature
 Wind
 Summit
 5,505'
-24°
-Wind 9 mph NW , Gusts 28 mph
+22° – 26°
+Feels like 16°
+Wind 9 mph NW , Gusts 29 mph
 9 mph NW
-Gusts 28 mph
+Gusts 29 mph
 Base
 4,675'
-26°
-Wind 6 mph NW , Gusts 28 mph
+24° – 29°
+Wind 6 mph NW , Gusts 29 mph
 6 mph NW
-Gusts 28 mph
+Gusts 29 mph
 Full forecast and hourly detail
 Ask about Beech Mountain Resort
 SkiGPT knows this resort’s report, forecast, terrain and season history.
@@ -152,11 +153,11 @@ Snow & Ski Conditions Beech Mountain Resort
 Snow Report Last Updated: Dec 17.
 The Beech Mountain Resort snow report for Dec 17 is a 2" snow depth with 0 of 10 lifts open. Please note ski conditions and snowfall at Beech Mountain Resort are sourced directly from the ski resort and are only recorded during the official ski season's opening to closing dates.
 Related News
-16 Resorts, Endless Powder: Discover the Pure Magic of Skiing in Utah
 Trade Lift Lines for Laps in Snowmass
 Enjoy the Best of Both Worlds in Innsbruck, Austria With the SKI Plus CITY Pass
-Experience Telluride—the Soul of the Mountains
-You came for the game, Stay for The Greatest Snow on Earth®
+Ski, Explore, and Experience Innsbruck All on One Pass
+Crested Butte Is a Colorado Ski Trip at Its Best
+Jackson Hole–Two Mountains, One Great Resort
 Contact OnTheSnow /
 Advertise
 Sign Up For Our Newsletter

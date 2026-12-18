@@ -40,11 +40,9 @@ Last 7 days
 Reported by the resort
 Next 7 days
 0"
-Dec 18 to Dec 24
+Dec 19 to Dec 25
 Reported
 Forecast · Select a day for details
-Fr
-11
 Sa
 12
 Su
@@ -56,9 +54,9 @@ Tu
 1"
 We
 16
-Today
 Th
 17
+Today
 Fr
 18
 Sa
@@ -73,6 +71,8 @@ We
 23
 Th
 24
+Fr
+25
 Powder Alerts for Winterplace Ski Resort
 Get an email the day Winterplace Ski Resort reports 2" or more of new snow.
 Email Address Alert me
@@ -99,26 +99,25 @@ Mon and Tue
 Wed to Sun
 View trail map
 On the mountain today
-Now until last chair at 9:00 PM
+Lifts 9:00 AM to 9:00 PM
 Fog from base to summit
-No snow expected before last chair.
 Elevation
 Temperature
 Wind
 Summit
 3,599'
-29°
-Feels like 23°
-Wind 7 mph SW , Gusts 12 mph
-7 mph SW
-Gusts 12 mph
+21° – 24°
+Feels like 13°
+Wind 9 mph W , Gusts 27 mph
+9 mph W
+Gusts 27 mph
 Base
 2,995'
-31°
-Feels like 27°
-Wind 4 mph SW , Gusts 12 mph
-4 mph SW
-Gusts 12 mph
+23° – 26°
+Feels like 16°
+Wind 8 mph W , Gusts 27 mph
+8 mph W
+Gusts 27 mph
 Full forecast and hourly detail
 Ask about Winterplace Ski Resort
 SkiGPT knows this resort’s report, forecast, terrain and season history.
@@ -164,10 +163,10 @@ Snow & Ski Conditions Winterplace Ski Resort
 Snow Report Last Updated: Dec 17.
 The Winterplace Ski Resort snow report for Dec 17 is a 12" snow depth with 0 of 11 lifts open. Please note ski conditions and snowfall at Winterplace Ski Resort are sourced directly from the ski resort and are only recorded during the official ski season's opening to closing dates.
 Related News
-From North America to Verbier: Make Your Epic Pass Truly Epic
-Experience Telluride—the Soul of the Mountains
-Trade Lift Lines for Laps in Snowmass
-Ski South Tyrol: Where the Alps Meet Italian Dolce Vita
+Crested Butte Is a Colorado Ski Trip at Its Best
+5 Ways To Experience a Montana Winter
+The Best Après-Ski Bars in America
+Alpe d'Huez and Les 2 Alpes: The French Resorts to Discover This Winter
 2026/27 Indy Pass Buyer's Guide
 Contact OnTheSnow /
 Advertise

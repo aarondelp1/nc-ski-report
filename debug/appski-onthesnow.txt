@@ -30,13 +30,13 @@ Snow Planner
 Lift Tickets
 Closed for the day · First chair tomorrow 9:00 AM
 Surface: Packed Powder
-Updated today
+Snow Report Last Updated: Dec 17
 No new snow in the last three days. Little or no snow is forecast over the next 7 days.
 0"
 new snow in 24 hr
 24"
 base
-Usually 28"
+Usually 29"
 5 of 6
 lifts open today
 6 of 9
@@ -51,11 +51,9 @@ Last 7 days
 Reported by the resort
 Next 7 days
 0"
-Dec 18 to Dec 24
+Dec 19 to Dec 25
 Reported
 Forecast · Select a day for details
-Fr
-11
 Sa
 12
 Su
@@ -66,9 +64,9 @@ Tu
 15
 We
 16
-Today
 Th
 17
+Today
 Fr
 18
 Sa
@@ -83,6 +81,8 @@ We
 23
 Th
 24
+Fr
+25
 Powder Alerts for Appalachian Ski Mountain
 Get an email the day Appalachian Ski Mountain reports 2" or more of new snow.
 Email Address Alert me
@@ -110,25 +110,25 @@ Mon, Tue, Wed, Sat and Sun
 Thu and Fri
 View trail map
 On the mountain tomorrow
-Friday, Dec 18 · whole day
+Saturday, Dec 19 · whole day
+Cloudy from base to summit
 Elevation
-Sky
 Temperature
 Wind
 Summit
 3,999'
-Mostly Sunny
-26° – 30°
-Wind 9 mph W , Gusts 25 mph
-9 mph W
-Gusts 25 mph
+26°
+Feels like 16°
+Wind 11 mph NW , Gusts 33 mph
+11 mph NW
+Gusts 33 mph
 Base
 3,635'
-Cloudy
-27° – 31°
-Wind 8 mph W , Gusts 25 mph
-8 mph W
-Gusts 25 mph
+27°
+Feels like 18°
+Wind 10 mph NW , Gusts 33 mph
+10 mph NW
+Gusts 33 mph
 Full forecast and hourly detail
 Ask about Appalachian Ski Mountain
 SkiGPT knows this resort’s report, forecast, terrain and season history.
@@ -167,11 +167,11 @@ Snow & Ski Conditions Appalachian Ski Mountain
 Snow Report Last Updated: Dec 17.
 The Appalachian Ski Mountain snow report for Dec 17 is a 24" snow depth with 5 of 6 lifts open. Please note ski conditions and snowfall at Appalachian Ski Mountain are sourced directly from the ski resort and are only recorded during the official ski season's opening to closing dates.
 Related News
-From North America to Verbier: Make Your Epic Pass Truly Epic
-Enjoy the Best of Both Worlds in Innsbruck, Austria With the SKI Plus CITY Pass
-Mammoth Lakes: A Winter Destination Like No Other
-Experience British Columbia: Four Bucket-List-Worthy Ski Adventures
-The Best Après-Ski Bars in America
+Alpe d'Huez and Les 2 Alpes: The French Resorts to Discover This Winter
+Trade Lift Lines for Laps in Snowmass
+5 Ways To Experience a Montana Winter
+Crested Butte Is a Colorado Ski Trip at Its Best
+Lake Placid: Where a Perfect Ski Getaway is Guaranteed, El Niño or Not
 Contact OnTheSnow /
 Advertise
 Sign Up For Our Newsletter

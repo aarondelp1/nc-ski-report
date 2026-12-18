@@ -39,11 +39,9 @@ Last 7 days
 Reported by the resort
 Next 7 days
 0"
-Dec 18 to Dec 24 · forecast at 2,260' mid-mountain
+Dec 19 to Dec 25 · forecast at 2,260' mid-mountain
 Reported
 Forecast · Select a day for details
-Fr
-11
 Sa
 12
 Su
@@ -54,9 +52,9 @@ Tu
 15
 We
 16
-Today
 Th
 17
+Today
 Fr
 18
 Sa
@@ -71,6 +69,8 @@ We
 23
 Th
 24
+Fr
+25
 Powder Alerts for Massanutten
 Get an email the day Massanutten reports 2" or more of new snow.
 Email Address Alert me
@@ -98,30 +98,31 @@ Sunday
 Night skiing
 4:30 PM to 9:00 PM Friday
 View trail map
-On the mountain tomorrow
-Friday, Dec 18 · whole day
+On the mountain today
+Lifts 9:00 AM to 5:00 PM
 Sunny from base to summit
 Elevation
 Temperature
 Wind
 Summit
 2,927'
-33° – 37°
-Wind 11 mph W , Gusts 26 mph
-11 mph W
-Gusts 26 mph
+32° – 38°
+Wind 9 mph W , Gusts 25 mph
+9 mph W
+Gusts 25 mph
 Mid-mountain
 2,260'
 35° – 40°
-Wind 8 mph W , Gusts 26 mph
+Feels like 31°
+Wind 8 mph W , Gusts 25 mph
 8 mph W
-Gusts 26 mph
+Gusts 25 mph
 Base
 1,749'
-37° – 41°
-Wind 8 mph W , Gusts 26 mph
-8 mph W
-Gusts 26 mph
+36° – 42°
+Wind 7 mph W , Gusts 25 mph
+7 mph W
+Gusts 25 mph
 Full forecast and hourly detail
 Ask about Massanutten
 SkiGPT knows this resort’s report, forecast, terrain and season history.
@@ -131,7 +132,7 @@ Cameras
 1 camera
 All cameras
 Cloud Camera
-3 hr ago
+12 hr ago
 Nearby Resorts
 View All Nearby Resorts
 Bryce Resort
@@ -157,10 +158,10 @@ Snow Report Last Updated: Dec 17.
 Before putting on your skis, check the snow conditions at Massanutten one last time.
 Depth and quality of the snow, date of the last snowfall, today's weather, temperature, wind... all the information you are looking for to have a great day of skiing. Please note Massanutten snow reports are sourced directly from the ski resort and are only recorded during the official ski season's opening to closing dates.
 Related News
-Experience Telluride—the Soul of the Mountains
-From North America to Verbier: Make Your Epic Pass Truly Epic
-Bucket-List-Worthy Ski Experiences in Oregon
-Trade Lift Lines for Laps in Snowmass
+Experience British Columbia: Four Bucket-List-Worthy Ski Adventures
+Park City, Utah—Year-Round Play, the Mountainkind™ Way
+Lake Placid: Where a Perfect Ski Getaway is Guaranteed, El Niño or Not
+5 Ways To Experience a Montana Winter
 2026/27 Indy Pass Buyer's Guide
 Contact OnTheSnow /
 Advertise
