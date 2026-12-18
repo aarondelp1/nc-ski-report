@@ -1,5 +1,5 @@
 Massanutten Snow Report | OnTheSnow
-Snow Reports Trip Planning Stories SkiGPT
+Snow Reports Trip Planning Stories SkiGPT Live Stream
 US
 US
 UK
@@ -14,91 +14,124 @@ DA
 FR
 NL
 CZ
-Snow Reports Trip Planning Stories SkiGPT
+Snow Reports Trip Planning Stories SkiGPT Live Stream
 United States
 Virginia Massanutten
 Massanutten Snow Report
+Add to your mountains
 Guide
 Snow Report
 Weather
-Cams
+Cameras
 First Hand Reports
 Reviews
 Trail Map
 Snow Planner
 Lift Tickets
-Snow & Ski Conditions Massanutten
-Snow Report Last Updated: Dec 17.
-Before putting on your skis, check the snow conditions at Massanutten one last time.
-Depth and quality of the snow, date of the last snowfall, today's weather, temperature, wind... all the information you are looking for to have a great day of skiing. Please note Massanutten snow reports are sourced directly from the ski resort and are only recorded during the official ski season's opening to closing dates.
 Closed
 ·
 Massanutten is closed for the season.
 Projected reopening: Dec 19.
-Recent Snowfall
-Historical Data »
-5-day total
+Massanutten snowfall
+Snow history
+Last 7 days
 0"
+Reported by the resort
+Next 7 days
 0"
-Sun
-0"
-Mon
-0"
-Tue
-0"
-Wed
-0"
+Dec 18 to Dec 24 · forecast at 2,260' mid-mountain
+Reported
+Forecast · Select a day for details
+Fr
+11
+Sa
+12
+Su
+13
+Mo
+14
+Tu
+15
+We
+16
 Today
-Forecasted Snow
-Full Weather Forecast »
-5-day forecast
-0"
-Today
-0"
-38°F
-20°F
-Fri
-0"
-42°F
-31°F
-Sat
-0"
-37°F
-25°F
-Sun
-0"
-47°F
-25°F
-Mon
-0"
-54°F
-31°F
-Provide Feedback on the Snow Report
+Th
+17
+Fr
+18
+Sa
+19
+Su
+20
+Mo
+21
+Tu
+22
+We
+23
+Th
+24
 Powder Alerts for Massanutten
 Get an email the day Massanutten reports 2" or more of new snow.
 Email Address Alert me
-Yes, I would also like to subscribe to your newsletter for ongoing tips and updates. Privacy Policy
+You'll be signed up for Powder Alerts and our weekly newsletter. Unsubscribe anytime. Privacy Policy
+Massanutten lifts and terrain
+Currently closed.
+Skiable terrain
+82 acres
+Terrain parks
+2
+Terrain by difficulty
+Beginner
+27% · 7 runs
+Intermediate
+43% · 10 runs
+Advanced
+30% · 6 runs
+Lift hours
+Closed today
+Usual hours
+9:00 AM to 5:00 PM
+Mon to Sat
+9:00 AM to 9:00 PM
+Sunday
+Night skiing
+4:30 PM to 9:00 PM Friday
+View trail map
+On the mountain tomorrow
+Friday, Dec 18 · whole day
+Sunny from base to summit
+Elevation
+Temperature
+Wind
+Summit
+2,927'
+33° – 37°
+Wind 11 mph W , Gusts 26 mph
+11 mph W
+Gusts 26 mph
+Mid-mountain
+2,260'
+35° – 40°
+Wind 8 mph W , Gusts 26 mph
+8 mph W
+Gusts 26 mph
+Base
+1,749'
+37° – 41°
+Wind 8 mph W , Gusts 26 mph
+8 mph W
+Gusts 26 mph
+Full forecast and hourly detail
+Ask about Massanutten
+SkiGPT knows this resort’s report, forecast, terrain and season history.
 SkiGPT
-How are conditions at Massanutten now? Is it worth skiing at Massanutten today?
-Firsthand Report
-All Firsthand Reports »
-9 months ago
-Ryan from Virginia
-2/24/26. Snow coverage was good on all trails. Slick hard pack underneath some soft man made snow they blew last 24 hours. Long range forecast not looking good for Mid Atlantic, so get it while you can. Only a few weeks left, then 8 months of waiting for ski season to show back up again!
-Webcams
-See All Cams »
-12 minutes ago
+When does Massanutten open? Which resorts near Massanutten are open now? How much snow does Massanutten get in a typical season?
+Cameras
+1 camera
+All cameras
 Cloud Camera
-Resort Overview
-Overview »
-Dec 19
-Projected Opening
-Mar 14
-Projected Closing
-Massanutten, located in Virginia’s Shenandoah Valley, offers a compact yet dynamic ski experience with 82 acres of skiable terrain. The resort sits between 1,750 ft and 2,925 ft in elevation, with a vertical drop of 1,175 ft and reliable snowmaking across all trails. Though annual snowfall averages 16 inches, the resort’s snowmaking system ensures consistent coverage throughout the season. With 23 trails and 7 lifts, Massanutten is designed to accommodate skiers of all levels.
-Trail difficulty is well balanced: 27% beginner, 43% intermediate, and 30% advanced. Families will appreciate the dedicated learner’s area, two terrain parks, and 14 tubing lanes. The resort also features a halfpipe and six park rails, offering freestyle options for riders looking to mix things up. Night skiing is available across much of the terrain, adding flexibility for late arrivals or those who prefer evening laps.
-Visitors choose Massanutten for its accessibility, variety, and year-round appeal. The resort is part of a larger 6,000-acre property that includes an indoor waterpark, spa, and adventure activities. Whether you're carving down Southern Comfort or relaxing slope-side with panoramic views of the Blue Ridge Mountains, Massanutten delivers a well-rounded mountain experience that’s easy to reach and easy to enjoy.
-Read more »
+3 hr ago
 Nearby Resorts
 View All Nearby Resorts
 Bryce Resort
@@ -119,6 +152,10 @@ Whitetail Resort
 Pennsylvania
 Seven Springs
 Pennsylvania
+Snow & Ski Conditions Massanutten
+Snow Report Last Updated: Dec 17.
+Before putting on your skis, check the snow conditions at Massanutten one last time.
+Depth and quality of the snow, date of the last snowfall, today's weather, temperature, wind... all the information you are looking for to have a great day of skiing. Please note Massanutten snow reports are sourced directly from the ski resort and are only recorded during the official ski season's opening to closing dates.
 Related News
 Experience Telluride—the Soul of the Mountains
 From North America to Verbier: Make Your Epic Pass Truly Epic
@@ -132,5 +169,6 @@ Privacy Policy /
 Terms and Conditions /
 Sitemap /
 Units :
-Metric Imperial /
+Metric Imperial
+/
 Copyright © 1995-2026 Mountain News LLC. All rights reserved.

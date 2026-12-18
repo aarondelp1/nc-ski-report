@@ -1,5 +1,5 @@
 Beech Mountain Resort Snow Report | OnTheSnow
-Snow Reports Trip Planning Stories SkiGPT
+Snow Reports Trip Planning Stories SkiGPT Live Stream
 US
 US
 UK
@@ -14,98 +14,120 @@ DA
 FR
 NL
 CZ
-Snow Reports Trip Planning Stories SkiGPT
+Snow Reports Trip Planning Stories SkiGPT Live Stream
 United States
 North Carolina Beech Mountain Resort
 Beech Mountain Resort Snow Report
+Add to your mountains
 Guide
 Snow Report
 Weather
-Cams
+Cameras
 First Hand Reports
 Reviews
 Trail Map
 Snow Planner
 Lift Tickets
-Snow & Ski Conditions Beech Mountain Resort
-Snow Report Last Updated: Dec 17.
-The Beech Mountain Resort snow report for Dec 17 is a 2" base depth with 0 of 10 lifts open. Please note ski conditions and snowfall at Beech Mountain Resort are sourced directly from the ski resort and are only recorded during the official ski season's opening to closing dates.
-Recent Snowfall
-Historical Data »
-5-day total
+Temporarily Closed
+Surface: Frozen Granular
+Updated today
+No new snow in the last three days. Little or no snow is forecast over the next 7 days.
 0"
+new snow in 24 hr
+2–18"
+snow depth
+Base 2" · Summit 18"
+0 of 10
+lifts open
+0 of 17
+runs open · 0%
+Terrain, lift hours and trail map Provide Feedback on the Snow Report
+Beech Mountain Resort snowfall
+Snow history
+Last 7 days
 0"
-Sun
+Reported by the resort
+Next 7 days
 0"
-Mon
-0"
-Tue
-0"
-Wed
-0"
+Dec 18 to Dec 24
+Reported
+Forecast · Select a day for details
+Fr
+11
+Sa
+12
+Su
+13
+Mo
+14
+Tu
+15
+We
+16
 Today
-Forecasted Snow
-Full Weather Forecast »
-5-day forecast
-0.3"
-Today
-0.3"
-29°F
-19°F
-Fri
-0"
-27°F
-15°F
-Sat
-0"
-29°F
-15°F
-Sun
-0"
-41°F
-20°F
-Mon
-0"
-48°F
-29°F
-Snow depth
-Base
-4,675'
-2"
-Summit
-5,506'
-18"
-Base depth is at 9% of historical average for this time of year (typical: 21").
-Lifts & terrain
-Lifts Open
-0 / 10
-Runs Open
-0 / 17
-Percent open
-0
-%
-Provide Feedback on the Snow Report
+Th
+17
+Fr
+18
+Sa
+19
+Su
+20
+Mo
+21
+Tu
+22
+We
+23
+Th
+24
 Powder Alerts for Beech Mountain Resort
 Get an email the day Beech Mountain Resort reports 2" or more of new snow.
 Email Address Alert me
-Yes, I would also like to subscribe to your newsletter for ongoing tips and updates. Privacy Policy
+You'll be signed up for Powder Alerts and our weekly newsletter. Unsubscribe anytime. Privacy Policy
+Beech Mountain Resort lifts and terrain
+Skiable terrain
+95 acres
+Terrain parks
+1
+Terrain by difficulty
+Beginner
+30%
+Intermediate
+40%
+Advanced
+30%
+Lift hours
+9:00 AM to 5:00 PM
+Every day
+Night skiing
+5:00 PM to 9:00 PM Mon, Tue, Wed, Sat and Sun
+Night skiing
+5:00 PM to 10:00 PM Thu and Fri
+View trail map
+On the mountain tomorrow
+Friday, Dec 18 · whole day
+Sunny from base to summit
+Elevation
+Temperature
+Wind
+Summit
+5,505'
+24°
+Wind 9 mph NW , Gusts 28 mph
+9 mph NW
+Gusts 28 mph
+Base
+4,675'
+26°
+Wind 6 mph NW , Gusts 28 mph
+6 mph NW
+Gusts 28 mph
+Full forecast and hourly detail
+Ask about Beech Mountain Resort
+SkiGPT knows this resort’s report, forecast, terrain and season history.
 SkiGPT
-How are conditions at Beech Mountain Resort now? Is it worth skiing at Beech Mountain Resort today?
-Firsthand Report
-All Firsthand Reports »
-9 months ago
-PD
-This is from 3/9/26 decent conditions in the morning. As it warmed up the snow became heavier. No ice to speak of on the slopes.
-Resort Overview
-Overview »
-Dec 18
-Projected Opening
-Mar 14
-Projected Closing
-Located in the mountains of western North Carolina, Beech Mountain boasts a summit elevation of 5,506 feet above sea level, making it the highest ski resort in eastern North America. With 17 slopes and 8 lifts, Beech Mountain Resort has terrain for beginners and the seasoned expert.
-Where Is Beech Mountain Ski Resort Located?
-You need a rental car if you’re flying into one of the airports near Beech Mountain Resort. Three major airports are in the area: Charlotte Douglas International Airport (2.5-hour drive), Charlotte, North Carolina; Piedmont Triad International Airport (2.5-hour drive), Greensboro, North Carolina; and Tri-Cities Airport (1.5-hour drive) in Blountville, Tennessee.
-Read more »
+When does Beech Mountain Resort open? Which resorts near Beech Mountain Resort are open now? How much snow does Beech Mountain Resort get in a typical season?
 Nearby Resorts
 View All Nearby Resorts
 Sugar Mountain Resort
@@ -126,12 +148,15 @@ The Omni Homestead Resort
 Virginia
 Snowshoe Mountain
 West Virginia
+Snow & Ski Conditions Beech Mountain Resort
+Snow Report Last Updated: Dec 17.
+The Beech Mountain Resort snow report for Dec 17 is a 2" snow depth with 0 of 10 lifts open. Please note ski conditions and snowfall at Beech Mountain Resort are sourced directly from the ski resort and are only recorded during the official ski season's opening to closing dates.
 Related News
-You came for the game, Stay for The Greatest Snow on Earth®
-The Best Après-Ski Bars in America
-Sushi, Shopping and Onsen: The Perfect End to a Hokkaido Ski Trip at New Chitose Airport
+16 Resorts, Endless Powder: Discover the Pure Magic of Skiing in Utah
+Trade Lift Lines for Laps in Snowmass
+Enjoy the Best of Both Worlds in Innsbruck, Austria With the SKI Plus CITY Pass
 Experience Telluride—the Soul of the Mountains
-Lake Placid: Where a Perfect Ski Getaway is Guaranteed, El Niño or Not
+You came for the game, Stay for The Greatest Snow on Earth®
 Contact OnTheSnow /
 Advertise
 Sign Up For Our Newsletter
@@ -139,5 +164,6 @@ Privacy Policy /
 Terms and Conditions /
 Sitemap /
 Units :
-Metric Imperial /
+Metric Imperial
+/
 Copyright © 1995-2026 Mountain News LLC. All rights reserved.

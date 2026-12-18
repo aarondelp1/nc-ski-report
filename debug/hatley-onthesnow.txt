@@ -1,5 +1,5 @@
 Hatley Pointe Snow Report | OnTheSnow
-Snow Reports Trip Planning Stories SkiGPT
+Snow Reports Trip Planning Stories SkiGPT Live Stream
 US
 US
 UK
@@ -14,92 +14,138 @@ DA
 FR
 NL
 CZ
-Snow Reports Trip Planning Stories SkiGPT
+Snow Reports Trip Planning Stories SkiGPT Live Stream
 United States
 North Carolina Hatley Pointe
 Hatley Pointe Snow Report
+Add to your mountains
 Guide
 Snow Report
 Weather
-Cams
+Cameras
 First Hand Reports
 Reviews
 Trail Map
 Snow Planner
 Lift Tickets
-Snow & Ski Conditions Hatley Pointe
-Snow Report Last Updated: Dec 17.
-Before putting on your skis, check the snow conditions at Hatley Pointe one last time.
-Depth and quality of the snow, date of the last snowfall, today's weather, temperature, wind... all the information you are looking for to have a great day of skiing. Please note Hatley Pointe snow reports are sourced directly from the ski resort and are only recorded during the official ski season's opening to closing dates.
-Recent Snowfall
-Historical Data »
-5-day total
+Temporarily Closed
+Surface: Machine Groomed
+Updated today
+No new snow in the last three days. Little or no snow is forecast over the next 7 days.
+0"
+new snow in 24 hr
+–
+base
+Usually 21"
+0 of 3
+lifts open
+0 of 21
+runs open · 0%
+2 hours ago
+Lodge
+Lift and run breakdown Provide Feedback on the Snow Report
+Hatley Pointe snowfall
+Snow history
+Last 7 days
+12"
+Reported by the resort
+Next 7 days
+0"
+Dec 18 to Dec 24
+Reported
+Forecast · Select a day for details
+Fr
+11
 6"
+Sa
+12
 6"
-Sun
-0"
-Mon
-0"
-Tue
-0"
-Wed
-0"
+Su
+13
+Mo
+14
+Tu
+15
+We
+16
 Today
-Forecasted Snow
-Full Weather Forecast »
-5-day forecast
-0.6"
-Today
-0.6"
-33°F
-20°F
-Fri
-0"
-30°F
-20°F
-Sat
-0"
-33°F
-19°F
-Sun
-0"
-45°F
-23°F
-Mon
-0"
-52°F
-31°F
-Lifts & terrain
-Lifts Open
-0 / 3
-Runs Open
-0 / 21
-Percent open
-0
-%
-Provide Feedback on the Snow Report
+Th
+17
+Fr
+18
+Sa
+19
+Su
+20
+Mo
+21
+Tu
+22
+We
+23
+Th
+24
 Powder Alerts for Hatley Pointe
 Get an email the day Hatley Pointe reports 2" or more of new snow.
 Email Address Alert me
-Yes, I would also like to subscribe to your newsletter for ongoing tips and updates. Privacy Policy
+You'll be signed up for Powder Alerts and our weekly newsletter. Unsubscribe anytime. Privacy Policy
+Hatley Pointe lifts and terrain
+Skiable terrain
+54 acres
+Terrain parks
+1
+Terrain by difficulty
+Beginner
+0 of 4 open
+0%
+Intermediate
+0 of 11 open
+0%
+Advanced
+0 of 3 open
+0%
+Expert
+0 of 3 open
+0%
+Lift hours
+9:00 AM to 4:30 PM
+Every day
+Night skiing
+6:00 PM to 10:00 PM Mon, Tue, Wed, Thu, Fri and Sun
+View trail map
+On the mountain tomorrow
+Friday, Dec 18 · whole day
+Elevation
+Sky
+Temperature
+Wind
+Summit
+4,701'
+Slightly cloudy
+23° – 27°
+Wind 5 mph NW , Gusts 20 mph
+5 mph NW
+Gusts 20 mph
+Base
+3,999'
+Sunny
+26° – 31°
+Wind 4 mph NW , Gusts 20 mph
+4 mph NW
+Gusts 20 mph
+Full forecast and hourly detail
+Ask about Hatley Pointe
+SkiGPT knows this resort’s report, forecast, terrain and season history.
 SkiGPT
-How are conditions at Hatley Pointe now? Is it worth skiing at Hatley Pointe today?
-Firsthand Report
-All Firsthand Reports »
-9 months ago
-Fast and Firm. What is open is groomed, and conditions are variable (machine groomed, frozen granular, and a few spots where fresh snow conceals ungroomed frozen slush). A few spots where tonights grooming should clean up the uneven spots left from the previous few weeks of warmth.
-Webcams
-See All Cams »
-12 minutes ago
+When does Hatley Pointe open? Which resorts near Hatley Pointe are open now? How much snow does Hatley Pointe get in a typical season?
+Cameras
+3 cameras
+All cameras
+Broadway
+2 hr ago
 Lodge
-Resort Overview
-Overview »
-Dec 26
-Projected Opening
-Mar 07
-Projected Closing
-Hatley Pointe is a family oriented ski area with 54 acres of skiable terrain for all ablilities. The snow tubing park is lit for night tubing and includes a handle tow.
-Read more »
+Broadway
+Top of Lift
 Nearby Resorts
 View All Nearby Resorts
 Sugar Mountain Resort
@@ -120,12 +166,16 @@ The Omni Homestead Resort
 Virginia
 Snowshoe Mountain
 West Virginia
+Snow & Ski Conditions Hatley Pointe
+Snow Report Last Updated: Dec 17.
+Before putting on your skis, check the snow conditions at Hatley Pointe one last time.
+Depth and quality of the snow, date of the last snowfall, today's weather, temperature, wind... all the information you are looking for to have a great day of skiing. Please note Hatley Pointe snow reports are sourced directly from the ski resort and are only recorded during the official ski season's opening to closing dates.
 Related News
-The Perfect Family Ski Vacation: Ski Deer Valley, Stay in Heber Valley
-Experience Telluride—the Soul of the Mountains
-From North America to Verbier: Make Your Epic Pass Truly Epic
-Alpe d'Huez and Les 2 Alpes: The French Resorts to Discover This Winter
-Jackson Hole–Two Mountains, One Great Resort
+Mammoth Lakes: A Winter Destination Like No Other
+Sushi, Shopping and Onsen: The Perfect End to a Hokkaido Ski Trip at New Chitose Airport
+The Best Après-Ski Bars in America
+Park City, Utah—Year-Round Play, the Mountainkind™ Way
+5 Ways To Experience a Montana Winter
 Contact OnTheSnow /
 Advertise
 Sign Up For Our Newsletter
@@ -133,5 +183,6 @@ Privacy Policy /
 Terms and Conditions /
 Sitemap /
 Units :
-Metric Imperial /
+Metric Imperial
+/
 Copyright © 1995-2026 Mountain News LLC. All rights reserved.
