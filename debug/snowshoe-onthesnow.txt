@@ -32,23 +32,23 @@ Snow Planner
 Lift Tickets
 Lift Access
 Ski Vacations
-Open · 9:00 AM to 4:30 PM
+Closed for the day · First chair tomorrow 9:00 AM
 Surface: Machine Groomed
 Updated today
 1" of fresh snow today.
 1"
 new snow in 24 hr
-0"
-base
-Usually 31"
-3 of 14
-lifts open
-5 of 61
-runs open · 8%
+0–42"
+snow depth
+Base 42" · Mid 0" · Summit 0"
+4 of 14
+lifts open today
+7 of 61
+runs open today · 11%
 Lift and run breakdown Provide Feedback on the Snow Report
 A note from Snowshoe Mountain
 See Snowshoe offers
-Hip hip hooray, it's FINALLY Opening Day folks! We're stoked to be back out on the slopes with you all. We're starting the season with limited terrain, so be mindful of those around you and keep the safety code in mind. The stoke is high, but let's look out for one another and enjoy the long awaited joys of being back on the snow. Our Mountain Ops crew has worked hard to make today happen and will continue to expand terrain as quickly as possible. Here's to a great first day back! We'll catch you all at that first rope drop party on Heisler. See you out there! Cross Cut will open with some features as a hike park for today.
+Hip hip hooray, it's FINALLY Opening Day folks! We're stoked to be back out on the slopes with you all. We're starting the season with limited terrain, so be mindful of those around you and keep the safety code in mind. The stoke is high, but let's look out for one another and enjoy the long awaited joys of being back on the snow. Our Mountain Ops crew has worked hard to make today happen and will continue to expand terrain as quickly as possible. Here's to a great first day back! We'll catch you all at that first rope drop party on Heisler. See you out there! Cross Cut will open with some features as a hike park for today. *Progression Park is open as a ski trail.
 Read more
 Snowshoe Mountain snowfall
 Snow history
@@ -92,8 +92,6 @@ Th
 4"
 Fr
 25
-Today:
-1" reported by the resort in the past 24 hours, and 1" forecast for the whole day.
 Powder Alerts for Snowshoe Mountain
 Get an email the day Snowshoe Mountain reports 2" or more of new snow.
 Email Address Alert me
@@ -101,17 +99,17 @@ You'll be signed up for Powder Alerts and our weekly newsletter. Unsubscribe any
 Snowshoe Mountain lifts and terrain
 Skiable terrain
 257 acres
-12 acres open
+23 acres open
 Terrain parks
 4
-0 of 4 open
+1 of 4 open
 Terrain by difficulty
 Beginner
-4 of 24 open
-16%
+5 of 24 open
+20%
 Intermediate
-1 of 20 open
-5%
+2 of 20 open
+10%
 Advanced
 0 of 15 open
 0%
@@ -125,61 +123,64 @@ Night skiing
 4:30 PM to 9:00 PM Every day
 View trail map
 Lift and run status
-From Snowshoe Mountain's report, updated 11:14 AM
+From Snowshoe Mountain's report, updated 1:14 PM
 Lifts
-3 of 14 running
+4 of 14 running
 Ballhooter
 High-speed quad
+Powder Monkey
+Quad
 Skidder
 Triple
 Wonder Carpet
 Surface lift
-Powder Monkey
-Quad
-Delayed
 Show closed lifts (10)
 Runs
-5 of 65 open
-Open 5
-Beginner 4/25
-Intermediate 1/20
+8 of 65 open
+Open 8
+Beginner 5/25
+Intermediate 2/20
 Expert 0/16
+Progression Park
 Beginner
 Heisler Way
 Beginner
 Mid Whistlepunk
+Beginner
+Powder Monkey
 Beginner
 Skidder
 Beginner
 Whiffletree
 Intermediate
 Cross Cut
-On the mountain today
-Now until last chair at 4:30 PM
-Fog from base to summit
-No snow expected before last chair.
+Intermediate
+Tail Tree
+On the mountain tomorrow
+Saturday, Dec 19 · whole day
+Cloudy from base to summit
 Elevation
 Temperature
 Wind
 Summit
 4,849'
-20°
-Feels like 6°
-Wind 13 mph W , Gusts 29 mph
-13 mph W
-Gusts 29 mph
+15° – 18°
+Feels like 8°
+Wind 9 mph NW , Gusts 27 mph
+9 mph NW
+Gusts 27 mph
 Base
 3,346'
-22°
-Feels like 11°
-Wind 9 mph W , Gusts 33 mph
-9 mph W
-Gusts 33 mph
+17° – 20°
+Feels like 12°
+Wind 7 mph NW , Gusts 27 mph
+7 mph NW
+Gusts 27 mph
 Full forecast and hourly detail
 Ask about Snowshoe Mountain
 SkiGPT knows this resort’s report, forecast, terrain and season history.
 SkiGPT
-Is Snowshoe Mountain worth skiing today? Which runs at Snowshoe Mountain hold the best snow today? Snowshoe Mountain or a nearby resort today?
+Is Snowshoe Mountain worth skiing tomorrow? Which runs at Snowshoe Mountain hold the best snow tomorrow? Snowshoe Mountain or a nearby resort tomorrow?
 Plan Your Trip
 Lift tickets at snowshoemtn.com
 Ski Rental
@@ -207,12 +208,11 @@ Seven Springs
 Pennsylvania
 Snow & Ski Conditions Snowshoe Mountain
 Snow Report Last Updated: Dec 18.
-Before putting on your skis, check the snow conditions at Snowshoe Mountain one last time.
-Depth and quality of the snow, date of the last snowfall, today's weather, temperature, wind... all the information you are looking for to have a great day of skiing. Please note Snowshoe Mountain snow reports are sourced directly from the ski resort and are only recorded during the official ski season's opening to closing dates.
+The Snowshoe Mountain snow report for Dec 18 is a 42" snow depth with 4 of 14 lifts open. Please note ski conditions and snowfall at Snowshoe Mountain are sourced directly from the ski resort and are only recorded during the official ski season's opening to closing dates.
 Related News
-Jackson Hole–Two Mountains, One Great Resort
-The Perfect Family Ski Vacation: Ski Deer Valley, Stay in Heber Valley
 Crested Butte Is a Colorado Ski Trip at Its Best
+Mammoth Lakes: A Winter Destination Like No Other
+Trade Lift Lines for Laps in Snowmass
 The Best North America Ski Resorts for the Holidays
 Ski Pass Comparison: Ikon Pass vs. Epic Pass
 Contact OnTheSnow /
