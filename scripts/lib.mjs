@@ -317,7 +317,7 @@ export function parseOnTheSnow(html, todayDate) {
   const out = { source: "OnTheSnow" };
   let m;
 
-  if ((m = /snow report for ([A-Z][a-z]{2} \d{1,2}) is a (\d+)"\s*base depth with (\d+) of (\d+) lifts open/i.exec(text))) {
+  if ((m = /snow report for ([A-Z][a-z]{2} \d{1,2}) is a (\d+)"\s*(?:base|snow) depth with (\d+) of (\d+) lifts open/i.exec(text))) {
     out.updated = monthDayToDate(m[1], todayDate);
     out.baseIn = Number(m[2]);
     out.liftsOpen = Number(m[3]);
@@ -326,16 +326,22 @@ export function parseOnTheSnow(html, todayDate) {
   if ((m = /Last Updated:?\s*([A-Z][a-z]{2} \d{1,2})/i.exec(text))) out.updated ??= monthDayToDate(m[1], todayDate);
   if ((m = /Lifts Open\s*(\d+)\s*\/\s*(\d+)/i.exec(text))) { out.liftsOpen = Number(m[1]); out.liftsTotal = Number(m[2]); }
   if ((m = /Runs Open\s*(\d+)\s*\/\s*(\d+)/i.exec(text))) { out.runsOpen = Number(m[1]); out.runsTotal = Number(m[2]); }
+  // layout since Dec 2026: "8 of 21" on one line, "runs open · 38%" on the next
+  if (out.liftsOpen == null && (m = /(\d+) of (\d+)\s*lifts open/i.exec(text))) { out.liftsOpen = Number(m[1]); out.liftsTotal = Number(m[2]); }
+  if (out.runsOpen == null && (m = /(\d+) of (\d+)\s*(?:runs|trails) open/i.exec(text))) { out.runsOpen = Number(m[1]); out.runsTotal = Number(m[2]); }
+  if ((m = /(\d+(?:\.\d+)?)"\s*new snow in 24 hr/i.exec(text))) out.new24In = Number(m[1]);
   if (out.baseIn == null && (m = /\bBase\s*(?:[\d,]+'\s*)?(\d+)"/i.exec(text))) out.baseIn = Number(m[1]);
-  if ((m = /\bSummit\s*(?:[\d,]+'\s*)?(\d+)"/i.exec(text))) out.summitIn = Number(m[1]);
+  if ((m = /\bSummit\s*(?:[\d,]+'\s*)?(\d+)"/i.exec(text)) && Number(m[1]) > 0) out.summitIn = Number(m[1]);
 
   // surface only from the snow-depth block, not ads or headlines further down
   const depthStart = Math.max(0, text.search(/Snow depth/i));
   const depthEndRaw = text.slice(depthStart).search(/Lifts Open|Powder Alerts/);
-  const surface = findSurface(text.slice(depthStart, depthEndRaw < 0 ? depthStart + 600 : depthStart + depthEndRaw));
+  const labeled = /Surface:\s*([^\n]{3,40})/i.exec(text);
+  const surface = (labeled && findSurface(labeled[1])) || findSurface(text.slice(depthStart, depthEndRaw < 0 ? depthStart + 600 : depthStart + depthEndRaw));
   if (surface) out.surface = surface;
 
-  if (/closed for the season/i.test(text)) out.status = "closed";
+  if (/^Open\s*·/m.test(text)) out.status = "open";
+  else if (/closed for the season/i.test(text)) out.status = "closed";
   else if (out.liftsOpen > 0 || out.runsOpen > 0) out.status = "open";
   if ((m = /Projected reopening:?\s*([A-Z][a-z]{2} \d{1,2})/i.exec(text))) out.projectedOpening = m[1];
   else if ((m = /([A-Z][a-z]{2} \d{1,2})\s*Projected Opening/i.exec(text))) out.projectedOpening = m[1];

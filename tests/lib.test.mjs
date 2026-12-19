@@ -148,3 +148,27 @@ test("fresh snow counts less on a thin base", async () => {
   assert.ok(deep.score - thin.score >= 25, `${thin.score} vs ${deep.score}`);
   assert.match(thin.reasons[0], /counted at 25%/);
 });
+
+test("OnTheSnow layout from Dec 2026", async () => {
+  const { readFile } = await import("node:fs/promises");
+  const wrap = (t) => "<p>" + t.split("\n").join("</p><p>") + "</p>";
+  const page = async (f) => wrap(await readFile(new URL(`./pages/${f}.txt`, import.meta.url), "utf8"));
+  const h = parseOnTheSnow(await page("hatley-onthesnow-2026-12"), "2026-12-19");
+  assert.equal(h.status, "open");
+  assert.equal(h.runsOpen, 8);
+  assert.equal(h.runsTotal, 21);
+  assert.equal(h.liftsOpen, 4);
+  assert.equal(h.liftsTotal, 4);
+  assert.equal(h.baseIn, 24);
+  assert.equal(h.summitIn, 36);
+  assert.equal(h.new24In, 2);
+  assert.equal(h.surface, "Machine Groomed");
+  assert.equal(h.updated, "2026-12-18");
+  const s = parseOnTheSnow(await page("snowshoe-onthesnow-2026-12"), "2026-12-19");
+  assert.equal(s.status, "open");
+  assert.equal(s.baseIn, 42);
+  assert.equal(s.summitIn, undefined);
+  assert.ok(s.runsOpen > 0);
+  const t = parseOnTheSnow(await page("timberline-onthesnow-2026-12"), "2026-12-19");
+  assert.equal(t.status, "closed");
+});

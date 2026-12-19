@@ -137,6 +137,12 @@ function render(data) {
   const today = todayStr();
   let html = "";
 
+  // If several resort reports couldn't be read, say so up top instead of quietly showing old numbers
+  const unread = data.resorts.filter((r) => r.conditions?.fromPreviousRun).map((r) => short[r.id] || r.name);
+  if (unread.length >= 2) {
+    html += `<section class="card"><div class="warn" style="margin:0">Couldn't read the latest reports for ${unread.map(esc).join(", ")}. Their trail counts may be out of date; use each resort's report link.</div></section>`;
+  }
+
   // Snow alert banner, grouped by date
   const alerts = (data.snowAlerts || []).filter((a) => a.date >= today);
   if (alerts.length) {
