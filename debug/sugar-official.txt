@@ -91,15 +91,15 @@ Details
 Tubing at Sugar Mountain
 Details
 BASE
-21.6&deg;
+23.3&deg;
 HI: 26.9&deg;
 LO: 20.8&deg;
-12/19/26 11:36am
+12/19/26 2:01pm
 SUMMIT
-16.7&deg;
+17.2&deg;
 HI: 25.1&deg;
 LO: 16.5&deg;
-12/19/26 11:53am
+12/19/26 2:18pm
 AveryWeather.com
 Weather.com
 SNOWMAKING IN PROGRESS
@@ -111,7 +111,7 @@ SLOPES OPEN
 9 ( MAP )
 SNOWFALL
 LAST 24 HOURS
-Snowing
+0.5"
 SNOWFALL
 LAST STORM
 0.5" (12-19-2026)
@@ -126,7 +126,8 @@ Manmade Powder
 Snowmaking is in progress.
 Ice skating is open with sessions at 10am, 12pm, 2pm, 4pm, 6pm, and 8pm.
 The Tubing Park is open with sessions at 10am, 12pm, 2pm, 4pm, 6pm, and 8pm.
-Saturday, December 19, 2026 7:28am
+Toe River Bandits perform tonight from 4-6pm!
+Saturday, December 19, 2026 1:07pm
 Sugar Mountain Resort, Inc.
 1009 Sugar Mountain Drive
 Sugar Mountain, NC 28604

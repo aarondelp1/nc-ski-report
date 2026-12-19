@@ -39,7 +39,7 @@ Last 7 days
 0"
 Reported by the resort
 Next 7 days
-2"
+0"
 Dec 20 to Dec 26 · forecast at the base
 Reported
 Forecast · Select a day for details
@@ -68,7 +68,6 @@ We
 23
 Th
 24
-2"
 Fr
 25
 Sa
@@ -107,14 +106,14 @@ Wind
 Summit
 4,268'
 21°
-Feels like 8°
-Wind 10 mph W , Gusts 26 mph
-10 mph W
+Feels like 9°
+Wind 11 mph W , Gusts 26 mph
+11 mph W
 Gusts 26 mph
 Base
 3,268'
 25°
-Feels like 14°
+Feels like 15°
 Wind 10 mph W , Gusts 26 mph
 10 mph W
 Gusts 26 mph
@@ -129,7 +128,7 @@ Cameras
 2 cameras
 All cameras
 Summit Snow Cam
-4 min ago
+30 min ago
 Summit Snow Cam
 Base Cam
 Nearby Resorts

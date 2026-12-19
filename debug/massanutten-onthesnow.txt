@@ -106,23 +106,24 @@ Temperature
 Wind
 Summit
 2,927'
-32°
-Wind 6 mph N , Gusts 15 mph
-6 mph N
+31°
+Feels like 26°
+Wind 6 mph NW , Gusts 15 mph
+6 mph NW
 Gusts 15 mph
 Mid-mountain
 2,260'
-35°
-Feels like 28°
-Wind 6 mph N , Gusts 15 mph
-6 mph N
+34°
+Feels like 29°
+Wind 6 mph NW , Gusts 15 mph
+6 mph NW
 Gusts 15 mph
 Base
 1,749'
-36°
+35°
 Feels like 30°
-Wind 5 mph N , Gusts 15 mph
-5 mph N
+Wind 6 mph NW , Gusts 15 mph
+6 mph NW
 Gusts 15 mph
 Full forecast and hourly detail
 Ask about Massanutten
@@ -133,7 +134,7 @@ Cameras
 1 camera
 All cameras
 Cloud Camera
-4 min ago
+30 min ago
 Nearby Resorts
 View All Nearby Resorts
 Bryce Resort

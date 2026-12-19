@@ -115,9 +115,9 @@ Wind
 Summit
 5,505'
 21°
-Feels like 15°
-Wind 13 mph NW , Gusts 33 mph
-13 mph NW
+Feels like 14°
+Wind 14 mph NW , Gusts 33 mph
+14 mph NW
 Gusts 33 mph
 Base
 4,675'

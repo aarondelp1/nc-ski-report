@@ -106,17 +106,17 @@ Temperature
 Wind
 Summit
 3,599'
-23° – 26°
-Feels like 15°
-Wind 8 mph NW , Gusts 21 mph
-8 mph NW
+22° – 26°
+Feels like 14°
+Wind 8 mph W , Gusts 21 mph
+8 mph W
 Gusts 21 mph
 Base
 2,995'
-24° – 28°
-Feels like 19°
-Wind 7 mph W , Gusts 21 mph
-7 mph W
+23° – 27°
+Feels like 17°
+Wind 6 mph W , Gusts 21 mph
+6 mph W
 Gusts 21 mph
 Full forecast and hourly detail
 Ask about Winterplace Ski Resort
