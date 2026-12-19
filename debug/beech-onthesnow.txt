@@ -30,17 +30,17 @@ Snow Planner
 Lift Tickets
 Open · 9:00 AM to 5:00 PM
 Surface: Machine Made
-Snow Report Last Updated: Dec 18
-1" of fresh snow in the latest report.
-1"
+Updated today
+1" of fresh snow in the last three days. Little or no snow is forecast over the next 7 days.
+0"
 new snow in 24 hr
-12–28"
+16–30"
 snow depth
-Base 12" · Summit 28"
-5 of 10
+Base 16" · Summit 30"
+7 of 10
 lifts open
-6 of 17
-runs open · 35%
+7 of 17
+runs open · 41%
 Terrain, lift hours and trail map Provide Feedback on the Snow Report
 Beech Mountain Resort snowfall
 Snow history
@@ -106,26 +106,24 @@ Night skiing
 Night skiing
 5:00 PM to 10:00 PM Thu and Fri
 View trail map
-On the mountain today
-Now until last chair at 5:00 PM
+On the mountain tomorrow
+Sunday, Dec 20 · whole day
 Sunny from base to summit
 Elevation
 Temperature
 Wind
 Summit
 5,505'
-21°
-Feels like 14°
-Wind 14 mph NW , Gusts 33 mph
-14 mph NW
-Gusts 33 mph
+26° – 36°
+Wind 9 mph W , Gusts 27 mph
+9 mph W
+Gusts 27 mph
 Base
 4,675'
-24°
-Feels like 12°
-Wind 10 mph NW , Gusts 33 mph
-10 mph NW
-Gusts 33 mph
+28° – 38°
+Wind 4 mph W , Gusts 27 mph
+4 mph W
+Gusts 27 mph
 Full forecast and hourly detail
 Ask about Beech Mountain Resort
 SkiGPT knows this resort’s report, forecast, terrain and season history.
@@ -152,8 +150,8 @@ Virginia
 Snowshoe Mountain
 West Virginia
 Snow & Ski Conditions Beech Mountain Resort
-Snow Report Last Updated: Dec 18.
-The Beech Mountain Resort snow report for Dec 18 is a 12" snow depth with 5 of 10 lifts open. Please note ski conditions and snowfall at Beech Mountain Resort are sourced directly from the ski resort and are only recorded during the official ski season's opening to closing dates.
+Snow Report Last Updated: Dec 19.
+The Beech Mountain Resort snow report for Dec 19 is a 16" snow depth with 7 of 10 lifts open. Please note ski conditions and snowfall at Beech Mountain Resort are sourced directly from the ski resort and are only recorded during the official ski season's opening to closing dates.
 Related News
 Jackson Hole–Two Mountains, One Great Resort
 Bucket-List-Worthy Ski Experiences in Oregon

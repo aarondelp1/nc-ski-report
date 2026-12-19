@@ -41,7 +41,7 @@ Usually 29"
 lifts open
 6 of 9
 runs open · 100%
-30 minutes ago
+17 minutes ago
 Slope Cam
 Lift and run breakdown Provide Feedback on the Snow Report
 Appalachian Ski Mountain snowfall
@@ -117,18 +117,18 @@ Temperature
 Wind
 Summit
 3,999'
-27°
-Feels like 15°
-Wind 11 mph NW , Gusts 36 mph
-11 mph NW
-Gusts 36 mph
+25°
+Feels like 14°
+Wind 10 mph NW , Gusts 35 mph
+10 mph NW
+Gusts 35 mph
 Base
 3,635'
-29°
-Feels like 18°
-Wind 9 mph NW , Gusts 36 mph
-9 mph NW
-Gusts 36 mph
+26°
+Feels like 17°
+Wind 8 mph NW , Gusts 35 mph
+8 mph NW
+Gusts 35 mph
 Full forecast and hourly detail
 Ask about Appalachian Ski Mountain
 SkiGPT knows this resort’s report, forecast, terrain and season history.
@@ -138,7 +138,7 @@ Cameras
 4 cameras
 All cameras
 Slope Cam
-30 min ago
+17 min ago
 Slope Cam
 Slope Cam
 Slope Image
