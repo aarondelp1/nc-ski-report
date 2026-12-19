@@ -39,11 +39,9 @@ Last 7 days
 Reported by the resort
 Next 7 days
 0"
-Dec 19 to Dec 25 · forecast at 2,260' mid-mountain
+Dec 20 to Dec 26 · forecast at 2,260' mid-mountain
 Reported
 Forecast · Select a day for details
-Sa
-12
 Su
 13
 Mo
@@ -54,9 +52,9 @@ We
 16
 Th
 17
-Today
 Fr
 18
+Today
 Sa
 19
 Su
@@ -71,6 +69,8 @@ Th
 24
 Fr
 25
+Sa
+26
 Powder Alerts for Massanutten
 Get an email the day Massanutten reports 2" or more of new snow.
 Email Address Alert me
@@ -98,31 +98,30 @@ Sunday
 Night skiing
 4:30 PM to 9:00 PM Friday
 View trail map
-On the mountain tomorrow
-Saturday, Dec 19 · whole day
+On the mountain today
+Lifts 9:00 AM to 5:00 PM
 Cloudy from base to summit
 Elevation
 Temperature
 Wind
 Summit
 2,927'
-27° – 29°
-Feels like 22°
-Wind 6 mph N , Gusts 16 mph
+27° – 30°
+Wind 6 mph N , Gusts 15 mph
 6 mph N
-Gusts 16 mph
+Gusts 15 mph
 Mid-mountain
 2,260'
-29° – 32°
-Wind 5 mph N , Gusts 16 mph
+29° – 33°
+Wind 5 mph N , Gusts 15 mph
 5 mph N
-Gusts 16 mph
+Gusts 15 mph
 Base
 1,749'
-30° – 33°
-Wind 5 mph N , Gusts 16 mph
+31° – 34°
+Wind 5 mph N , Gusts 15 mph
 5 mph N
-Gusts 16 mph
+Gusts 15 mph
 Full forecast and hourly detail
 Ask about Massanutten
 SkiGPT knows this resort’s report, forecast, terrain and season history.
@@ -132,7 +131,7 @@ Cameras
 1 camera
 All cameras
 Cloud Camera
-27 min ago
+7 hr ago
 Nearby Resorts
 View All Nearby Resorts
 Bryce Resort
@@ -158,10 +157,10 @@ Snow Report Last Updated: Dec 18.
 Before putting on your skis, check the snow conditions at Massanutten one last time.
 Depth and quality of the snow, date of the last snowfall, today's weather, temperature, wind... all the information you are looking for to have a great day of skiing. Please note Massanutten snow reports are sourced directly from the ski resort and are only recorded during the official ski season's opening to closing dates.
 Related News
-The Perfect Family Ski Vacation: Ski Deer Valley, Stay in Heber Valley
+5 Ways To Experience a Montana Winter
 Trade Lift Lines for Laps in Snowmass
-Ski South Tyrol: Where the Alps Meet Italian Dolce Vita
-16 Resorts, Endless Powder: Discover the Pure Magic of Skiing in Utah
+Crested Butte Is a Colorado Ski Trip at Its Best
+You came for the game, Stay for The Greatest Snow on Earth®
 2026/27 Indy Pass Buyer's Guide
 Contact OnTheSnow /
 Advertise

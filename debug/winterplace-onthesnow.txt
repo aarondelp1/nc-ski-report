@@ -39,12 +39,10 @@ Last 7 days
 1"
 Reported by the resort
 Next 7 days
-3"
-Dec 19 to Dec 25
+0"
+Dec 20 to Dec 26
 Reported
 Forecast · Select a day for details
-Sa
-12
 Su
 13
 Mo
@@ -56,9 +54,9 @@ We
 16
 Th
 17
-Today
 Fr
 18
+Today
 Sa
 19
 Su
@@ -71,9 +69,10 @@ We
 23
 Th
 24
-3"
 Fr
 25
+Sa
+26
 Powder Alerts for Winterplace Ski Resort
 Get an email the day Winterplace Ski Resort reports 2" or more of new snow.
 Email Address Alert me
@@ -100,25 +99,25 @@ Mon and Tue
 Wed to Sun
 View trail map
 On the mountain today
-Now until last chair at 9:00 PM
-Fog from base to summit
+Lifts 9:00 AM to 9:00 PM
+Cloudy from base to summit
 Elevation
 Temperature
 Wind
 Summit
 3,599'
-23°
-Feels like 14°
-Wind 7 mph W , Gusts 17 mph
-7 mph W
-Gusts 17 mph
+21° – 26°
+Feels like 13°
+Wind 7 mph NW , Gusts 22 mph
+7 mph NW
+Gusts 22 mph
 Base
 2,995'
-24°
+23° – 27°
 Feels like 17°
-Wind 5 mph W , Gusts 17 mph
-5 mph W
-Gusts 17 mph
+Wind 7 mph NW , Gusts 22 mph
+7 mph NW
+Gusts 22 mph
 Full forecast and hourly detail
 Ask about Winterplace Ski Resort
 SkiGPT knows this resort’s report, forecast, terrain and season history.
@@ -165,10 +164,10 @@ Snow & Ski Conditions Winterplace Ski Resort
 Snow Report Last Updated: Dec 18.
 The Winterplace Ski Resort snow report for Dec 18 is a 12" snow depth with 0 of 11 lifts open. Please note ski conditions and snowfall at Winterplace Ski Resort are sourced directly from the ski resort and are only recorded during the official ski season's opening to closing dates.
 Related News
-Park City, Utah—Year-Round Play, the Mountainkind™ Way
-Ski, Explore, and Experience Innsbruck All on One Pass
 Jackson Hole–Two Mountains, One Great Resort
-Experience British Columbia: Four Bucket-List-Worthy Ski Adventures
+5 Ways To Experience a Montana Winter
+Mammoth Lakes: A Winter Destination Like No Other
+The Perfect Family Ski Vacation: Ski Deer Valley, Stay in Heber Valley
 2026/27 Indy Pass Buyer's Guide
 Contact OnTheSnow /
 Advertise

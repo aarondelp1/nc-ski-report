@@ -30,8 +30,8 @@ Snow Planner
 Lift Tickets
 Open · 9:00 AM to 5:00 PM
 Surface: Machine Made
-Updated today
-1" of fresh snow today.
+Snow Report Last Updated: Dec 18
+1" of fresh snow in the latest report.
 1"
 new snow in 24 hr
 12–28"
@@ -48,12 +48,10 @@ Last 7 days
 1"
 Reported by the resort
 Next 7 days
-1"
-Dec 19 to Dec 25
+0"
+Dec 20 to Dec 26
 Reported
 Forecast · Select a day for details
-Sa
-12
 Su
 13
 Mo
@@ -65,9 +63,9 @@ We
 Th
 17
 1"
-Today
 Fr
 18
+Today
 Sa
 19
 Su
@@ -80,9 +78,10 @@ We
 23
 Th
 24
-1"
 Fr
 25
+Sa
+26
 Powder Alerts for Beech Mountain Resort
 Get an email the day Beech Mountain Resort reports 2" or more of new snow.
 Email Address Alert me
@@ -107,23 +106,23 @@ Night skiing
 Night skiing
 5:00 PM to 10:00 PM Thu and Fri
 View trail map
-On the mountain tomorrow
-Saturday, Dec 19 · whole day
-Cloudy from base to summit
+On the mountain today
+Lifts 9:00 AM to 5:00 PM
+Sunny from base to summit
 Elevation
 Temperature
 Wind
 Summit
 5,505'
-19°
-Feels like 8°
+17° – 22°
+Feels like 9°
 Wind 11 mph NW , Gusts 34 mph
 11 mph NW
 Gusts 34 mph
 Base
 4,675'
-21°
-Feels like 13°
+20° – 24°
+Feels like 14°
 Wind 8 mph NW , Gusts 34 mph
 8 mph NW
 Gusts 34 mph
@@ -156,11 +155,11 @@ Snow & Ski Conditions Beech Mountain Resort
 Snow Report Last Updated: Dec 18.
 The Beech Mountain Resort snow report for Dec 18 is a 12" snow depth with 5 of 10 lifts open. Please note ski conditions and snowfall at Beech Mountain Resort are sourced directly from the ski resort and are only recorded during the official ski season's opening to closing dates.
 Related News
-Experience Telluride—the Soul of the Mountains
-Ski South Tyrol: Where the Alps Meet Italian Dolce Vita
-Trade Lift Lines for Laps in Snowmass
-Sun Valley Resort: America’s Original Destination Ski Resort
-The Perfect Family Ski Vacation: Ski Deer Valley, Stay in Heber Valley
+Sushi, Shopping and Onsen: The Perfect End to a Hokkaido Ski Trip at New Chitose Airport
+Jackson Hole–Two Mountains, One Great Resort
+Enjoy the Best of Both Worlds in Innsbruck, Austria With the SKI Plus CITY Pass
+5 Ways To Experience a Montana Winter
+From North America to Verbier: Make Your Epic Pass Truly Epic
 Contact OnTheSnow /
 Advertise
 Sign Up For Our Newsletter
