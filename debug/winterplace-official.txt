@@ -24,7 +24,7 @@ Web Accessibility plugin by DJ-Extensions.com
 -->
 Yes
 Snowmaking
-12"
+16"
 Snow Base
 2 of 28
 Open Trails
