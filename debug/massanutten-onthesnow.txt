@@ -106,19 +106,19 @@ Temperature
 Wind
 Summit
 2,927'
-27° – 30°
+30°
 Wind 6 mph N , Gusts 15 mph
 6 mph N
 Gusts 15 mph
 Mid-mountain
 2,260'
-29° – 33°
+30° – 33°
 Wind 5 mph N , Gusts 15 mph
 5 mph N
 Gusts 15 mph
 Base
 1,749'
-31° – 34°
+34°
 Wind 5 mph N , Gusts 15 mph
 5 mph N
 Gusts 15 mph
@@ -131,7 +131,7 @@ Cameras
 1 camera
 All cameras
 Cloud Camera
-7 hr ago
+14 hr ago
 Nearby Resorts
 View All Nearby Resorts
 Bryce Resort
@@ -157,10 +157,10 @@ Snow Report Last Updated: Dec 18.
 Before putting on your skis, check the snow conditions at Massanutten one last time.
 Depth and quality of the snow, date of the last snowfall, today's weather, temperature, wind... all the information you are looking for to have a great day of skiing. Please note Massanutten snow reports are sourced directly from the ski resort and are only recorded during the official ski season's opening to closing dates.
 Related News
-5 Ways To Experience a Montana Winter
-Trade Lift Lines for Laps in Snowmass
-Crested Butte Is a Colorado Ski Trip at Its Best
-You came for the game, Stay for The Greatest Snow on Earth®
+Park City, Utah—Year-Round Play, the Mountainkind™ Way
+Mammoth Lakes: A Winter Destination Like No Other
+Lake Placid: Where a Perfect Ski Getaway is Guaranteed, El Niño or Not
+Bucket-List-Worthy Ski Experiences in Oregon
 2026/27 Indy Pass Buyer's Guide
 Contact OnTheSnow /
 Advertise

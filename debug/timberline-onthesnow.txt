@@ -39,7 +39,7 @@ Last 7 days
 0"
 Reported by the resort
 Next 7 days
-4"
+2"
 Dec 20 to Dec 26 · forecast at the base
 Reported
 Forecast · Select a day for details
@@ -68,10 +68,9 @@ We
 23
 Th
 24
-3"
+2"
 Fr
 25
-1"
 Sa
 26
 Powder Alerts for Timberline Mountain
@@ -107,15 +106,15 @@ Temperature
 Wind
 Summit
 4,268'
-20°
-Feels like 7°
+18° – 21°
+Feels like 10°
 Wind 9 mph W , Gusts 27 mph
 9 mph W
 Gusts 27 mph
 Base
 3,268'
-24°
-Feels like 13°
+22° – 25°
+Feels like 16°
 Wind 8 mph W , Gusts 27 mph
 8 mph W
 Gusts 27 mph
@@ -130,7 +129,7 @@ Cameras
 2 cameras
 All cameras
 Summit Snow Cam
-7 hr ago
+14 hr ago
 Summit Snow Cam
 Base Cam
 Nearby Resorts
@@ -158,9 +157,9 @@ Snow Report Last Updated: Dec 18.
 Before putting on your skis, check the snow conditions at Timberline Mountain one last time.
 Depth and quality of the snow, date of the last snowfall, today's weather, temperature, wind... all the information you are looking for to have a great day of skiing. Please note Timberline Mountain snow reports are sourced directly from the ski resort and are only recorded during the official ski season's opening to closing dates.
 Related News
-Sun Valley Resort: America’s Original Destination Ski Resort
-Experience British Columbia: Four Bucket-List-Worthy Ski Adventures
-Mammoth Lakes: A Winter Destination Like No Other
+Park City, Utah—Year-Round Play, the Mountainkind™ Way
+Ski South Tyrol: Where the Alps Meet Italian Dolce Vita
+Crested Butte Is a Colorado Ski Trip at Its Best
 2026-27 Long-Range Winter Weather Forecast for North America
 Where to Ski Around the World in Summer
 Contact OnTheSnow /

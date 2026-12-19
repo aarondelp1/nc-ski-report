@@ -117,18 +117,18 @@ Temperature
 Wind
 Summit
 5,299'
-19° – 23°
-Feels like 9°
-Wind 12 mph NW , Gusts 29 mph
-12 mph NW
-Gusts 29 mph
+19° – 22°
+Feels like 8°
+Wind 13 mph NW , Gusts 30 mph
+13 mph NW
+Gusts 30 mph
 Base
 4,101'
-23° – 27°
-Feels like 16°
-Wind 9 mph NW , Gusts 29 mph
+22° – 27°
+Feels like 14°
+Wind 9 mph NW , Gusts 30 mph
 9 mph NW
-Gusts 29 mph
+Gusts 30 mph
 Full forecast and hourly detail
 Ask about Sugar Mountain Resort
 SkiGPT knows this resort’s report, forecast, terrain and season history.
@@ -166,9 +166,9 @@ Snow & Ski Conditions Sugar Mountain Resort
 Snow Report Last Updated: Dec 18.
 The Sugar Mountain Resort snow report for Dec 18 is a 24" snow depth with 4 of 7 lifts open. Please note ski conditions and snowfall at Sugar Mountain Resort are sourced directly from the ski resort and are only recorded during the official ski season's opening to closing dates.
 Related News
-The Perfect Family Ski Vacation: Ski Deer Valley, Stay in Heber Valley
 Crested Butte Is a Colorado Ski Trip at Its Best
-Experience British Columbia: Four Bucket-List-Worthy Ski Adventures
+Bucket-List-Worthy Ski Experiences in Oregon
+Ski, Explore, and Experience Innsbruck All on One Pass
 Top Ski Town Celebrations for New Year's Eve
 What's New for the 2025-26 Ski Season
 Contact OnTheSnow /
