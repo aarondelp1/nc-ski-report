@@ -30,8 +30,8 @@ Snow Planner
 Lift Tickets
 Open · 9:00 AM to 4:30 PM
 Surface: Machine Groomed
-Snow Report Last Updated: Dec 19
-2" of fresh snow in the latest report, 4" in three days.
+Updated today
+2" of fresh snow today, 6" in three days.
 2"
 new snow in 24 hr
 24–36"
@@ -41,16 +41,16 @@ Base 24" · Summit 36"
 lifts open
 10 of 21
 runs open · 48%
-14 hours ago
+17 minutes ago
 Lodge
 Terrain, lift hours and trail map Provide Feedback on the Snow Report
 Hatley Pointe snowfall
 Snow history
 Last 7 days
-4"
+6"
 Reported by the resort
 Next 7 days
-0"
+4"
 Dec 21 to Dec 27
 Reported
 Forecast · Select a day for details
@@ -68,6 +68,7 @@ Fr
 2"
 Sa
 19
+2"
 Today
 Su
 20
@@ -83,6 +84,7 @@ Fr
 25
 Sa
 26
+4"
 Su
 27
 Powder Alerts for Hatley Pointe
@@ -110,23 +112,23 @@ Night skiing
 6:00 PM to 10:00 PM Mon, Tue, Wed, Thu, Fri and Sun
 View trail map
 On the mountain today
-Lifts 9:00 AM to 4:30 PM
+Now until last chair at 4:30 PM
 Sunny from base to summit
 Elevation
 Temperature
 Wind
 Summit
 4,701'
-30° – 40°
-Wind 6 mph W , Gusts 20 mph
+40°
+Wind 6 mph W , Gusts 19 mph
 6 mph W
-Gusts 20 mph
+Gusts 19 mph
 Base
 3,999'
-33° – 44°
-Wind 3 mph W , Gusts 20 mph
-3 mph W
-Gusts 20 mph
+43°
+Wind 4 mph W , Gusts 19 mph
+4 mph W
+Gusts 19 mph
 Full forecast and hourly detail
 Ask about Hatley Pointe
 SkiGPT knows this resort’s report, forecast, terrain and season history.
@@ -136,7 +138,7 @@ Cameras
 3 cameras
 All cameras
 Broadway
-14 hr ago
+17 min ago
 Lodge
 Broadway
 Top of Lift
@@ -161,14 +163,14 @@ Virginia
 Snowshoe Mountain
 West Virginia
 Snow & Ski Conditions Hatley Pointe
-Snow Report Last Updated: Dec 19.
-The Hatley Pointe snow report for Dec 19 is a 24" snow depth with 4 of 4 lifts open. Please note ski conditions and snowfall at Hatley Pointe are sourced directly from the ski resort and are only recorded during the official ski season's opening to closing dates.
+Snow Report Last Updated: Dec 20.
+The Hatley Pointe snow report for Dec 20 is a 24" snow depth with 4 of 4 lifts open. Please note ski conditions and snowfall at Hatley Pointe are sourced directly from the ski resort and are only recorded during the official ski season's opening to closing dates.
 Related News
+Sushi, Shopping and Onsen: The Perfect End to a Hokkaido Ski Trip at New Chitose Airport
+Park City, Utah—Year-Round Play, the Mountainkind™ Way
+Experience British Columbia: Four Bucket-List-Worthy Ski Adventures
 Trade Lift Lines for Laps in Snowmass
-Sun Valley Resort: America’s Original Destination Ski Resort
-Alpe d'Huez and Les 2 Alpes: The French Resorts to Discover This Winter
-Ski, Explore, and Experience Innsbruck All on One Pass
-Experience Telluride—the Soul of the Mountains
+The Perfect Family Ski Vacation: Ski Deer Valley, Stay in Heber Valley
 Contact OnTheSnow /
 Advertise
 Sign Up For Our Newsletter

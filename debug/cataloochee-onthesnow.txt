@@ -30,9 +30,9 @@ Snow Planner
 Lift Tickets
 Open · 9:00 AM to 10:00 PM
 Surface: Machine Made
-Snow Report Last Updated: Dec 19
-1" of fresh snow in the latest report, 3" in three days.
-1"
+Updated today
+2" of fresh snow in the last three days. The largest snowfall is forecast Sunday, Dec 27.
+0"
 new snow in 24 hr
 19–39"
 snow depth
@@ -48,7 +48,7 @@ Last 7 days
 5"
 Reported by the resort
 Next 7 days
-0"
+4"
 Dec 21 to Dec 27
 Reported
 Forecast · Select a day for details
@@ -83,6 +83,7 @@ Fr
 25
 Sa
 26
+4"
 Su
 27
 Powder Alerts for Cataloochee Ski Area
@@ -111,23 +112,24 @@ Night skiing
 6:00 PM to 10:00 PM Every day
 View trail map
 On the mountain today
-Lifts 9:00 AM to 10:00 PM
-Sunny from base to summit
+Now until last chair at 10:00 PM
+Clear from base to summit
 Elevation
 Temperature
 Wind
 Summit
 5,400'
-33° – 41°
+33° – 39°
 Feels like 26°
-Wind 7 mph SW , Gusts 29 mph
-7 mph SW
+Wind 8 mph SW , Gusts 29 mph
+8 mph SW
 Gusts 29 mph
 Base
 4,659'
-35° – 44°
-Wind 4 mph SW , Gusts 29 mph
-4 mph SW
+35° – 41°
+Feels like 31°
+Wind 5 mph SW , Gusts 29 mph
+5 mph SW
 Gusts 29 mph
 Full forecast and hourly detail
 Ask about Cataloochee Ski Area
@@ -160,13 +162,13 @@ First hand report
 "Cover remains thin as the season gets started. Conditions are…"
 A skier · 20 days ago
 Snow & Ski Conditions Cataloochee Ski Area
-Snow Report Last Updated: Dec 19.
-The Cataloochee Ski Area snow report for Dec 19 is a 19" snow depth with 5 of 5 lifts open. Please note ski conditions and snowfall at Cataloochee Ski Area are sourced directly from the ski resort and are only recorded during the official ski season's opening to closing dates.
+Snow Report Last Updated: Dec 20.
+The Cataloochee Ski Area snow report for Dec 20 is a 19" snow depth with 5 of 5 lifts open. Please note ski conditions and snowfall at Cataloochee Ski Area are sourced directly from the ski resort and are only recorded during the official ski season's opening to closing dates.
 Related News
+From North America to Verbier: Make Your Epic Pass Truly Epic
+Lake Placid: Where a Perfect Ski Getaway is Guaranteed, El Niño or Not
 Mammoth Lakes: A Winter Destination Like No Other
-Crested Butte Is a Colorado Ski Trip at Its Best
-The Best Après-Ski Bars in America
-Jackson Hole–Two Mountains, One Great Resort
+Ski, Explore, and Experience Innsbruck All on One Pass
 2026/27 Indy Pass Buyer's Guide
 Contact OnTheSnow /
 Advertise

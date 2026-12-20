@@ -29,14 +29,14 @@ Trail Map
 Snow Planner
 Lift Tickets
 Open · 9:00 AM to 5:00 PM
-Surface: Machine Made
-Snow Report Last Updated: Dec 19
-1" of fresh snow in the last three days. Little or no snow is forecast over the next 7 days.
+Surface: Machine Groomed
+Updated today
+1" of fresh snow in the last three days. The largest snowfall is forecast Sunday, Dec 27.
 0"
 new snow in 24 hr
-16–30"
+20–30"
 snow depth
-Base 16" · Summit 30"
+Base 20" · Summit 30"
 7 of 10
 lifts open
 7 of 17
@@ -48,7 +48,7 @@ Last 7 days
 1"
 Reported by the resort
 Next 7 days
-0"
+3"
 Dec 21 to Dec 27
 Reported
 Forecast · Select a day for details
@@ -80,6 +80,7 @@ Fr
 25
 Sa
 26
+3"
 Su
 27
 Powder Alerts for Beech Mountain Resort
@@ -107,23 +108,23 @@ Night skiing
 5:00 PM to 10:00 PM Thu and Fri
 View trail map
 On the mountain today
-Lifts 9:00 AM to 5:00 PM
+Now until last chair at 5:00 PM
 Sunny from base to summit
 Elevation
 Temperature
 Wind
 Summit
 5,505'
-27° – 36°
-Wind 8 mph W , Gusts 26 mph
+37°
+Wind 8 mph W , Gusts 23 mph
 8 mph W
-Gusts 26 mph
+Gusts 23 mph
 Base
 4,675'
-29° – 39°
-Wind 4 mph NW , Gusts 26 mph
+39°
+Wind 4 mph NW , Gusts 23 mph
 4 mph NW
-Gusts 26 mph
+Gusts 23 mph
 Full forecast and hourly detail
 Ask about Beech Mountain Resort
 SkiGPT knows this resort’s report, forecast, terrain and season history.
@@ -150,14 +151,14 @@ Virginia
 Snowshoe Mountain
 West Virginia
 Snow & Ski Conditions Beech Mountain Resort
-Snow Report Last Updated: Dec 19.
-The Beech Mountain Resort snow report for Dec 19 is a 16" snow depth with 7 of 10 lifts open. Please note ski conditions and snowfall at Beech Mountain Resort are sourced directly from the ski resort and are only recorded during the official ski season's opening to closing dates.
+Snow Report Last Updated: Dec 20.
+The Beech Mountain Resort snow report for Dec 20 is a 20" snow depth with 7 of 10 lifts open. Please note ski conditions and snowfall at Beech Mountain Resort are sourced directly from the ski resort and are only recorded during the official ski season's opening to closing dates.
 Related News
-Jackson Hole–Two Mountains, One Great Resort
-The Perfect Family Ski Vacation: Ski Deer Valley, Stay in Heber Valley
-16 Resorts, Endless Powder: Discover the Pure Magic of Skiing in Utah
-Mammoth Lakes: A Winter Destination Like No Other
+Sun Valley Resort: America’s Original Destination Ski Resort
 Alpe d'Huez and Les 2 Alpes: The French Resorts to Discover This Winter
+Experience Telluride—the Soul of the Mountains
+Bucket-List-Worthy Ski Experiences in Oregon
+16 Resorts, Endless Powder: Discover the Pure Magic of Skiing in Utah
 Contact OnTheSnow /
 Advertise
 Sign Up For Our Newsletter
