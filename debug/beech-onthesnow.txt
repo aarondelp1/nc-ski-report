@@ -30,7 +30,7 @@ Snow Planner
 Lift Tickets
 Open · 9:00 AM to 5:00 PM
 Surface: Machine Made
-Updated today
+Snow Report Last Updated: Dec 19
 1" of fresh snow in the last three days. Little or no snow is forecast over the next 7 days.
 0"
 new snow in 24 hr
@@ -49,11 +49,9 @@ Last 7 days
 Reported by the resort
 Next 7 days
 0"
-Dec 20 to Dec 26
+Dec 21 to Dec 27
 Reported
 Forecast · Select a day for details
-Su
-13
 Mo
 14
 Tu
@@ -65,9 +63,9 @@ Th
 1"
 Fr
 18
-Today
 Sa
 19
+Today
 Su
 20
 Mo
@@ -82,6 +80,8 @@ Fr
 25
 Sa
 26
+Su
+27
 Powder Alerts for Beech Mountain Resort
 Get an email the day Beech Mountain Resort reports 2" or more of new snow.
 Email Address Alert me
@@ -106,24 +106,24 @@ Night skiing
 Night skiing
 5:00 PM to 10:00 PM Thu and Fri
 View trail map
-On the mountain tomorrow
-Sunday, Dec 20 · whole day
+On the mountain today
+Lifts 9:00 AM to 5:00 PM
 Sunny from base to summit
 Elevation
 Temperature
 Wind
 Summit
 5,505'
-26° – 36°
-Wind 9 mph W , Gusts 27 mph
-9 mph W
-Gusts 27 mph
+27° – 36°
+Wind 8 mph W , Gusts 26 mph
+8 mph W
+Gusts 26 mph
 Base
 4,675'
-28° – 38°
-Wind 4 mph W , Gusts 27 mph
+29° – 39°
+Wind 4 mph W , Gusts 26 mph
 4 mph W
-Gusts 27 mph
+Gusts 26 mph
 Full forecast and hourly detail
 Ask about Beech Mountain Resort
 SkiGPT knows this resort’s report, forecast, terrain and season history.
@@ -153,11 +153,11 @@ Snow & Ski Conditions Beech Mountain Resort
 Snow Report Last Updated: Dec 19.
 The Beech Mountain Resort snow report for Dec 19 is a 16" snow depth with 7 of 10 lifts open. Please note ski conditions and snowfall at Beech Mountain Resort are sourced directly from the ski resort and are only recorded during the official ski season's opening to closing dates.
 Related News
-Jackson Hole–Two Mountains, One Great Resort
-Bucket-List-Worthy Ski Experiences in Oregon
-Ski South Tyrol: Where the Alps Meet Italian Dolce Vita
-Sun Valley Resort: America’s Original Destination Ski Resort
-Alpe d'Huez and Les 2 Alpes: The French Resorts to Discover This Winter
+Sushi, Shopping and Onsen: The Perfect End to a Hokkaido Ski Trip at New Chitose Airport
+Mammoth Lakes: A Winter Destination Like No Other
+Experience Telluride—the Soul of the Mountains
+The Greatest Snow on Earth®: Your Complete Guide to Skiing Utah
+5 Ways To Experience a Montana Winter
 Contact OnTheSnow /
 Advertise
 Sign Up For Our Newsletter

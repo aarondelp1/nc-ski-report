@@ -31,8 +31,8 @@ Lift Tickets
 Ski Vacations
 Open · 9:00 AM to 4:30 PM
 Surface: Machine Groomed
-Updated today
-2" of fresh snow today.
+Snow Report Last Updated: Dec 19
+2" of fresh snow in the latest report.
 2"
 new snow in 24 hr
 6–24"
@@ -42,7 +42,7 @@ Base 6" · Summit 24"
 lifts open
 11 of 20
 runs open · 55%
-18 minutes ago
+7 hours ago
 Summit Snow Cam
 Terrain, lift hours and trail map Provide Feedback on the Snow Report
 Timberline Mountain snowfall
@@ -51,12 +51,10 @@ Last 7 days
 2"
 Reported by the resort
 Next 7 days
-0"
-Dec 20 to Dec 26 · forecast at the base
+5"
+Dec 21 to Dec 27 · forecast at the base
 Reported
 Forecast · Select a day for details
-Su
-13
 Mo
 14
 Tu
@@ -68,9 +66,9 @@ Th
 Fr
 18
 2"
-Today
 Sa
 19
+Today
 Su
 20
 Mo
@@ -83,8 +81,12 @@ Th
 24
 Fr
 25
+1"
 Sa
 26
+4"
+Su
+27
 Powder Alerts for Timberline Mountain
 Get an email the day Timberline Mountain reports 2" or more of new snow.
 Email Address Alert me
@@ -108,27 +110,26 @@ Lift hours
 9:00 AM to 4:30 PM
 Every day
 View trail map
-On the mountain tomorrow
-Sunday, Dec 20 · whole day
-Summit gusts to 45 mph. Upper lifts may go on wind hold.
+On the mountain today
+Lifts 9:00 AM to 4:30 PM
+Summit gusts to 48 mph. Upper lifts may go on wind hold.
 Sunny from base to summit
 Elevation
 Temperature
 Wind
 Summit
 4,268'
-24° – 32°
-Feels like 16°
-Wind 21 mph W , Gusts 45 mph
-21 mph W
-Gusts 45 mph
+24° – 35°
+Feels like 17°
+Wind 19 mph W , Gusts 48 mph
+19 mph W
+Gusts 48 mph
 Base
 3,268'
-28° – 38°
-Feels like 24°
-Wind 14 mph W , Gusts 45 mph
+27° – 39°
+Wind 14 mph W , Gusts 48 mph
 14 mph W
-Gusts 45 mph
+Gusts 48 mph
 Full forecast and hourly detail
 Ask about Timberline Mountain
 SkiGPT knows this resort’s report, forecast, terrain and season history.
@@ -140,7 +141,7 @@ Cameras
 2 cameras
 All cameras
 Base Cam
-18 min ago
+7 hr ago
 Summit Snow Cam
 Base Cam
 Nearby Resorts
@@ -167,9 +168,9 @@ Snow & Ski Conditions Timberline Mountain
 Snow Report Last Updated: Dec 19.
 The Timberline Mountain snow report for Dec 19 is a 6" snow depth with 3 of 4 lifts open. Please note ski conditions and snowfall at Timberline Mountain are sourced directly from the ski resort and are only recorded during the official ski season's opening to closing dates.
 Related News
-Enjoy the Best of Both Worlds in Innsbruck, Austria With the SKI Plus CITY Pass
-Ski, Explore, and Experience Innsbruck All on One Pass
-The Best Après-Ski Bars in America
+Experience British Columbia: Four Bucket-List-Worthy Ski Adventures
+From North America to Verbier: Make Your Epic Pass Truly Epic
+5 Ways To Experience a Montana Winter
 2026-27 Long-Range Winter Weather Forecast for North America
 Where to Ski Around the World in Summer
 Contact OnTheSnow /

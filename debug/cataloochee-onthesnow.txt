@@ -28,10 +28,10 @@ Reviews
 Trail Map
 Snow Planner
 Lift Tickets
-Open · 8:30 AM to 10:00 PM
+Open · 9:00 AM to 10:00 PM
 Surface: Machine Made
-Updated today
-1" of fresh snow today, 3" in three days.
+Snow Report Last Updated: Dec 19
+1" of fresh snow in the latest report, 3" in three days.
 1"
 new snow in 24 hr
 19–39"
@@ -49,11 +49,9 @@ Last 7 days
 Reported by the resort
 Next 7 days
 0"
-Dec 20 to Dec 26
+Dec 21 to Dec 27
 Reported
 Forecast · Select a day for details
-Su
-13
 Mo
 14
 Tu
@@ -68,9 +66,9 @@ Th
 Fr
 18
 1"
-Today
 Sa
 19
+Today
 Su
 20
 Mo
@@ -85,6 +83,8 @@ Fr
 25
 Sa
 26
+Su
+27
 Powder Alerts for Cataloochee Ski Area
 Get an email the day Cataloochee Ski Area reports 2" or more of new snow.
 Email Address Alert me
@@ -111,25 +111,24 @@ Night skiing
 6:00 PM to 10:00 PM Every day
 View trail map
 On the mountain today
-Now until last chair at 10:00 PM
-Clear from base to summit
+Lifts 9:00 AM to 10:00 PM
+Sunny from base to summit
 Elevation
 Temperature
 Wind
 Summit
 5,400'
-29°
-Feels like 21°
-Wind 6 mph NW , Gusts 29 mph
-6 mph NW
-Gusts 29 mph
+31° – 40°
+Feels like 27°
+Wind 8 mph SW , Gusts 27 mph
+8 mph SW
+Gusts 27 mph
 Base
 4,659'
-31°
-Feels like 26°
-Wind 4 mph NW , Gusts 29 mph
-4 mph NW
-Gusts 29 mph
+34° – 42°
+Wind 4 mph SW , Gusts 27 mph
+4 mph SW
+Gusts 27 mph
 Full forecast and hourly detail
 Ask about Cataloochee Ski Area
 SkiGPT knows this resort’s report, forecast, terrain and season history.
@@ -164,10 +163,10 @@ Snow & Ski Conditions Cataloochee Ski Area
 Snow Report Last Updated: Dec 19.
 The Cataloochee Ski Area snow report for Dec 19 is a 19" snow depth with 5 of 5 lifts open. Please note ski conditions and snowfall at Cataloochee Ski Area are sourced directly from the ski resort and are only recorded during the official ski season's opening to closing dates.
 Related News
-Experience British Columbia: Four Bucket-List-Worthy Ski Adventures
-The Perfect Family Ski Vacation: Ski Deer Valley, Stay in Heber Valley
+Ski, Explore, and Experience Innsbruck All on One Pass
 Sushi, Shopping and Onsen: The Perfect End to a Hokkaido Ski Trip at New Chitose Airport
-Mammoth Lakes: A Winter Destination Like No Other
+Enjoy the Best of Both Worlds in Innsbruck, Austria With the SKI Plus CITY Pass
+5 Ways To Experience a Montana Winter
 2026/27 Indy Pass Buyer's Guide
 Contact OnTheSnow /
 Advertise

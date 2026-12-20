@@ -30,7 +30,7 @@ Snow Planner
 Lift Tickets
 Open · 9:00 AM to 4:30 PM
 Surface: Machine Made
-Updated today
+Snow Report Last Updated: Dec 19
 2" of fresh snow in the last three days. Little or no snow is forecast over the next 7 days.
 0"
 new snow in 24 hr
@@ -49,11 +49,9 @@ Last 7 days
 Reported by the resort
 Next 7 days
 0"
-Dec 20 to Dec 26
+Dec 21 to Dec 27
 Reported
 Forecast · Select a day for details
-Su
-13
 Mo
 14
 Tu
@@ -66,9 +64,9 @@ Th
 17
 Fr
 18
-Today
 Sa
 19
+Today
 Su
 20
 Mo
@@ -83,6 +81,8 @@ Fr
 25
 Sa
 26
+Su
+27
 Powder Alerts for Sugar Mountain Resort
 Get an email the day Sugar Mountain Resort reports 2" or more of new snow.
 Email Address Alert me
@@ -109,8 +109,8 @@ Every day
 Night skiing
 6:00 PM to 10:00 PM Every day
 View trail map
-On the mountain tomorrow
-Sunday, Dec 20 · whole day
+On the mountain today
+Lifts 9:00 AM to 4:30 PM
 Sunny from base to summit
 Elevation
 Temperature
@@ -118,15 +118,15 @@ Wind
 Summit
 5,299'
 28° – 39°
-Wind 12 mph W , Gusts 19 mph
-12 mph W
-Gusts 19 mph
+Wind 10 mph W , Gusts 25 mph
+10 mph W
+Gusts 25 mph
 Base
 4,101'
-30° – 42°
-Wind 5 mph W , Gusts 19 mph
-5 mph W
-Gusts 19 mph
+31° – 42°
+Wind 4 mph W , Gusts 25 mph
+4 mph W
+Gusts 25 mph
 Full forecast and hourly detail
 Ask about Sugar Mountain Resort
 SkiGPT knows this resort’s report, forecast, terrain and season history.
@@ -164,9 +164,9 @@ Snow & Ski Conditions Sugar Mountain Resort
 Snow Report Last Updated: Dec 19.
 The Sugar Mountain Resort snow report for Dec 19 is a 28" snow depth with 4 of 7 lifts open. Please note ski conditions and snowfall at Sugar Mountain Resort are sourced directly from the ski resort and are only recorded during the official ski season's opening to closing dates.
 Related News
-Ski South Tyrol: Where the Alps Meet Italian Dolce Vita
-Sushi, Shopping and Onsen: The Perfect End to a Hokkaido Ski Trip at New Chitose Airport
-16 Resorts, Endless Powder: Discover the Pure Magic of Skiing in Utah
+Lake Placid: Where a Perfect Ski Getaway is Guaranteed, El Niño or Not
+Bucket-List-Worthy Ski Experiences in Oregon
+The Perfect Family Ski Vacation: Ski Deer Valley, Stay in Heber Valley
 Top Ski Town Celebrations for New Year's Eve
 What's New for the 2025-26 Ski Season
 Contact OnTheSnow /

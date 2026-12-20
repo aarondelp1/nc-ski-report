@@ -28,9 +28,9 @@ Reviews
 Trail Map
 Snow Planner
 Lift Tickets
-Open · 9:00 AM to 5:00 PM
+Open · 9:00 AM to 9:00 PM
 Surface: Machine Groomed
-Updated today
+Snow Report Last Updated: Dec 19
 No new snow in the last three days. Little or no snow is forecast over the next 7 days.
 0"
 new snow in 24 hr
@@ -40,7 +40,7 @@ mid-mountain
 lifts open
 – of 23
 runs open · 0%
-18 minutes ago
+7 hours ago
 Cloud Camera
 Terrain, lift hours and trail map Provide Feedback on the Snow Report
 Massanutten snowfall
@@ -50,11 +50,9 @@ Last 7 days
 Reported by the resort
 Next 7 days
 0"
-Dec 20 to Dec 26 · forecast at 2,260' mid-mountain
+Dec 21 to Dec 27 · forecast at 2,260' mid-mountain
 Reported
 Forecast · Select a day for details
-Su
-13
 Mo
 14
 Tu
@@ -65,9 +63,9 @@ Th
 17
 Fr
 18
-Today
 Sa
 19
+Today
 Su
 20
 Mo
@@ -82,6 +80,8 @@ Fr
 25
 Sa
 26
+Su
+27
 Powder Alerts for Massanutten
 Get an email the day Massanutten reports 2" or more of new snow.
 Email Address Alert me
@@ -107,31 +107,32 @@ Sunday
 Night skiing
 4:30 PM to 9:00 PM Friday
 View trail map
-On the mountain tomorrow
-Sunday, Dec 20 · whole day
+On the mountain today
+Lifts 9:00 AM to 9:00 PM
 Sunny from base to summit
 Elevation
 Temperature
 Wind
 Summit
 2,927'
-30° – 45°
-Wind 11 mph SW , Gusts 20 mph
-11 mph SW
-Gusts 20 mph
+29° – 45°
+Wind 13 mph SW , Gusts 23 mph
+13 mph SW
+Gusts 23 mph
 Mid-mountain
 2,260'
 32° – 47°
-Feels like 27°
-Wind 7 mph SW , Gusts 20 mph
-7 mph SW
-Gusts 20 mph
+Feels like 26°
+Wind 8 mph SW , Gusts 23 mph
+8 mph SW
+Gusts 23 mph
 Base
 1,749'
 33° – 49°
-Wind 6 mph SW , Gusts 20 mph
-6 mph SW
-Gusts 20 mph
+Feels like 28°
+Wind 7 mph SW , Gusts 23 mph
+7 mph SW
+Gusts 23 mph
 Full forecast and hourly detail
 Ask about Massanutten
 SkiGPT knows this resort’s report, forecast, terrain and season history.
@@ -165,10 +166,10 @@ Snow Report Last Updated: Dec 19.
 Before putting on your skis, check the snow conditions at Massanutten one last time.
 Depth and quality of the snow, date of the last snowfall, today's weather, temperature, wind... all the information you are looking for to have a great day of skiing. Please note Massanutten snow reports are sourced directly from the ski resort and are only recorded during the official ski season's opening to closing dates.
 Related News
-From North America to Verbier: Make Your Epic Pass Truly Epic
-Ski South Tyrol: Where the Alps Meet Italian Dolce Vita
-Park City, Utah—Year-Round Play, the Mountainkind™ Way
-The Perfect Family Ski Vacation: Ski Deer Valley, Stay in Heber Valley
+Crested Butte Is a Colorado Ski Trip at Its Best
+Sun Valley Resort: America’s Original Destination Ski Resort
+5 Ways To Experience a Montana Winter
+Sushi, Shopping and Onsen: The Perfect End to a Hokkaido Ski Trip at New Chitose Airport
 2026/27 Indy Pass Buyer's Guide
 Contact OnTheSnow /
 Advertise
