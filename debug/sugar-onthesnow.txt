@@ -30,13 +30,13 @@ Snow Planner
 Lift Tickets
 Open · 9:00 AM to 4:30 PM
 Surface: Machine Made
-Snow Report Last Updated: Dec 19
-2" of fresh snow in the last three days. Little or no snow is forecast over the next 7 days.
+Updated today
+No new snow in the last three days. Little or no snow is forecast over the next 7 days.
 0"
 new snow in 24 hr
-28–58"
+30–60"
 snow depth
-Base 28" · Summit 58"
+Base 30" · Summit 60"
 4 of 7
 lifts open
 9 of 20
@@ -117,16 +117,16 @@ Temperature
 Wind
 Summit
 5,299'
-28° – 39°
-Wind 10 mph W , Gusts 25 mph
+28° – 38°
+Wind 10 mph W , Gusts 23 mph
 10 mph W
-Gusts 25 mph
+Gusts 23 mph
 Base
 4,101'
-31° – 42°
-Wind 4 mph W , Gusts 25 mph
+30° – 42°
+Wind 4 mph W , Gusts 23 mph
 4 mph W
-Gusts 25 mph
+Gusts 23 mph
 Full forecast and hourly detail
 Ask about Sugar Mountain Resort
 SkiGPT knows this resort’s report, forecast, terrain and season history.
@@ -161,12 +161,12 @@ First hand report
 "A great Friday day trip 11/20"
 A skier · 28 days ago
 Snow & Ski Conditions Sugar Mountain Resort
-Snow Report Last Updated: Dec 19.
-The Sugar Mountain Resort snow report for Dec 19 is a 28" snow depth with 4 of 7 lifts open. Please note ski conditions and snowfall at Sugar Mountain Resort are sourced directly from the ski resort and are only recorded during the official ski season's opening to closing dates.
+Snow Report Last Updated: Dec 20.
+The Sugar Mountain Resort snow report for Dec 20 is a 30" snow depth with 4 of 7 lifts open. Please note ski conditions and snowfall at Sugar Mountain Resort are sourced directly from the ski resort and are only recorded during the official ski season's opening to closing dates.
 Related News
-Lake Placid: Where a Perfect Ski Getaway is Guaranteed, El Niño or Not
-Bucket-List-Worthy Ski Experiences in Oregon
-The Perfect Family Ski Vacation: Ski Deer Valley, Stay in Heber Valley
+Enjoy the Best of Both Worlds in Innsbruck, Austria With the SKI Plus CITY Pass
+Sushi, Shopping and Onsen: The Perfect End to a Hokkaido Ski Trip at New Chitose Airport
+Park City, Utah—Year-Round Play, the Mountainkind™ Way
 Top Ski Town Celebrations for New Year's Eve
 What's New for the 2025-26 Ski Season
 Contact OnTheSnow /
