@@ -29,10 +29,10 @@ Trail Map
 Snow Planner
 Lift Tickets
 Ski Vacations
-Open · 9:00 AM to 9:00 PM
+Open · 9:00 AM to 4:00 PM
 Surface: Machine Groomed
-Updated today
-No new snow in the last three days. The largest snowfall is forecast Sunday, Dec 27.
+Snow Report Last Updated: Dec 20
+No new snow in the last three days. Only light snow is forecast, mostly Sunday, Dec 27.
 0"
 new snow in 24 hr
 16"
@@ -48,12 +48,10 @@ Last 7 days
 1"
 Reported by the resort
 Next 7 days
-2"
-Dec 21 to Dec 27
+1"
+Dec 22 to Dec 28
 Reported
 Forecast · Select a day for details
-Mo
-14
 Tu
 15
 1"
@@ -65,9 +63,9 @@ Fr
 18
 Sa
 19
-Today
 Su
 20
+Today
 Mo
 21
 Tu
@@ -80,9 +78,11 @@ Fr
 25
 Sa
 26
-2"
+1"
 Su
 27
+Mo
+28
 Powder Alerts for Winterplace Ski Resort
 Get an email the day Winterplace Ski Resort reports 2" or more of new snow.
 Email Address Alert me
@@ -107,25 +107,23 @@ Mon and Tue
 Wed to Sun
 View trail map
 On the mountain today
-Now until last chair at 9:00 PM
-Clear from base to summit
+Lifts 9:00 AM to 4:00 PM
+Sunny from base to summit
 Elevation
 Temperature
 Wind
 Summit
 3,599'
-35°
-Feels like 28°
-Wind 9 mph SW , Gusts 16 mph
-9 mph SW
-Gusts 16 mph
+35° – 44°
+Wind 13 mph W , Gusts 32 mph
+13 mph W
+Gusts 32 mph
 Base
 2,995'
-36°
-Feels like 32°
-Wind 5 mph SW , Gusts 16 mph
-5 mph SW
-Gusts 16 mph
+36° – 45°
+Wind 10 mph W , Gusts 32 mph
+10 mph W
+Gusts 32 mph
 Full forecast and hourly detail
 Ask about Winterplace Ski Resort
 SkiGPT knows this resort’s report, forecast, terrain and season history.
@@ -157,10 +155,10 @@ Snow & Ski Conditions Winterplace Ski Resort
 Snow Report Last Updated: Dec 20.
 The Winterplace Ski Resort snow report for Dec 20 is a 16" snow depth with 2 of 11 lifts open. Please note ski conditions and snowfall at Winterplace Ski Resort are sourced directly from the ski resort and are only recorded during the official ski season's opening to closing dates.
 Related News
-The Perfect Family Ski Vacation: Ski Deer Valley, Stay in Heber Valley
-Ski, Explore, and Experience Innsbruck All on One Pass
-Enjoy the Best of Both Worlds in Innsbruck, Austria With the SKI Plus CITY Pass
 Sushi, Shopping and Onsen: The Perfect End to a Hokkaido Ski Trip at New Chitose Airport
+The Perfect Family Ski Vacation: Ski Deer Valley, Stay in Heber Valley
+Park City, Utah—Year-Round Play, the Mountainkind™ Way
+Jackson Hole–Two Mountains, One Great Resort
 2026/27 Indy Pass Buyer's Guide
 Contact OnTheSnow /
 Advertise

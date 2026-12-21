@@ -30,18 +30,18 @@ Snow Planner
 Lift Tickets
 Open · 9:00 AM to 10:00 PM
 Surface: Machine Groomed
-Updated today
+Snow Report Last Updated: Dec 20
 No new snow in the last three days. Little or no snow is forecast over the next 7 days.
 0"
 new snow in 24 hr
 30"
 base
-Usually 31"
+Usually 32"
 5 of 6
 lifts open
 6 of 9
 runs open · 100%
-2 hours ago
+12 hours ago
 Slope Cam
 Lift and run breakdown Provide Feedback on the Snow Report
 Appalachian Ski Mountain snowfall
@@ -50,12 +50,10 @@ Last 7 days
 0"
 Reported by the resort
 Next 7 days
-1"
-Dec 21 to Dec 27
+0"
+Dec 22 to Dec 28
 Reported
 Forecast · Select a day for details
-Mo
-14
 Tu
 15
 We
@@ -66,9 +64,9 @@ Fr
 18
 Sa
 19
-Today
 Su
 20
+Today
 Mo
 21
 Tu
@@ -81,9 +79,10 @@ Fr
 25
 Sa
 26
-1"
 Su
 27
+Mo
+28
 Powder Alerts for Appalachian Ski Mountain
 Get an email the day Appalachian Ski Mountain reports 2" or more of new snow.
 Email Address Alert me
@@ -111,24 +110,23 @@ Mon, Tue, Wed, Sat and Sun
 Thu and Fri
 View trail map
 On the mountain today
-Now until last chair at 10:00 PM
-Clear from base to summit
+Lifts 9:00 AM to 10:00 PM
+Sunny from base to summit
 Elevation
 Temperature
 Wind
 Summit
 3,999'
-35°
-Feels like 29°
-Wind 6 mph NW , Gusts 18 mph
-6 mph NW
-Gusts 18 mph
+35° – 46°
+Wind 7 mph W , Gusts 38 mph
+7 mph W
+Gusts 38 mph
 Base
 3,635'
-35°
-Wind 4 mph NW , Gusts 18 mph
-4 mph NW
-Gusts 18 mph
+35° – 48°
+Wind 6 mph W , Gusts 38 mph
+6 mph W
+Gusts 38 mph
 Full forecast and hourly detail
 Ask about Appalachian Ski Mountain
 SkiGPT knows this resort’s report, forecast, terrain and season history.
@@ -138,7 +136,7 @@ Cameras
 4 cameras
 All cameras
 Slope Cam
-2 hr ago
+12 hr ago
 Slope Cam
 Slope Cam
 Slope Image
@@ -167,11 +165,11 @@ Snow & Ski Conditions Appalachian Ski Mountain
 Snow Report Last Updated: Dec 20.
 The Appalachian Ski Mountain snow report for Dec 20 is a 30" snow depth with 5 of 6 lifts open. Please note ski conditions and snowfall at Appalachian Ski Mountain are sourced directly from the ski resort and are only recorded during the official ski season's opening to closing dates.
 Related News
-Ski South Tyrol: Where the Alps Meet Italian Dolce Vita
+Sushi, Shopping and Onsen: The Perfect End to a Hokkaido Ski Trip at New Chitose Airport
+Mammoth Lakes: A Winter Destination Like No Other
 5 Ways To Experience a Montana Winter
 Bucket-List-Worthy Ski Experiences in Oregon
-Crested Butte Is a Colorado Ski Trip at Its Best
-Park City, Utah—Year-Round Play, the Mountainkind™ Way
+Experience Telluride—the Soul of the Mountains
 Contact OnTheSnow /
 Advertise
 Sign Up For Our Newsletter

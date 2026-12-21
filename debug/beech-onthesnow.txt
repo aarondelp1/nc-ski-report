@@ -28,9 +28,9 @@ Reviews
 Trail Map
 Snow Planner
 Lift Tickets
-Closed for the day · First chair tomorrow 9:00 AM
+Open · 9:00 AM to 5:00 PM
 Surface: Machine Groomed
-Updated today
+Snow Report Last Updated: Dec 20
 1" of fresh snow in the last three days. The largest snowfall is forecast Sunday, Dec 27.
 0"
 new snow in 24 hr
@@ -38,9 +38,9 @@ new snow in 24 hr
 snow depth
 Base 20" · Summit 30"
 7 of 10
-lifts open today
+lifts open
 7 of 17
-runs open today · 41%
+runs open · 41%
 Terrain, lift hours and trail map Provide Feedback on the Snow Report
 Beech Mountain Resort snowfall
 Snow history
@@ -48,12 +48,10 @@ Last 7 days
 1"
 Reported by the resort
 Next 7 days
-3"
-Dec 21 to Dec 27
+2"
+Dec 22 to Dec 28
 Reported
 Forecast · Select a day for details
-Mo
-14
 Tu
 15
 We
@@ -65,9 +63,9 @@ Fr
 18
 Sa
 19
-Today
 Su
 20
+Today
 Mo
 21
 Tu
@@ -80,9 +78,11 @@ Fr
 25
 Sa
 26
-3"
+2"
 Su
 27
+Mo
+28
 Powder Alerts for Beech Mountain Resort
 Get an email the day Beech Mountain Resort reports 2" or more of new snow.
 Email Address Alert me
@@ -107,29 +107,29 @@ Night skiing
 Night skiing
 5:00 PM to 10:00 PM Thu and Fri
 View trail map
-On the mountain tomorrow
-Monday, Dec 21 · whole day
+On the mountain today
+Lifts 9:00 AM to 5:00 PM
 Sunny from base to summit
 Elevation
 Temperature
 Wind
 Summit
 5,505'
-32° – 41°
-Wind 12 mph NW , Gusts 35 mph
-12 mph NW
-Gusts 35 mph
+31° – 42°
+Wind 11 mph W , Gusts 36 mph
+11 mph W
+Gusts 36 mph
 Base
 4,675'
-34° – 44°
-Wind 6 mph NW , Gusts 35 mph
-6 mph NW
-Gusts 35 mph
+33° – 44°
+Wind 6 mph W , Gusts 36 mph
+6 mph W
+Gusts 36 mph
 Full forecast and hourly detail
 Ask about Beech Mountain Resort
 SkiGPT knows this resort’s report, forecast, terrain and season history.
 SkiGPT
-Is Beech Mountain Resort worth skiing tomorrow? Which runs at Beech Mountain Resort hold the best snow tomorrow? Beech Mountain Resort or a nearby resort tomorrow?
+Is Beech Mountain Resort worth skiing today? Which runs at Beech Mountain Resort hold the best snow today? Beech Mountain Resort or a nearby resort today?
 Nearby Resorts
 View All Nearby Resorts
 Sugar Mountain Resort
@@ -154,11 +154,11 @@ Snow & Ski Conditions Beech Mountain Resort
 Snow Report Last Updated: Dec 20.
 The Beech Mountain Resort snow report for Dec 20 is a 20" snow depth with 7 of 10 lifts open. Please note ski conditions and snowfall at Beech Mountain Resort are sourced directly from the ski resort and are only recorded during the official ski season's opening to closing dates.
 Related News
-Alpe d'Huez and Les 2 Alpes: The French Resorts to Discover This Winter
 Jackson Hole–Two Mountains, One Great Resort
+Sushi, Shopping and Onsen: The Perfect End to a Hokkaido Ski Trip at New Chitose Airport
+You came for the game, Stay for The Greatest Snow on Earth®
+Mammoth Lakes: A Winter Destination Like No Other
 Lake Placid: Where a Perfect Ski Getaway is Guaranteed, El Niño or Not
-16 Resorts, Endless Powder: Discover the Pure Magic of Skiing in Utah
-Experience British Columbia: Four Bucket-List-Worthy Ski Adventures
 Contact OnTheSnow /
 Advertise
 Sign Up For Our Newsletter
