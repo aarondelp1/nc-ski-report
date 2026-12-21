@@ -30,8 +30,8 @@ Snow Planner
 Lift Tickets
 Open · 9:00 AM to 4:30 PM
 Surface: Machine Made
-Snow Report Last Updated: Dec 20
-No new snow in the last three days. The largest snowfall is forecast Sunday, Dec 27.
+Updated today
+No new snow in the last three days. Little or no snow is forecast over the next 7 days.
 0"
 new snow in 24 hr
 30–60"
@@ -48,7 +48,7 @@ Last 7 days
 5"
 Reported by the resort
 Next 7 days
-2"
+0"
 Dec 22 to Dec 28
 Reported
 Forecast · Select a day for details
@@ -79,7 +79,6 @@ Fr
 25
 Sa
 26
-2"
 Su
 27
 Mo
@@ -110,23 +109,23 @@ Every day
 Night skiing
 6:00 PM to 10:00 PM Every day
 View trail map
-On the mountain today
-Lifts 9:00 AM to 4:30 PM
+On the mountain tomorrow
+Tuesday, Dec 22 · whole day
 Sunny from base to summit
 Elevation
 Temperature
 Wind
 Summit
 5,299'
-32° – 43°
-Wind 14 mph NW , Gusts 33 mph
-14 mph NW
+38° – 40°
+Wind 14 mph S , Gusts 33 mph
+14 mph S
 Gusts 33 mph
 Base
 4,101'
-35° – 47°
-Wind 7 mph NW , Gusts 33 mph
-7 mph NW
+42° – 46°
+Wind 8 mph SE , Gusts 33 mph
+8 mph SE
 Gusts 33 mph
 Full forecast and hourly detail
 Ask about Sugar Mountain Resort
@@ -156,18 +155,13 @@ The Omni Homestead Resort
 Virginia
 Snowshoe Mountain
 West Virginia
-Reports & Videos
-All stories
-First hand report
-"A great Friday day trip 11/20"
-A skier · 29 days ago
 Snow & Ski Conditions Sugar Mountain Resort
-Snow Report Last Updated: Dec 20.
-The Sugar Mountain Resort snow report for Dec 20 is a 30" snow depth with 4 of 7 lifts open. Please note ski conditions and snowfall at Sugar Mountain Resort are sourced directly from the ski resort and are only recorded during the official ski season's opening to closing dates.
+Snow Report Last Updated: Dec 21.
+The Sugar Mountain Resort snow report for Dec 21 is a 30" snow depth with 4 of 7 lifts open. Please note ski conditions and snowfall at Sugar Mountain Resort are sourced directly from the ski resort and are only recorded during the official ski season's opening to closing dates.
 Related News
-Sun Valley Resort: America’s Original Destination Ski Resort
-The Greatest Snow on Earth®: Your Complete Guide to Skiing Utah
-Ski South Tyrol: Where the Alps Meet Italian Dolce Vita
+Park City, Utah—Year-Round Play, the Mountainkind™ Way
+The Perfect Family Ski Vacation: Ski Deer Valley, Stay in Heber Valley
+Experience British Columbia: Four Bucket-List-Worthy Ski Adventures
 Top Ski Town Celebrations for New Year's Eve
 What's New for the 2025-26 Ski Season
 Contact OnTheSnow /
