@@ -32,19 +32,19 @@ Snow Planner
 Lift Tickets
 Lift Access
 Ski Vacations
-Open · 9:00 AM to 4:30 PM
+Closed for the day · First chair tomorrow 9:00 AM
 Surface: Machine Groomed
 Updated today
-1" of fresh snow today, 4" in three days. The largest snowfall is forecast Thursday.
+1" of fresh snow today, 4" in three days. Only light snow is forecast, mostly Thursday.
 1"
 new snow in 24 hr
 0–42"
 snow depth
 Base 42" · Mid 0" · Summit 0"
 6 of 14
-lifts open
+lifts open today
 17 of 61
-runs open · 27%
+runs open today · 27%
 Lift and run breakdown Provide Feedback on the Snow Report
 A note from Snowshoe Mountain
 See Snowshoe offers
@@ -57,7 +57,7 @@ Last 7 days
 5"
 Reported by the resort
 Next 7 days
-2"
+0"
 Dec 22 to Dec 28 · forecast at 3,799' mid-mountain
 Reported
 Forecast · Select a day for details
@@ -90,7 +90,6 @@ Fr
 25
 Sa
 26
-2"
 Su
 27
 Mo
@@ -207,27 +206,27 @@ Tail Tree
 Groomed
 On the mountain tomorrow
 Tuesday, Dec 22 · whole day
-Cloudy from base to summit
+Sunny from base to summit
 Elevation
 Temperature
 Wind
 Summit
 4,849'
-35° – 40°
-Wind 12 mph S , Gusts 31 mph
+36° – 40°
+Wind 12 mph S , Gusts 29 mph
 12 mph S
-Gusts 31 mph
+Gusts 29 mph
 Base
 3,346'
-37° – 42°
-Wind 8 mph S , Gusts 45 mph
+38° – 42°
+Wind 8 mph S , Gusts 44 mph
 8 mph S
-Gusts 45 mph
+Gusts 44 mph
 Full forecast and hourly detail
 Ask about Snowshoe Mountain
 SkiGPT knows this resort’s report, forecast, terrain and season history.
 SkiGPT
-Is Snowshoe Mountain worth skiing today? Which runs at Snowshoe Mountain hold the best snow today? Snowshoe Mountain or a nearby resort today?
+Is Snowshoe Mountain worth skiing tomorrow? Which runs at Snowshoe Mountain hold the best snow tomorrow? Snowshoe Mountain or a nearby resort tomorrow?
 Plan Your Trip
 Lift tickets at snowshoemtn.com
 Ski Rental
@@ -257,9 +256,9 @@ Snow & Ski Conditions Snowshoe Mountain
 Snow Report Last Updated: Dec 21.
 The Snowshoe Mountain snow report for Dec 21 is a 42" snow depth with 6 of 14 lifts open. Please note ski conditions and snowfall at Snowshoe Mountain are sourced directly from the ski resort and are only recorded during the official ski season's opening to closing dates.
 Related News
-Mammoth Lakes: A Winter Destination Like No Other
-Sushi, Shopping and Onsen: The Perfect End to a Hokkaido Ski Trip at New Chitose Airport
-Trade Lift Lines for Laps in Snowmass
+Experience British Columbia: Four Bucket-List-Worthy Ski Adventures
+Ski South Tyrol: Where the Alps Meet Italian Dolce Vita
+5 Ways To Experience a Montana Winter
 The Best North America Ski Resorts for the Holidays
 Ski Pass Comparison: Ikon Pass vs. Epic Pass
 Contact OnTheSnow /
