@@ -30,14 +30,14 @@ Snow Planner
 Lift Tickets
 Open · 9:00 AM to 5:00 PM
 Surface: Machine Groomed
-Snow Report Last Updated: Dec 21
-No new snow in the last three days. Only light snow is forecast, mostly Thursday.
+Updated today
+No new snow in the last three days. The largest snowfall is forecast Thursday.
 0"
 new snow in 24 hr
-20–30"
+22–40"
 snow depth
-Base 20" · Summit 30"
-6 of 10
+Base 22" · Summit 40"
+5 of 10
 lifts open
 7 of 17
 runs open · 41%
@@ -48,7 +48,7 @@ Last 7 days
 1"
 Reported by the resort
 Next 7 days
-0"
+5"
 Dec 23 to Dec 29
 Reported
 Forecast · Select a day for details
@@ -70,6 +70,7 @@ Tu
 22
 We
 23
+5"
 Th
 24
 Fr
@@ -82,6 +83,11 @@ Mo
 28
 Tu
 29
+5,505' 4,675' Thursday, Dec 24 · 5" forecast
+Snow all the way to the base
+59% chance of snow
+Snow level details Snow level around 2,000'
+Temperature, wind and hourly
 Powder Alerts for Beech Mountain Resort
 Get an email the day Beech Mountain Resort reports 2" or more of new snow.
 Email Address Alert me
@@ -107,24 +113,24 @@ Night skiing
 5:00 PM to 10:00 PM Thu and Fri
 View trail map
 On the mountain today
-Lifts 9:00 AM to 5:00 PM
-Summit gusts to 46 mph. Upper lifts may go on wind hold.
+Now until last chair at 5:00 PM
 Sunny from base to summit
 Elevation
 Temperature
 Wind
 Summit
 5,505'
-35° – 43°
-Wind 14 mph SE , Gusts 46 mph
+42°
+Wind 14 mph SE , Gusts 40 mph
 14 mph SE
-Gusts 46 mph
+Gusts 40 mph
 Base
 4,675'
-38° – 45°
-Wind 10 mph SE , Gusts 46 mph
+44°
+Feels like 37°
+Wind 10 mph SE , Gusts 40 mph
 10 mph SE
-Gusts 46 mph
+Gusts 40 mph
 Full forecast and hourly detail
 Ask about Beech Mountain Resort
 SkiGPT knows this resort’s report, forecast, terrain and season history.
@@ -151,14 +157,14 @@ Virginia
 Snowshoe Mountain
 West Virginia
 Snow & Ski Conditions Beech Mountain Resort
-Snow Report Last Updated: Dec 21.
-The Beech Mountain Resort snow report for Dec 21 is a 20" snow depth with 6 of 10 lifts open. Please note ski conditions and snowfall at Beech Mountain Resort are sourced directly from the ski resort and are only recorded during the official ski season's opening to closing dates.
+Snow Report Last Updated: Dec 22.
+The Beech Mountain Resort snow report for Dec 22 is a 22" snow depth with 5 of 10 lifts open. Please note ski conditions and snowfall at Beech Mountain Resort are sourced directly from the ski resort and are only recorded during the official ski season's opening to closing dates.
 Related News
-16 Resorts, Endless Powder: Discover the Pure Magic of Skiing in Utah
-The Best Après-Ski Bars in America
-Crested Butte Is a Colorado Ski Trip at Its Best
-Mammoth Lakes: A Winter Destination Like No Other
-Ski South Tyrol: Where the Alps Meet Italian Dolce Vita
+Alpe d'Huez and Les 2 Alpes: The French Resorts to Discover This Winter
+Ski, Explore, and Experience Innsbruck All on One Pass
+From North America to Verbier: Make Your Epic Pass Truly Epic
+Jackson Hole–Two Mountains, One Great Resort
+Park City, Utah—Year-Round Play, the Mountainkind™ Way
 Contact OnTheSnow /
 Advertise
 Sign Up For Our Newsletter

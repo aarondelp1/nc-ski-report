@@ -30,8 +30,8 @@ Snow Planner
 Lift Tickets
 Open · 9:00 AM to 4:30 PM
 Surface: Machine Groomed
-Snow Report Last Updated: Dec 21
-2" of fresh snow in the latest report, 6" in three days.
+Updated today
+2" of fresh snow today, 6" in three days. Only light snow is forecast, mostly Thursday.
 2"
 new snow in 24 hr
 24–36"
@@ -39,18 +39,18 @@ snow depth
 Base 24" · Summit 36"
 4 of 4
 lifts open
-11 of 21
-runs open · 52%
-12 hours ago
+13 of 21
+runs open · 62%
+18 minutes ago
 Lodge
 Terrain, lift hours and trail map Provide Feedback on the Snow Report
 Hatley Pointe snowfall
 Snow history
 Last 7 days
-8"
+10"
 Reported by the resort
 Next 7 days
-0"
+2"
 Dec 23 to Dec 29
 Reported
 Forecast · Select a day for details
@@ -70,11 +70,13 @@ Su
 2"
 Mo
 21
+2"
 Today
 Tu
 22
 We
 23
+2"
 Th
 24
 Fr
@@ -112,23 +114,23 @@ Night skiing
 6:00 PM to 10:00 PM Mon, Tue, Wed, Thu, Fri and Sun
 View trail map
 On the mountain today
-Lifts 9:00 AM to 4:30 PM
+Now until last chair at 4:30 PM
 Sunny from base to summit
 Elevation
 Temperature
 Wind
 Summit
 4,701'
-43° – 51°
-Wind 12 mph S , Gusts 33 mph
-12 mph S
-Gusts 33 mph
+50°
+Wind 14 mph S , Gusts 30 mph
+14 mph S
+Gusts 30 mph
 Base
 3,999'
-43° – 53°
-Wind 9 mph S , Gusts 33 mph
-9 mph S
-Gusts 33 mph
+52°
+Wind 11 mph S , Gusts 30 mph
+11 mph S
+Gusts 30 mph
 Full forecast and hourly detail
 Ask about Hatley Pointe
 SkiGPT knows this resort’s report, forecast, terrain and season history.
@@ -138,7 +140,7 @@ Cameras
 3 cameras
 All cameras
 Broadway
-12 hr ago
+18 min ago
 Lodge
 Broadway
 Top of Lift
@@ -163,14 +165,14 @@ Virginia
 Snowshoe Mountain
 West Virginia
 Snow & Ski Conditions Hatley Pointe
-Snow Report Last Updated: Dec 21.
-The Hatley Pointe snow report for Dec 21 is a 24" snow depth with 4 of 4 lifts open. Please note ski conditions and snowfall at Hatley Pointe are sourced directly from the ski resort and are only recorded during the official ski season's opening to closing dates.
+Snow Report Last Updated: Dec 22.
+The Hatley Pointe snow report for Dec 22 is a 24" snow depth with 4 of 4 lifts open. Please note ski conditions and snowfall at Hatley Pointe are sourced directly from the ski resort and are only recorded during the official ski season's opening to closing dates.
 Related News
-From North America to Verbier: Make Your Epic Pass Truly Epic
-The Perfect Family Ski Vacation: Ski Deer Valley, Stay in Heber Valley
-The Greatest Snow on Earth®: Your Complete Guide to Skiing Utah
 16 Resorts, Endless Powder: Discover the Pure Magic of Skiing in Utah
 Ski South Tyrol: Where the Alps Meet Italian Dolce Vita
+The Greatest Snow on Earth®: Your Complete Guide to Skiing Utah
+Ski, Explore, and Experience Innsbruck All on One Pass
+Alpe d'Huez and Les 2 Alpes: The French Resorts to Discover This Winter
 Contact OnTheSnow /
 Advertise
 Sign Up For Our Newsletter

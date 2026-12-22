@@ -30,8 +30,8 @@ Snow Planner
 Lift Tickets
 Open · 9:00 AM to 4:30 PM
 Surface: Machine Made
-Snow Report Last Updated: Dec 21
-No new snow in the last three days. Only light snow is forecast, mostly Thursday.
+Updated today
+No new snow in the last three days. The largest snowfall is forecast Thursday.
 0"
 new snow in 24 hr
 30–60"
@@ -48,7 +48,7 @@ Last 7 days
 5"
 Reported by the resort
 Next 7 days
-0"
+4"
 Dec 23 to Dec 29
 Reported
 Forecast · Select a day for details
@@ -71,6 +71,7 @@ Tu
 22
 We
 23
+4"
 Th
 24
 Fr
@@ -83,6 +84,11 @@ Mo
 28
 Tu
 29
+5,299' 4,101' Thursday, Dec 24 · 4" forecast
+Snow all the way to the base
+57% chance of snow
+Snow level details Snow level around 2,000'
+Temperature, wind and hourly
 Powder Alerts for Sugar Mountain Resort
 Get an email the day Sugar Mountain Resort reports 2" or more of new snow.
 Email Address Alert me
@@ -110,23 +116,24 @@ Night skiing
 6:00 PM to 10:00 PM Every day
 View trail map
 On the mountain today
-Lifts 9:00 AM to 4:30 PM
+Now until last chair at 4:30 PM
 Sunny from base to summit
 Elevation
 Temperature
 Wind
 Summit
 5,299'
-37° – 42°
-Wind 15 mph S , Gusts 32 mph
-15 mph S
-Gusts 32 mph
+40°
+Wind 14 mph S , Gusts 29 mph
+14 mph S
+Gusts 29 mph
 Base
 4,101'
-41° – 47°
-Wind 8 mph SE , Gusts 32 mph
+45°
+Feels like 39°
+Wind 8 mph SE , Gusts 29 mph
 8 mph SE
-Gusts 32 mph
+Gusts 29 mph
 Full forecast and hourly detail
 Ask about Sugar Mountain Resort
 SkiGPT knows this resort’s report, forecast, terrain and season history.
@@ -156,12 +163,12 @@ Virginia
 Snowshoe Mountain
 West Virginia
 Snow & Ski Conditions Sugar Mountain Resort
-Snow Report Last Updated: Dec 21.
-The Sugar Mountain Resort snow report for Dec 21 is a 30" snow depth with 4 of 7 lifts open. Please note ski conditions and snowfall at Sugar Mountain Resort are sourced directly from the ski resort and are only recorded during the official ski season's opening to closing dates.
+Snow Report Last Updated: Dec 22.
+The Sugar Mountain Resort snow report for Dec 22 is a 30" snow depth with 4 of 7 lifts open. Please note ski conditions and snowfall at Sugar Mountain Resort are sourced directly from the ski resort and are only recorded during the official ski season's opening to closing dates.
 Related News
-Mammoth Lakes: A Winter Destination Like No Other
-Bucket-List-Worthy Ski Experiences in Oregon
-16 Resorts, Endless Powder: Discover the Pure Magic of Skiing in Utah
+The Greatest Snow on Earth®: Your Complete Guide to Skiing Utah
+Alpe d'Huez and Les 2 Alpes: The French Resorts to Discover This Winter
+Jackson Hole–Two Mountains, One Great Resort
 Top Ski Town Celebrations for New Year's Eve
 What's New for the 2025-26 Ski Season
 Contact OnTheSnow /

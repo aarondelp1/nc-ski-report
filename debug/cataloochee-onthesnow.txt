@@ -30,8 +30,8 @@ Snow Planner
 Lift Tickets
 Open · 9:00 AM to 10:00 PM
 Surface: Machine Made
-Snow Report Last Updated: Dec 21
-1" of fresh snow in the last three days. Little or no snow is forecast over the next 7 days.
+Updated today
+No new snow in the last three days. Only light snow is forecast, mostly Thursday.
 0"
 new snow in 24 hr
 21–41"
@@ -39,8 +39,8 @@ snow depth
 Base 21" · Summit 41"
 5 of 5
 lifts open
-11 of 18
-runs open · 61%
+12 of 18
+runs open · 67%
 Terrain, lift hours and trail map Provide Feedback on the Snow Report
 Cataloochee Ski Area snowfall
 Snow history
@@ -48,7 +48,7 @@ Last 7 days
 5"
 Reported by the resort
 Next 7 days
-0"
+1"
 Dec 23 to Dec 29
 Reported
 Forecast · Select a day for details
@@ -73,6 +73,7 @@ Tu
 22
 We
 23
+1"
 Th
 24
 Fr
@@ -94,7 +95,7 @@ Skiable terrain
 50 acres
 Terrain parks
 1
-0 of 1 open
+1 of 1 open
 Terrain by difficulty
 Beginner
 44% · 8 runs
@@ -111,25 +112,25 @@ Night skiing
 6:00 PM to 10:00 PM Every day
 View trail map
 On the mountain today
-Lifts 9:00 AM to 10:00 PM
-Sunny from base to summit
+Now until last chair at 10:00 PM
+Clear from base to summit
 Elevation
 Temperature
 Wind
 Summit
 5,400'
-39° – 48°
+39° – 47°
 Feels like 31°
-Wind 11 mph S , Gusts 38 mph
-11 mph S
-Gusts 38 mph
+Wind 12 mph S , Gusts 37 mph
+12 mph S
+Gusts 37 mph
 Base
 4,659'
-41° – 51°
-Feels like 37°
-Wind 7 mph S , Gusts 38 mph
-7 mph S
-Gusts 38 mph
+41° – 49°
+Feels like 36°
+Wind 8 mph S , Gusts 37 mph
+8 mph S
+Gusts 37 mph
 Full forecast and hourly detail
 Ask about Cataloochee Ski Area
 SkiGPT knows this resort’s report, forecast, terrain and season history.
@@ -161,13 +162,13 @@ First hand report
 "Cover remains thin as the season gets started. Conditions are…"
 A skier · 22 days ago
 Snow & Ski Conditions Cataloochee Ski Area
-Snow Report Last Updated: Dec 21.
-The Cataloochee Ski Area snow report for Dec 21 is a 21" snow depth with 5 of 5 lifts open. Please note ski conditions and snowfall at Cataloochee Ski Area are sourced directly from the ski resort and are only recorded during the official ski season's opening to closing dates.
+Snow Report Last Updated: Dec 22.
+The Cataloochee Ski Area snow report for Dec 22 is a 21" snow depth with 5 of 5 lifts open. Please note ski conditions and snowfall at Cataloochee Ski Area are sourced directly from the ski resort and are only recorded during the official ski season's opening to closing dates.
 Related News
-The Perfect Family Ski Vacation: Ski Deer Valley, Stay in Heber Valley
-Bucket-List-Worthy Ski Experiences in Oregon
+Experience Telluride—the Soul of the Mountains
+16 Resorts, Endless Powder: Discover the Pure Magic of Skiing in Utah
 Trade Lift Lines for Laps in Snowmass
-Enjoy the Best of Both Worlds in Innsbruck, Austria With the SKI Plus CITY Pass
+Ski South Tyrol: Where the Alps Meet Italian Dolce Vita
 2026/27 Indy Pass Buyer's Guide
 Contact OnTheSnow /
 Advertise
