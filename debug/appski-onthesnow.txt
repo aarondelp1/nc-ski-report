@@ -30,18 +30,18 @@ Snow Planner
 Lift Tickets
 Open · 9:00 AM to 10:00 PM
 Surface: Machine Groomed
-Updated today
-No new snow in the last three days. Only light snow is forecast, mostly Thursday.
+Snow Report Last Updated: Dec 21
+No new snow in the last three days. Little or no snow is forecast over the next 7 days.
 0"
 new snow in 24 hr
 30"
 base
-Usually 32"
+Usually 35"
 6 of 6
 lifts open
 6 of 9
 runs open · 100%
-4 hours ago
+12 hours ago
 Slope Cam
 Lift and run breakdown Provide Feedback on the Snow Report
 Appalachian Ski Mountain snowfall
@@ -51,11 +51,9 @@ Last 7 days
 Reported by the resort
 Next 7 days
 0"
-Dec 22 to Dec 28
+Dec 23 to Dec 29
 Reported
 Forecast · Select a day for details
-Tu
-15
 We
 16
 Th
@@ -66,9 +64,9 @@ Sa
 19
 Su
 20
-Today
 Mo
 21
+Today
 Tu
 22
 We
@@ -83,6 +81,8 @@ Su
 27
 Mo
 28
+Tu
+29
 Powder Alerts for Appalachian Ski Mountain
 Get an email the day Appalachian Ski Mountain reports 2" or more of new snow.
 Email Address Alert me
@@ -109,21 +109,23 @@ Mon, Tue, Wed, Sat and Sun
 9:00 AM to 12:00 AM
 Thu and Fri
 View trail map
-On the mountain tomorrow
-Tuesday, Dec 22 · whole day
+On the mountain today
+Lifts 9:00 AM to 10:00 PM
 Sunny from base to summit
 Elevation
 Temperature
 Wind
 Summit
 3,999'
-42° – 45°
+37° – 45°
+Feels like 30°
 Wind 10 mph SE , Gusts 36 mph
 10 mph SE
 Gusts 36 mph
 Base
 3,635'
-40° – 47°
+35° – 47°
+Feels like 29°
 Wind 9 mph SE , Gusts 36 mph
 9 mph SE
 Gusts 36 mph
@@ -136,7 +138,7 @@ Cameras
 4 cameras
 All cameras
 Slope Cam
-4 hr ago
+12 hr ago
 Slope Cam
 Slope Cam
 Slope Image
@@ -165,11 +167,11 @@ Snow & Ski Conditions Appalachian Ski Mountain
 Snow Report Last Updated: Dec 21.
 The Appalachian Ski Mountain snow report for Dec 21 is a 30" snow depth with 6 of 6 lifts open. Please note ski conditions and snowfall at Appalachian Ski Mountain are sourced directly from the ski resort and are only recorded during the official ski season's opening to closing dates.
 Related News
-Mammoth Lakes: A Winter Destination Like No Other
-5 Ways To Experience a Montana Winter
+Enjoy the Best of Both Worlds in Innsbruck, Austria With the SKI Plus CITY Pass
+The Best Après-Ski Bars in America
 Alpe d'Huez and Les 2 Alpes: The French Resorts to Discover This Winter
-The Perfect Family Ski Vacation: Ski Deer Valley, Stay in Heber Valley
-Lake Placid: Where a Perfect Ski Getaway is Guaranteed, El Niño or Not
+5 Ways To Experience a Montana Winter
+You came for the game, Stay for The Greatest Snow on Earth®
 Contact OnTheSnow /
 Advertise
 Sign Up For Our Newsletter

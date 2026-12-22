@@ -30,7 +30,7 @@ Snow Planner
 Lift Tickets
 Open · 9:00 AM to 10:00 PM
 Surface: Machine Made
-Updated today
+Snow Report Last Updated: Dec 21
 1" of fresh snow in the last three days. Little or no snow is forecast over the next 7 days.
 0"
 new snow in 24 hr
@@ -49,11 +49,9 @@ Last 7 days
 Reported by the resort
 Next 7 days
 0"
-Dec 22 to Dec 28
+Dec 23 to Dec 29
 Reported
 Forecast · Select a day for details
-Tu
-15
 2"
 We
 16
@@ -68,9 +66,9 @@ Sa
 19
 Su
 20
-Today
 Mo
 21
+Today
 Tu
 22
 We
@@ -85,6 +83,8 @@ Su
 27
 Mo
 28
+Tu
+29
 Powder Alerts for Cataloochee Ski Area
 Get an email the day Cataloochee Ski Area reports 2" or more of new snow.
 Email Address Alert me
@@ -110,24 +110,26 @@ Fri and Sat
 Night skiing
 6:00 PM to 10:00 PM Every day
 View trail map
-On the mountain tomorrow
-Tuesday, Dec 22 · whole day
+On the mountain today
+Lifts 9:00 AM to 10:00 PM
 Sunny from base to summit
 Elevation
 Temperature
 Wind
 Summit
 5,400'
-42° – 48°
-Wind 11 mph S , Gusts 36 mph
+39° – 48°
+Feels like 31°
+Wind 11 mph S , Gusts 38 mph
 11 mph S
-Gusts 36 mph
+Gusts 38 mph
 Base
 4,659'
-44° – 51°
-Wind 7 mph S , Gusts 36 mph
+41° – 51°
+Feels like 37°
+Wind 7 mph S , Gusts 38 mph
 7 mph S
-Gusts 36 mph
+Gusts 38 mph
 Full forecast and hourly detail
 Ask about Cataloochee Ski Area
 SkiGPT knows this resort’s report, forecast, terrain and season history.
@@ -162,10 +164,10 @@ Snow & Ski Conditions Cataloochee Ski Area
 Snow Report Last Updated: Dec 21.
 The Cataloochee Ski Area snow report for Dec 21 is a 21" snow depth with 5 of 5 lifts open. Please note ski conditions and snowfall at Cataloochee Ski Area are sourced directly from the ski resort and are only recorded during the official ski season's opening to closing dates.
 Related News
-5 Ways To Experience a Montana Winter
-Ski South Tyrol: Where the Alps Meet Italian Dolce Vita
-16 Resorts, Endless Powder: Discover the Pure Magic of Skiing in Utah
-Sun Valley Resort: America’s Original Destination Ski Resort
+The Perfect Family Ski Vacation: Ski Deer Valley, Stay in Heber Valley
+Bucket-List-Worthy Ski Experiences in Oregon
+Trade Lift Lines for Laps in Snowmass
+Enjoy the Best of Both Worlds in Innsbruck, Austria With the SKI Plus CITY Pass
 2026/27 Indy Pass Buyer's Guide
 Contact OnTheSnow /
 Advertise
