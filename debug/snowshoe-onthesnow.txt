@@ -32,7 +32,7 @@ Snow Planner
 Lift Tickets
 Lift Access
 Ski Vacations
-Open · 9:00 AM to 4:30 PM
+Closed for the day · First chair tomorrow 9:00 AM
 Surface: Machine Groomed
 Updated today
 2" of fresh snow in the last three days. The largest snowfall is forecast Thursday.
@@ -42,9 +42,9 @@ new snow in 24 hr
 base
 Usually 31"
 6 of 14
-lifts open
+lifts open today
 19 of 61
-runs open · 31%
+runs open today · 31%
 Terrain, lift hours and trail map Provide Feedback on the Snow Report
 Snowshoe Mountain snowfall
 Snow history
@@ -116,30 +116,32 @@ Every day
 Night skiing
 4:30 PM to 9:00 PM Every day
 View trail map
-On the mountain today
-Now until last chair at 4:30 PM
-Sunny from base to summit
+On the mountain tomorrow
+Wednesday, Dec 23 · whole day
+Summit gusts to 55 mph. Upper lifts may go on wind hold.
+Rain from base to summit
 Elevation
 Temperature
 Wind
 Summit
 4,849'
-40°
-Wind 12 mph S , Gusts 29 mph
-12 mph S
-Gusts 29 mph
+40° – 44°
+Feels like 31°
+Wind 23 mph S , Gusts 55 mph
+23 mph S
+Gusts 55 mph
 Base
 3,346'
-42°
+42° – 46°
 Feels like 35°
-Wind 9 mph S , Gusts 43 mph
-9 mph S
-Gusts 43 mph
+Wind 16 mph SE , Gusts 66 mph
+16 mph SE
+Gusts 66 mph
 Full forecast and hourly detail
 Ask about Snowshoe Mountain
 SkiGPT knows this resort’s report, forecast, terrain and season history.
 SkiGPT
-Is Snowshoe Mountain worth skiing today? Which runs at Snowshoe Mountain hold the best snow today? Snowshoe Mountain or a nearby resort today?
+Is Snowshoe Mountain worth skiing tomorrow? Which runs at Snowshoe Mountain hold the best snow tomorrow? Snowshoe Mountain or a nearby resort tomorrow?
 Plan Your Trip
 Lift tickets at snowshoemtn.com
 Ski Rental
@@ -169,8 +171,8 @@ Snow & Ski Conditions Snowshoe Mountain
 Snow Report Last Updated: Dec 22.
 The Snowshoe Mountain snow report for Dec 22 is a 42" snow depth with 6 of 14 lifts open. Please note ski conditions and snowfall at Snowshoe Mountain are sourced directly from the ski resort and are only recorded during the official ski season's opening to closing dates.
 Related News
-Jackson Hole–Two Mountains, One Great Resort
-From North America to Verbier: Make Your Epic Pass Truly Epic
+Sun Valley Resort: America’s Original Destination Ski Resort
+5 Ways To Experience a Montana Winter
 You came for the game, Stay for The Greatest Snow on Earth®
 The Best North America Ski Resorts for the Holidays
 Ski Pass Comparison: Ikon Pass vs. Epic Pass
