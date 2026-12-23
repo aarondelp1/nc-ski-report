@@ -30,8 +30,8 @@ Snow Planner
 Lift Tickets
 Open · 9:00 AM to 4:30 PM
 Surface: Machine Groomed
-Snow Report Last Updated: Dec 22
-2" of fresh snow in the latest report, 6" in three days.
+Updated today
+2" of fresh snow today, 4" in three days.
 2"
 new snow in 24 hr
 24–36"
@@ -39,9 +39,9 @@ snow depth
 Base 24" · Summit 36"
 4 of 4
 lifts open
-13 of 21
-runs open · 62%
-12 hours ago
+7 of 21
+runs open · 33%
+28 minutes ago
 Lodge
 Terrain, lift hours and trail map Provide Feedback on the Snow Report
 Hatley Pointe snowfall
@@ -50,7 +50,7 @@ Last 7 days
 10"
 Reported by the resort
 Next 7 days
-2"
+1"
 Dec 24 to Dec 30
 Reported
 Forecast · Select a day for details
@@ -68,9 +68,9 @@ Su
 2"
 Mo
 21
-2"
 Tu
 22
+2"
 Today
 We
 23
@@ -80,7 +80,7 @@ Fr
 25
 Sa
 26
-2"
+1"
 Su
 27
 Mo
@@ -114,26 +114,26 @@ Night skiing
 6:00 PM to 10:00 PM Mon, Tue, Wed, Thu, Fri and Sun
 View trail map
 On the mountain today
-Lifts 9:00 AM to 4:30 PM
-Summit gusts to 61 mph. Upper lifts may go on wind hold.
-Light Rain from base to summit
+Now until last chair at 4:30 PM
+Summit gusts to 64 mph. Upper lifts may go on wind hold.
+Rain from base to summit
 Elevation
 Temperature
 Wind
 Summit
 4,701'
-48° – 51°
-Feels like 41°
-Wind 21 mph S , Gusts 61 mph
+51°
+Feels like 43°
+Wind 21 mph S , Gusts 64 mph
 21 mph S
-Gusts 61 mph
+Gusts 64 mph
 Base
 3,999'
-50° – 53°
-Feels like 45°
-Wind 13 mph S , Gusts 61 mph
-13 mph S
-Gusts 61 mph
+53°
+Feels like 47°
+Wind 16 mph S , Gusts 64 mph
+16 mph S
+Gusts 64 mph
 Full forecast and hourly detail
 Ask about Hatley Pointe
 SkiGPT knows this resort’s report, forecast, terrain and season history.
@@ -143,7 +143,7 @@ Cameras
 3 cameras
 All cameras
 Broadway
-12 hr ago
+28 min ago
 Lodge
 Broadway
 Top of Lift
@@ -168,14 +168,14 @@ Virginia
 Snowshoe Mountain
 West Virginia
 Snow & Ski Conditions Hatley Pointe
-Snow Report Last Updated: Dec 22.
-The Hatley Pointe snow report for Dec 22 is a 24" snow depth with 4 of 4 lifts open. Please note ski conditions and snowfall at Hatley Pointe are sourced directly from the ski resort and are only recorded during the official ski season's opening to closing dates.
+Snow Report Last Updated: Dec 23.
+The Hatley Pointe snow report for Dec 23 is a 24" snow depth with 4 of 4 lifts open. Please note ski conditions and snowfall at Hatley Pointe are sourced directly from the ski resort and are only recorded during the official ski season's opening to closing dates.
 Related News
-Crested Butte Is a Colorado Ski Trip at Its Best
-Experience British Columbia: Four Bucket-List-Worthy Ski Adventures
+5 Ways To Experience a Montana Winter
+Trade Lift Lines for Laps in Snowmass
+From North America to Verbier: Make Your Epic Pass Truly Epic
 You came for the game, Stay for The Greatest Snow on Earth®
-Bucket-List-Worthy Ski Experiences in Oregon
-Mammoth Lakes: A Winter Destination Like No Other
+Sun Valley Resort: America’s Original Destination Ski Resort
 Contact OnTheSnow /
 Advertise
 Sign Up For Our Newsletter
