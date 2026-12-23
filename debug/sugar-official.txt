@@ -91,15 +91,15 @@ Details
 Tubing at Sugar Mountain
 Details
 BASE
-42.4&deg;
-HI: 51.4&deg;
-LO: 37.6&deg;
-12/22/26 7:51pm
+46.0&deg;
+HI: 46.1&deg;
+LO: 39.1&deg;
+12/23/26 4:31am
 SUMMIT
-37.2&deg;
-HI: 48.3&deg;
-LO: 36.7&deg;
-12/22/26 8:09pm
+42.5&deg;
+HI: 43.3&deg;
+LO: 33.5&deg;
+12/23/26 4:49am
 AveryWeather.com
 Weather.com
 NUMBER OF
