@@ -34,8 +34,8 @@ Lift Access
 Ski Vacations
 Open · 9:00 AM to 4:30 PM
 Surface: Machine Groomed
-Snow Report Last Updated: Dec 23
-1" of fresh snow in the last three days. Little or no snow is forecast over the next 7 days.
+Updated today
+No new snow in the last three days. Only light snow is forecast, mostly Sunday and Monday.
 0"
 new snow in 24 hr
 42"
@@ -52,7 +52,7 @@ Last 7 days
 5"
 Reported by the resort
 Next 7 days
-1"
+3"
 Dec 25 to Dec 31 · forecast at 3,799' mid-mountain
 Reported
 Forecast · Select a day for details
@@ -82,6 +82,7 @@ Sa
 1"
 Su
 27
+2"
 Mo
 28
 Tu
@@ -116,26 +117,26 @@ Night skiing
 4:30 PM to 9:00 PM Every day
 View trail map
 On the mountain today
-Lifts 9:00 AM to 4:30 PM
-Fog from base to summit
+Now until last chair at 4:30 PM
+Cloudy from base to summit
 Most of today's forecast snow is due after last chair.
 Elevation
 Temperature
 Wind
 Summit
 4,849'
-29° – 46°
-Feels like 21°
-Wind 10 mph W , Gusts 36 mph
+32° – 35°
+Feels like 24°
+Wind 10 mph W , Gusts 32 mph
 10 mph W
-Gusts 36 mph
+Gusts 32 mph
 Base
 3,346'
-31° – 48°
-Feels like 26°
-Wind 6 mph W , Gusts 47 mph
-6 mph W
-Gusts 47 mph
+34° – 37°
+Feels like 29°
+Wind 6 mph NW , Gusts 28 mph
+6 mph NW
+Gusts 28 mph
 Full forecast and hourly detail
 Ask about Snowshoe Mountain
 SkiGPT knows this resort’s report, forecast, terrain and season history.
@@ -167,12 +168,12 @@ Maryland
 Seven Springs
 Pennsylvania
 Snow & Ski Conditions Snowshoe Mountain
-Snow Report Last Updated: Dec 23.
-The Snowshoe Mountain snow report for Dec 23 is a 42" snow depth with 6 of 14 lifts open. Please note ski conditions and snowfall at Snowshoe Mountain are sourced directly from the ski resort and are only recorded during the official ski season's opening to closing dates.
+Snow Report Last Updated: Dec 24.
+The Snowshoe Mountain snow report for Dec 24 is a 42" snow depth with 6 of 14 lifts open. Please note ski conditions and snowfall at Snowshoe Mountain are sourced directly from the ski resort and are only recorded during the official ski season's opening to closing dates.
 Related News
-Alpe d'Huez and Les 2 Alpes: The French Resorts to Discover This Winter
+Enjoy the Best of Both Worlds in Innsbruck, Austria With the SKI Plus CITY Pass
 The Perfect Family Ski Vacation: Ski Deer Valley, Stay in Heber Valley
-Mammoth Lakes: A Winter Destination Like No Other
+Ski South Tyrol: Where the Alps Meet Italian Dolce Vita
 The Best North America Ski Resorts for the Holidays
 Ski Pass Comparison: Ikon Pass vs. Epic Pass
 Contact OnTheSnow /
