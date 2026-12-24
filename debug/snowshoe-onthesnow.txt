@@ -32,7 +32,7 @@ Snow Planner
 Lift Tickets
 Lift Access
 Ski Vacations
-Open · 9:00 AM to 4:30 PM
+Closed for the day · First chair tomorrow 9:00 AM
 Surface: Machine Groomed
 Updated today
 1" of fresh snow in the last three days. Only light snow is forecast, mostly tomorrow.
@@ -42,9 +42,9 @@ new snow in 24 hr
 base
 Usually 30"
 6 of 14
-lifts open
+lifts open today
 19 of 61
-runs open · 31%
+runs open today · 31%
 Terrain, lift hours and trail map Provide Feedback on the Snow Report
 Snowshoe Mountain snowfall
 Snow history
@@ -114,32 +114,29 @@ Every day
 Night skiing
 4:30 PM to 9:00 PM Every day
 View trail map
-On the mountain today
-Now until last chair at 4:30 PM
-Summit gusts to 53 mph. Upper lifts may go on wind hold.
-Light Rain from base to summit
+On the mountain tomorrow
+Thursday, Dec 24 · whole day
+Fog from base to summit
 Elevation
 Temperature
 Wind
 Summit
 4,849'
-45°
-Feels like 35°
-Wind 27 mph SE , Gusts 53 mph
-27 mph SE
-Gusts 53 mph
+31° – 44°
+Wind 10 mph W , Gusts 36 mph
+10 mph W
+Gusts 36 mph
 Base
 3,346'
-47°
-Feels like 39°
-Wind 19 mph SE , Gusts 62 mph
-19 mph SE
-Gusts 62 mph
+33° – 46°
+Wind 6 mph W , Gusts 47 mph
+6 mph W
+Gusts 47 mph
 Full forecast and hourly detail
 Ask about Snowshoe Mountain
 SkiGPT knows this resort’s report, forecast, terrain and season history.
 SkiGPT
-Is Snowshoe Mountain worth skiing today? Which runs at Snowshoe Mountain hold the best snow today? Snowshoe Mountain or a nearby resort today?
+Is Snowshoe Mountain worth skiing tomorrow? Which runs at Snowshoe Mountain hold the best snow tomorrow? Snowshoe Mountain or a nearby resort tomorrow?
 Plan Your Trip
 Lift tickets at snowshoemtn.com
 Ski Rental
@@ -169,9 +166,9 @@ Snow & Ski Conditions Snowshoe Mountain
 Snow Report Last Updated: Dec 23.
 The Snowshoe Mountain snow report for Dec 23 is a 42" snow depth with 6 of 14 lifts open. Please note ski conditions and snowfall at Snowshoe Mountain are sourced directly from the ski resort and are only recorded during the official ski season's opening to closing dates.
 Related News
-Ski South Tyrol: Where the Alps Meet Italian Dolce Vita
-5 Ways To Experience a Montana Winter
-The Best Après-Ski Bars in America
+Crested Butte Is a Colorado Ski Trip at Its Best
+Jackson Hole–Two Mountains, One Great Resort
+Sun Valley Resort: America’s Original Destination Ski Resort
 The Best North America Ski Resorts for the Holidays
 Ski Pass Comparison: Ikon Pass vs. Epic Pass
 Contact OnTheSnow /
