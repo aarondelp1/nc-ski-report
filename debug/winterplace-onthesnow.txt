@@ -31,7 +31,7 @@ Lift Tickets
 Ski Vacations
 Open · 9:00 AM to 9:00 PM
 Surface: Machine Groomed
-Updated today
+Snow Report Last Updated: Dec 24
 No new snow in the last three days. Little or no snow is forecast over the next 7 days.
 0"
 new snow in 24 hr
@@ -48,12 +48,10 @@ Last 7 days
 0"
 Reported by the resort
 Next 7 days
-0"
-Dec 25 to Dec 31
+1"
+Dec 26 to Jan 1
 Reported
 Forecast · Select a day for details
-Fr
-18
 Sa
 19
 Su
@@ -64,13 +62,14 @@ Tu
 22
 We
 23
-Today
 Th
 24
+Today
 Fr
 25
 Sa
 26
+1"
 Su
 27
 Mo
@@ -81,6 +80,8 @@ We
 30
 Th
 31
+Fr
+1
 Powder Alerts for Winterplace Ski Resort
 Get an email the day Winterplace Ski Resort reports 2" or more of new snow.
 Email Address Alert me
@@ -104,27 +105,27 @@ Mon and Tue
 9:00 AM to 9:00 PM
 Wed to Sun
 View trail map
-On the mountain tomorrow
-Friday, Dec 25 · whole day
-Summit gusts to 47 mph. Upper lifts may go on wind hold.
-Cloudy from base to summit
+On the mountain today
+Lifts 9:00 AM to 9:00 PM
+Summit gusts to 46 mph. Upper lifts may go on wind hold.
+Sunny from base to summit
 Elevation
 Temperature
 Wind
 Summit
 3,599'
-19° – 23°
-Feels like 6°
-Wind 19 mph W , Gusts 47 mph
-19 mph W
-Gusts 47 mph
+19° – 24°
+Feels like 10°
+Wind 16 mph W , Gusts 46 mph
+16 mph W
+Gusts 46 mph
 Base
 2,995'
-20° – 25°
-Feels like 9°
-Wind 16 mph W , Gusts 47 mph
-16 mph W
-Gusts 47 mph
+20° – 26°
+Feels like 13°
+Wind 13 mph W , Gusts 46 mph
+13 mph W
+Gusts 46 mph
 Full forecast and hourly detail
 Ask about Winterplace Ski Resort
 SkiGPT knows this resort’s report, forecast, terrain and season history.
@@ -156,10 +157,10 @@ Snow & Ski Conditions Winterplace Ski Resort
 Snow Report Last Updated: Dec 24.
 The Winterplace Ski Resort snow report for Dec 24 is a 15" snow depth with 5 of 11 lifts open. Please note ski conditions and snowfall at Winterplace Ski Resort are sourced directly from the ski resort and are only recorded during the official ski season's opening to closing dates.
 Related News
-Ski South Tyrol: Where the Alps Meet Italian Dolce Vita
+The Greatest Snow on Earth®: Your Complete Guide to Skiing Utah
 Mammoth Lakes: A Winter Destination Like No Other
-The Perfect Family Ski Vacation: Ski Deer Valley, Stay in Heber Valley
-Sushi, Shopping and Onsen: The Perfect End to a Hokkaido Ski Trip at New Chitose Airport
+Experience Telluride—the Soul of the Mountains
+Park City, Utah—Year-Round Play, the Mountainkind™ Way
 2026/27 Indy Pass Buyer's Guide
 Contact OnTheSnow /
 Advertise

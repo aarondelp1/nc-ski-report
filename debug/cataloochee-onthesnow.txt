@@ -28,10 +28,10 @@ Reviews
 Trail Map
 Snow Planner
 Lift Tickets
-Open · 9:00 AM to 10:00 PM
+Open · 8:30 AM to 10:00 PM
 Surface: Machine Made
-Updated today
-No new snow in the last three days. Little or no snow is forecast over the next 7 days.
+Snow Report Last Updated: Dec 24
+No new snow in the last three days. Only light snow is forecast, mostly Sunday.
 0"
 new snow in 24 hr
 20–40"
@@ -45,16 +45,13 @@ Terrain, lift hours and trail map Provide Feedback on the Snow Report
 Cataloochee Ski Area snowfall
 Snow history
 Last 7 days
-2"
+1"
 Reported by the resort
 Next 7 days
 1"
-Dec 25 to Dec 31
+Dec 26 to Jan 1
 Reported
 Forecast · Select a day for details
-1"
-Fr
-18
 1"
 Sa
 19
@@ -66,9 +63,9 @@ Tu
 22
 We
 23
-Today
 Th
 24
+Today
 Fr
 25
 Sa
@@ -84,6 +81,8 @@ We
 30
 Th
 31
+Fr
+1
 Powder Alerts for Cataloochee Ski Area
 Get an email the day Cataloochee Ski Area reports 2" or more of new snow.
 Email Address Alert me
@@ -110,25 +109,25 @@ Night skiing
 6:00 PM to 10:00 PM Every day
 View trail map
 On the mountain today
-Now until last chair at 10:00 PM
-Clear from base to summit
+Lifts 8:30 AM to 10:00 PM
+Sunny from base to summit
 Elevation
 Temperature
 Wind
 Summit
 5,400'
-21°
-Feels like 11°
-Wind 9 mph W , Gusts 22 mph
-9 mph W
-Gusts 22 mph
+11° – 24°
+Feels like -7°
+Wind 12 mph W , Gusts 39 mph
+12 mph W
+Gusts 39 mph
 Base
 4,659'
-24°
-Feels like 17°
-Wind 5 mph W , Gusts 22 mph
-5 mph W
-Gusts 22 mph
+14° – 27°
+Feels like -1°
+Wind 8 mph W , Gusts 39 mph
+8 mph W
+Gusts 39 mph
 Full forecast and hourly detail
 Ask about Cataloochee Ski Area
 SkiGPT knows this resort’s report, forecast, terrain and season history.
@@ -163,10 +162,10 @@ Snow & Ski Conditions Cataloochee Ski Area
 Snow Report Last Updated: Dec 24.
 The Cataloochee Ski Area snow report for Dec 24 is a 20" snow depth with 5 of 5 lifts open. Please note ski conditions and snowfall at Cataloochee Ski Area are sourced directly from the ski resort and are only recorded during the official ski season's opening to closing dates.
 Related News
-Trade Lift Lines for Laps in Snowmass
+You came for the game, Stay for The Greatest Snow on Earth®
+The Perfect Family Ski Vacation: Ski Deer Valley, Stay in Heber Valley
 5 Ways To Experience a Montana Winter
-Mammoth Lakes: A Winter Destination Like No Other
-The Best Après-Ski Bars in America
+Alpe d'Huez and Les 2 Alpes: The French Resorts to Discover This Winter
 2026/27 Indy Pass Buyer's Guide
 Contact OnTheSnow /
 Advertise

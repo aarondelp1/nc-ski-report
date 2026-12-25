@@ -32,33 +32,30 @@ Snow Planner
 Lift Tickets
 Lift Access
 Ski Vacations
-Closed for the day · First chair tomorrow 9:00 AM
+Open · 9:00 AM to 4:30 PM
 Surface: Machine Groomed
-Updated today
+Snow Report Last Updated: Dec 24
 No new snow in the last three days. Only light snow is forecast, mostly Sunday and Monday.
 0"
 new snow in 24 hr
 42"
 base
-Usually 30"
+Usually 31"
 6 of 14
-lifts open today
+lifts open
 19 of 61
-runs open today · 31%
+runs open · 31%
 Terrain, lift hours and trail map Provide Feedback on the Snow Report
 Snowshoe Mountain snowfall
 Snow history
 Last 7 days
-5"
+4"
 Reported by the resort
 Next 7 days
-3"
-Dec 25 to Dec 31 · forecast at 3,799' mid-mountain
+2"
+Dec 26 to Jan 1 · forecast at 3,799' mid-mountain
 Reported
 Forecast · Select a day for details
-1"
-Fr
-18
 2"
 Sa
 19
@@ -72,9 +69,9 @@ Tu
 22
 We
 23
-Today
 Th
 24
+Today
 Fr
 25
 Sa
@@ -82,7 +79,7 @@ Sa
 1"
 Su
 27
-2"
+1"
 Mo
 28
 Tu
@@ -91,6 +88,8 @@ We
 30
 Th
 31
+Fr
+1
 Powder Alerts for Snowshoe Mountain
 Get an email the day Snowshoe Mountain reports 2" or more of new snow.
 Email Address Alert me
@@ -116,8 +115,8 @@ Every day
 Night skiing
 4:30 PM to 9:00 PM Every day
 View trail map
-On the mountain tomorrow
-Friday, Dec 25 · whole day
+On the mountain today
+Lifts 9:00 AM to 4:30 PM
 Summit gusts to 50 mph. Upper lifts may go on wind hold.
 Cloudy from base to summit
 Elevation
@@ -125,15 +124,15 @@ Temperature
 Wind
 Summit
 4,849'
-14°
-Feels like -5°
-Wind 23 mph W , Gusts 50 mph
-23 mph W
+15°
+Feels like 0°
+Wind 22 mph W , Gusts 50 mph
+22 mph W
 Gusts 50 mph
 Base
 3,346'
-16°
-Feels like 0°
+17°
+Feels like 2°
 Wind 17 mph W , Gusts 49 mph
 17 mph W
 Gusts 49 mph
@@ -141,7 +140,7 @@ Full forecast and hourly detail
 Ask about Snowshoe Mountain
 SkiGPT knows this resort’s report, forecast, terrain and season history.
 SkiGPT
-Is Snowshoe Mountain worth skiing tomorrow? Which runs at Snowshoe Mountain hold the best snow tomorrow? Snowshoe Mountain or a nearby resort tomorrow?
+Is Snowshoe Mountain worth skiing today? Which runs at Snowshoe Mountain hold the best snow today? Snowshoe Mountain or a nearby resort today?
 Plan Your Trip
 Lift tickets at snowshoemtn.com
 Ski Rental
@@ -171,9 +170,9 @@ Snow & Ski Conditions Snowshoe Mountain
 Snow Report Last Updated: Dec 24.
 The Snowshoe Mountain snow report for Dec 24 is a 42" snow depth with 6 of 14 lifts open. Please note ski conditions and snowfall at Snowshoe Mountain are sourced directly from the ski resort and are only recorded during the official ski season's opening to closing dates.
 Related News
-Sushi, Shopping and Onsen: The Perfect End to a Hokkaido Ski Trip at New Chitose Airport
 The Greatest Snow on Earth®: Your Complete Guide to Skiing Utah
-The Best Après-Ski Bars in America
+Ski, Explore, and Experience Innsbruck All on One Pass
+Mammoth Lakes: A Winter Destination Like No Other
 The Best North America Ski Resorts for the Holidays
 Ski Pass Comparison: Ikon Pass vs. Epic Pass
 Contact OnTheSnow /
