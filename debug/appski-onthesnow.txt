@@ -30,8 +30,8 @@ Snow Planner
 Lift Tickets
 Closed for the day · First chair tomorrow 9:00 AM
 Surface: Machine Groomed
-Snow Report Last Updated: Dec 24
-No new snow in the last three days. Little or no snow is forecast over the next 7 days.
+Updated today
+No new snow in the last three days. Only light snow is forecast, mostly Sunday.
 0"
 new snow in 24 hr
 16–30"
@@ -41,7 +41,7 @@ Base 16" · Summit 30"
 lifts open today
 7 of 9
 runs open today · 78%
-12 hours ago
+11 minutes ago
 Slope Cam
 Lift and run breakdown Provide Feedback on the Snow Report
 Appalachian Ski Mountain snowfall
@@ -118,16 +118,16 @@ Temperature
 Wind
 Summit
 3,999'
-31° – 40°
-Wind 3 mph S , Gusts 18 mph
-3 mph S
-Gusts 18 mph
+30° – 39°
+Wind 3 mph SW , Gusts 17 mph
+3 mph SW
+Gusts 17 mph
 Base
 3,635'
-30° – 42°
-Wind 2 mph S , Gusts 18 mph
+29° – 42°
+Wind 2 mph S , Gusts 17 mph
 2 mph S
-Gusts 18 mph
+Gusts 17 mph
 Full forecast and hourly detail
 Ask about Appalachian Ski Mountain
 SkiGPT knows this resort’s report, forecast, terrain and season history.
@@ -137,7 +137,7 @@ Cameras
 4 cameras
 All cameras
 Slope Cam
-12 hr ago
+11 min ago
 Slope Cam
 Slope Cam
 Slope Image
@@ -163,14 +163,14 @@ Virginia
 Snowshoe Mountain
 West Virginia
 Snow & Ski Conditions Appalachian Ski Mountain
-Snow Report Last Updated: Dec 24.
-The Appalachian Ski Mountain snow report for Dec 24 is a 16" snow depth with 6 of 6 lifts open. Please note ski conditions and snowfall at Appalachian Ski Mountain are sourced directly from the ski resort and are only recorded during the official ski season's opening to closing dates.
+Snow Report Last Updated: Dec 25.
+The Appalachian Ski Mountain snow report for Dec 25 is a 16" snow depth with 6 of 6 lifts open. Please note ski conditions and snowfall at Appalachian Ski Mountain are sourced directly from the ski resort and are only recorded during the official ski season's opening to closing dates.
 Related News
+Lake Placid: Where a Perfect Ski Getaway is Guaranteed, El Niño or Not
+Park City, Utah—Year-Round Play, the Mountainkind™ Way
 Ski, Explore, and Experience Innsbruck All on One Pass
-Trade Lift Lines for Laps in Snowmass
-Enjoy the Best of Both Worlds in Innsbruck, Austria With the SKI Plus CITY Pass
-Ski South Tyrol: Where the Alps Meet Italian Dolce Vita
-From North America to Verbier: Make Your Epic Pass Truly Epic
+Mammoth Lakes: A Winter Destination Like No Other
+Bucket-List-Worthy Ski Experiences in Oregon
 Contact OnTheSnow /
 Advertise
 Sign Up For Our Newsletter
