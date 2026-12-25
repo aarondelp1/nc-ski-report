@@ -32,7 +32,7 @@ Snow Planner
 Lift Tickets
 Lift Access
 Ski Vacations
-Open · 9:00 AM to 4:30 PM
+Closed for the day · First chair tomorrow 9:00 AM
 Surface: Machine Groomed
 Updated today
 No new snow in the last three days. Only light snow is forecast, mostly Sunday and Monday.
@@ -42,9 +42,9 @@ new snow in 24 hr
 base
 Usually 30"
 6 of 14
-lifts open
+lifts open today
 19 of 61
-runs open · 31%
+runs open today · 31%
 Terrain, lift hours and trail map Provide Feedback on the Snow Report
 Snowshoe Mountain snowfall
 Snow history
@@ -116,32 +116,32 @@ Every day
 Night skiing
 4:30 PM to 9:00 PM Every day
 View trail map
-On the mountain today
-Now until last chair at 4:30 PM
+On the mountain tomorrow
+Friday, Dec 25 · whole day
+Summit gusts to 50 mph. Upper lifts may go on wind hold.
 Cloudy from base to summit
-Most of today's forecast snow is due after last chair.
 Elevation
 Temperature
 Wind
 Summit
 4,849'
-32° – 35°
-Feels like 24°
-Wind 10 mph W , Gusts 32 mph
-10 mph W
-Gusts 32 mph
+14°
+Feels like -5°
+Wind 23 mph W , Gusts 50 mph
+23 mph W
+Gusts 50 mph
 Base
 3,346'
-34° – 37°
-Feels like 29°
-Wind 6 mph NW , Gusts 28 mph
-6 mph NW
-Gusts 28 mph
+16°
+Feels like 0°
+Wind 17 mph W , Gusts 49 mph
+17 mph W
+Gusts 49 mph
 Full forecast and hourly detail
 Ask about Snowshoe Mountain
 SkiGPT knows this resort’s report, forecast, terrain and season history.
 SkiGPT
-Is Snowshoe Mountain worth skiing today? Which runs at Snowshoe Mountain hold the best snow today? Snowshoe Mountain or a nearby resort today?
+Is Snowshoe Mountain worth skiing tomorrow? Which runs at Snowshoe Mountain hold the best snow tomorrow? Snowshoe Mountain or a nearby resort tomorrow?
 Plan Your Trip
 Lift tickets at snowshoemtn.com
 Ski Rental
@@ -171,9 +171,9 @@ Snow & Ski Conditions Snowshoe Mountain
 Snow Report Last Updated: Dec 24.
 The Snowshoe Mountain snow report for Dec 24 is a 42" snow depth with 6 of 14 lifts open. Please note ski conditions and snowfall at Snowshoe Mountain are sourced directly from the ski resort and are only recorded during the official ski season's opening to closing dates.
 Related News
-Enjoy the Best of Both Worlds in Innsbruck, Austria With the SKI Plus CITY Pass
-The Perfect Family Ski Vacation: Ski Deer Valley, Stay in Heber Valley
-Ski South Tyrol: Where the Alps Meet Italian Dolce Vita
+Sushi, Shopping and Onsen: The Perfect End to a Hokkaido Ski Trip at New Chitose Airport
+The Greatest Snow on Earth®: Your Complete Guide to Skiing Utah
+The Best Après-Ski Bars in America
 The Best North America Ski Resorts for the Holidays
 Ski Pass Comparison: Ikon Pass vs. Epic Pass
 Contact OnTheSnow /
