@@ -32,19 +32,19 @@ Snow Planner
 Lift Tickets
 Lift Access
 Ski Vacations
-Open · 9:00 AM to 4:30 PM
+Closed for the day · First chair tomorrow 9:00 AM
 Surface: Machine Groomed
-Snow Report Last Updated: Dec 25
-3" of fresh snow in the latest report. Only light snow is forecast, mostly Monday.
-3"
+Updated today
+3" of fresh snow in the last three days. Only light snow is forecast, mostly Monday.
+0"
 new snow in 24 hr
 42"
 base
 Usually 31"
 6 of 14
-lifts open
+lifts open today
 18 of 61
-runs open · 30%
+runs open today · 30%
 Lift and run breakdown Provide Feedback on the Snow Report
 Snowshoe Mountain snowfall
 Snow history
@@ -118,29 +118,30 @@ Every day
 Night skiing
 4:30 PM to 9:00 PM Every day
 View trail map
-On the mountain today
-Now until last chair at 4:30 PM
+On the mountain tomorrow
+Sunday, Dec 27 · whole day
 Cloudy from base to summit
 Elevation
 Temperature
 Wind
 Summit
 4,849'
-35°
-Wind 8 mph W , Gusts 22 mph
-8 mph W
-Gusts 22 mph
+30° – 33°
+Feels like 25°
+Wind 8 mph S , Gusts 26 mph
+8 mph S
+Gusts 26 mph
 Base
 3,346'
-37°
-Wind 5 mph W , Gusts 30 mph
-5 mph W
-Gusts 30 mph
+32° – 35°
+Wind 5 mph S , Gusts 35 mph
+5 mph S
+Gusts 35 mph
 Full forecast and hourly detail
 Ask about Snowshoe Mountain
 SkiGPT knows this resort’s report, forecast, terrain and season history.
 SkiGPT
-Is Snowshoe Mountain worth skiing today? Which runs at Snowshoe Mountain hold the best snow today? Snowshoe Mountain or a nearby resort today?
+Is Snowshoe Mountain worth skiing tomorrow? Which runs at Snowshoe Mountain hold the best snow tomorrow? Snowshoe Mountain or a nearby resort tomorrow?
 Plan Your Trip
 Lift tickets at snowshoemtn.com
 Ski Rental
@@ -167,8 +168,8 @@ Maryland
 Seven Springs
 Pennsylvania
 Snow & Ski Conditions Snowshoe Mountain
-Snow Report Last Updated: Dec 25.
-The Snowshoe Mountain snow report for Dec 25 is a 42" snow depth with 6 of 14 lifts open. Please note ski conditions and snowfall at Snowshoe Mountain are sourced directly from the ski resort and are only recorded during the official ski season's opening to closing dates.
+Snow Report Last Updated: Dec 26.
+The Snowshoe Mountain snow report for Dec 26 is a 42" snow depth with 6 of 14 lifts open. Please note ski conditions and snowfall at Snowshoe Mountain are sourced directly from the ski resort and are only recorded during the official ski season's opening to closing dates.
 Related News
 Mammoth Lakes: A Winter Destination Like No Other
 Enjoy the Best of Both Worlds in Innsbruck, Austria With the SKI Plus CITY Pass

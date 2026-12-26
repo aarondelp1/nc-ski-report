@@ -29,26 +29,26 @@ Trail Map
 Snow Planner
 Lift Tickets
 Ski Vacations
-Temporarily Closed
+Closed for the day · First chair tomorrow 9:00 AM
 Surface: Machine Groomed
-Snow Report Last Updated: Dec 25
-No new snow in the last three days. Only light snow is forecast, mostly Monday.
-0"
+Updated today
+3" of fresh snow today. Only light snow is forecast, mostly Monday.
+3"
 new snow in 24 hr
 12–30"
 snow depth
 Base 12" · Summit 30"
-0 of 4
-lifts open
-0 of 20
-runs open · 0%
-8 minutes ago
+4 of 4
+lifts open today
+13 of 20
+runs open today · 65%
+18 minutes ago
 Summit Snow Cam
 Terrain, lift hours and trail map Provide Feedback on the Snow Report
 Timberline Mountain snowfall
 Snow history
 Last 7 days
-0"
+3"
 Reported by the resort
 Next 7 days
 5"
@@ -67,6 +67,7 @@ Th
 24
 Fr
 25
+3"
 Today
 Sa
 26
@@ -110,37 +111,37 @@ Lift hours
 9:00 AM to 4:30 PM
 Every day
 View trail map
-On the mountain today
-Now until last chair at 4:30 PM
+On the mountain tomorrow
+Sunday, Dec 27 · whole day
 Cloudy from base to summit
 Elevation
 Temperature
 Wind
 Summit
 4,268'
-33°
+32°
 Feels like 26°
-Wind 14 mph W , Gusts 33 mph
-14 mph W
-Gusts 33 mph
+Wind 9 mph SE , Gusts 24 mph
+9 mph SE
+Gusts 24 mph
 Base
 3,268'
-40°
-Wind 9 mph W , Gusts 33 mph
-9 mph W
-Gusts 33 mph
+35° – 39°
+Wind 4 mph SE , Gusts 24 mph
+4 mph SE
+Gusts 24 mph
 Full forecast and hourly detail
 Ask about Timberline Mountain
 SkiGPT knows this resort’s report, forecast, terrain and season history.
 SkiGPT
-When does Timberline Mountain open? Which resorts near Timberline Mountain are open now? How much snow does Timberline Mountain get in a typical season?
+Is Timberline Mountain worth skiing tomorrow? Which runs at Timberline Mountain hold the best snow tomorrow? Timberline Mountain or a nearby resort tomorrow?
 Plan Your Trip
 Timberline ski vacations
 Cameras
 2 cameras
 All cameras
 Base Cam
-8 min ago
+18 min ago
 Summit Snow Cam
 Base Cam
 Nearby Resorts
@@ -164,8 +165,8 @@ Virginia
 Wintergreen Resort
 Virginia
 Snow & Ski Conditions Timberline Mountain
-Snow Report Last Updated: Dec 25.
-The Timberline Mountain snow report for Dec 25 is a 12" snow depth with 0 of 4 lifts open. Please note ski conditions and snowfall at Timberline Mountain are sourced directly from the ski resort and are only recorded during the official ski season's opening to closing dates.
+Snow Report Last Updated: Dec 26.
+The Timberline Mountain snow report for Dec 26 is a 12" snow depth with 4 of 4 lifts open. Please note ski conditions and snowfall at Timberline Mountain are sourced directly from the ski resort and are only recorded during the official ski season's opening to closing dates.
 Related News
 Ski, Explore, and Experience Innsbruck All on One Pass
 Mammoth Lakes: A Winter Destination Like No Other

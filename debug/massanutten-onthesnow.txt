@@ -30,7 +30,7 @@ Snow Planner
 Lift Tickets
 Temporarily Closed
 Surface: Machine Groomed
-Snow Report Last Updated: Dec 25
+Updated today
 No new snow in the last three days. The largest snowfall is forecast Monday.
 0"
 new snow in 24 hr
@@ -41,7 +41,7 @@ Usually 22"
 lifts open
 0 of 23
 runs open · 0%
-8 minutes ago
+18 minutes ago
 Cloud Camera
 Terrain, lift hours and trail map Provide Feedback on the Snow Report
 Massanutten snowfall
@@ -115,30 +115,30 @@ Sunday
 Night skiing
 4:30 PM to 9:00 PM Friday
 View trail map
-On the mountain today
-Now until last chair at 5:00 PM
+On the mountain tomorrow
+Sunday, Dec 27 · whole day
 Cloudy from base to summit
 Elevation
 Temperature
 Wind
 Summit
 2,927'
-40°
-Wind 9 mph SW , Gusts 20 mph
-9 mph SW
-Gusts 20 mph
+36° – 39°
+Wind 6 mph SE , Gusts 11 mph
+6 mph SE
+Gusts 11 mph
 Mid-mountain
 2,260'
-43°
-Wind 7 mph SW , Gusts 20 mph
-7 mph SW
-Gusts 20 mph
+38° – 42°
+Wind 3 mph SE , Gusts 11 mph
+3 mph SE
+Gusts 11 mph
 Base
 1,749'
-44°
-Wind 7 mph SW , Gusts 20 mph
-7 mph SW
-Gusts 20 mph
+40° – 43°
+Wind 2 mph S , Gusts 11 mph
+2 mph S
+Gusts 11 mph
 Full forecast and hourly detail
 Ask about Massanutten
 SkiGPT knows this resort’s report, forecast, terrain and season history.
@@ -168,14 +168,14 @@ Pennsylvania
 Seven Springs
 Pennsylvania
 Snow & Ski Conditions Massanutten
-Snow Report Last Updated: Dec 25.
+Snow Report Last Updated: Dec 26.
 Before putting on your skis, check the snow conditions at Massanutten one last time.
 Depth and quality of the snow, date of the last snowfall, today's weather, temperature, wind... all the information you are looking for to have a great day of skiing. Please note Massanutten snow reports are sourced directly from the ski resort and are only recorded during the official ski season's opening to closing dates.
 Related News
-Trade Lift Lines for Laps in Snowmass
-Mammoth Lakes: A Winter Destination Like No Other
 Ski South Tyrol: Where the Alps Meet Italian Dolce Vita
-Park City, Utah—Year-Round Play, the Mountainkind™ Way
+Lake Placid: Where a Perfect Ski Getaway is Guaranteed, El Niño or Not
+16 Resorts, Endless Powder: Discover the Pure Magic of Skiing in Utah
+Experience Telluride—the Soul of the Mountains
 2026/27 Indy Pass Buyer's Guide
 Contact OnTheSnow /
 Advertise
