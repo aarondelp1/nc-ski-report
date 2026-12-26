@@ -31,7 +31,7 @@ Lift Tickets
 Ski Vacations
 Temporarily Closed
 Surface: Machine Groomed
-Updated today
+Snow Report Last Updated: Dec 25
 No new snow in the last three days. Only light snow is forecast, mostly Monday.
 0"
 new snow in 24 hr
@@ -42,22 +42,19 @@ Base 12" · Summit 30"
 lifts open
 0 of 20
 runs open · 0%
-3 hours ago
+12 hours ago
 Summit Snow Cam
 Terrain, lift hours and trail map Provide Feedback on the Snow Report
 Timberline Mountain snowfall
 Snow history
 Last 7 days
-2"
+0"
 Reported by the resort
 Next 7 days
 3"
-Dec 26 to Jan 1 · forecast at the base
+Dec 27 to Jan 2 · forecast at the base
 Reported
 Forecast · Select a day for details
-2"
-Sa
-19
 Su
 20
 Mo
@@ -68,17 +65,17 @@ We
 23
 Th
 24
-Today
 Fr
 25
+Today
 Sa
 26
-1"
 Su
 27
 2"
 Mo
 28
+1"
 Tu
 29
 We
@@ -87,6 +84,8 @@ Th
 31
 Fr
 1
+Sa
+2
 Powder Alerts for Timberline Mountain
 Get an email the day Timberline Mountain reports 2" or more of new snow.
 Email Address Alert me
@@ -110,26 +109,24 @@ Lift hours
 9:00 AM to 4:30 PM
 Every day
 View trail map
-On the mountain tomorrow
-Saturday, Dec 26 · whole day
-Summit gusts to 41 mph. Upper lifts may go on wind hold.
+On the mountain today
+Lifts 9:00 AM to 4:30 PM
 Cloudy from base to summit
 Elevation
 Temperature
 Wind
 Summit
 4,268'
-24° – 35°
-Feels like 18°
-Wind 18 mph W , Gusts 41 mph
-18 mph W
-Gusts 41 mph
+25° – 36°
+Wind 15 mph W , Gusts 38 mph
+15 mph W
+Gusts 38 mph
 Base
 3,268'
-27° – 40°
-Wind 12 mph W , Gusts 41 mph
-12 mph W
-Gusts 41 mph
+28° – 40°
+Wind 9 mph W , Gusts 38 mph
+9 mph W
+Gusts 38 mph
 Full forecast and hourly detail
 Ask about Timberline Mountain
 SkiGPT knows this resort’s report, forecast, terrain and season history.
@@ -141,7 +138,7 @@ Cameras
 2 cameras
 All cameras
 Base Cam
-3 hr ago
+12 hr ago
 Summit Snow Cam
 Base Cam
 Nearby Resorts
@@ -168,9 +165,9 @@ Snow & Ski Conditions Timberline Mountain
 Snow Report Last Updated: Dec 25.
 The Timberline Mountain snow report for Dec 25 is a 12" snow depth with 0 of 4 lifts open. Please note ski conditions and snowfall at Timberline Mountain are sourced directly from the ski resort and are only recorded during the official ski season's opening to closing dates.
 Related News
-Lake Placid: Where a Perfect Ski Getaway is Guaranteed, El Niño or Not
-Bucket-List-Worthy Ski Experiences in Oregon
+Experience British Columbia: Four Bucket-List-Worthy Ski Adventures
 16 Resorts, Endless Powder: Discover the Pure Magic of Skiing in Utah
+Sun Valley Resort: America’s Original Destination Ski Resort
 2026-27 Long-Range Winter Weather Forecast for North America
 Where to Ski Around the World in Summer
 Contact OnTheSnow /

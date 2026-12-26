@@ -31,7 +31,7 @@ Lift Tickets
 Ski Vacations
 Open · 9:00 AM to 9:00 PM
 Surface: Machine Groomed
-Updated today
+Snow Report Last Updated: Dec 25
 No new snow in the last three days. Little or no snow is forecast over the next 7 days.
 0"
 new snow in 24 hr
@@ -48,12 +48,10 @@ Last 7 days
 0"
 Reported by the resort
 Next 7 days
-1"
-Dec 26 to Jan 1
+0"
+Dec 27 to Jan 2
 Reported
 Forecast · Select a day for details
-Sa
-19
 Su
 20
 Mo
@@ -64,12 +62,11 @@ We
 23
 Th
 24
-Today
 Fr
 25
+Today
 Sa
 26
-1"
 Su
 27
 Mo
@@ -82,6 +79,8 @@ Th
 31
 Fr
 1
+Sa
+2
 Powder Alerts for Winterplace Ski Resort
 Get an email the day Winterplace Ski Resort reports 2" or more of new snow.
 Email Address Alert me
@@ -105,23 +104,23 @@ Mon and Tue
 9:00 AM to 9:00 PM
 Wed to Sun
 View trail map
-On the mountain tomorrow
-Saturday, Dec 26 · whole day
+On the mountain today
+Lifts 9:00 AM to 9:00 PM
 Cloudy from base to summit
 Elevation
 Temperature
 Wind
 Summit
 3,599'
-32° – 42°
-Wind 7 mph SW , Gusts 16 mph
-7 mph SW
+32° – 41°
+Wind 5 mph SW , Gusts 16 mph
+5 mph SW
 Gusts 16 mph
 Base
 2,995'
 33° – 43°
-Wind 4 mph SW , Gusts 16 mph
-4 mph SW
+Wind 3 mph SW , Gusts 16 mph
+3 mph SW
 Gusts 16 mph
 Full forecast and hourly detail
 Ask about Winterplace Ski Resort
@@ -154,10 +153,10 @@ Snow & Ski Conditions Winterplace Ski Resort
 Snow Report Last Updated: Dec 25.
 The Winterplace Ski Resort snow report for Dec 25 is a 15" snow depth with 5 of 11 lifts open. Please note ski conditions and snowfall at Winterplace Ski Resort are sourced directly from the ski resort and are only recorded during the official ski season's opening to closing dates.
 Related News
+Experience Telluride—the Soul of the Mountains
 Lake Placid: Where a Perfect Ski Getaway is Guaranteed, El Niño or Not
-Park City, Utah—Year-Round Play, the Mountainkind™ Way
-Mammoth Lakes: A Winter Destination Like No Other
-Experience British Columbia: Four Bucket-List-Worthy Ski Adventures
+Ski South Tyrol: Where the Alps Meet Italian Dolce Vita
+From North America to Verbier: Make Your Epic Pass Truly Epic
 2026/27 Indy Pass Buyer's Guide
 Contact OnTheSnow /
 Advertise

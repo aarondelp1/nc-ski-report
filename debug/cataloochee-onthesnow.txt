@@ -30,8 +30,8 @@ Snow Planner
 Lift Tickets
 Open · 8:30 AM to 10:00 PM
 Surface: Machine Made
-Updated today
-No new snow in the last three days. Only light snow is forecast, mostly Sunday.
+Snow Report Last Updated: Dec 25
+No new snow in the last three days. Little or no snow is forecast over the next 7 days.
 0"
 new snow in 24 hr
 20–40"
@@ -45,16 +45,13 @@ Terrain, lift hours and trail map Provide Feedback on the Snow Report
 Cataloochee Ski Area snowfall
 Snow history
 Last 7 days
-1"
+0"
 Reported by the resort
 Next 7 days
-2"
-Dec 26 to Jan 1
+1"
+Dec 27 to Jan 2
 Reported
 Forecast · Select a day for details
-1"
-Sa
-19
 Su
 20
 Mo
@@ -65,12 +62,12 @@ We
 23
 Th
 24
-Today
 Fr
 25
+Today
 Sa
 26
-2"
+1"
 Su
 27
 Mo
@@ -83,6 +80,8 @@ Th
 31
 Fr
 1
+Sa
+2
 Powder Alerts for Cataloochee Ski Area
 Get an email the day Cataloochee Ski Area reports 2" or more of new snow.
 Email Address Alert me
@@ -109,24 +108,23 @@ Night skiing
 6:00 PM to 10:00 PM Every day
 View trail map
 On the mountain today
-Now until last chair at 10:00 PM
-Clear from base to summit
+Lifts 8:30 AM to 10:00 PM
+Cloudy from base to summit
 Elevation
 Temperature
 Wind
 Summit
 5,400'
-27°
-Feels like 20°
-Wind 7 mph W , Gusts 25 mph
-7 mph W
-Gusts 25 mph
+28° – 40°
+Wind 5 mph SW , Gusts 27 mph
+5 mph SW
+Gusts 27 mph
 Base
 4,659'
-30°
-Wind 3 mph W , Gusts 25 mph
-3 mph W
-Gusts 25 mph
+30° – 43°
+Wind 3 mph S , Gusts 27 mph
+3 mph S
+Gusts 27 mph
 Full forecast and hourly detail
 Ask about Cataloochee Ski Area
 SkiGPT knows this resort’s report, forecast, terrain and season history.
@@ -161,10 +159,10 @@ Snow & Ski Conditions Cataloochee Ski Area
 Snow Report Last Updated: Dec 25.
 The Cataloochee Ski Area snow report for Dec 25 is a 20" snow depth with 5 of 5 lifts open. Please note ski conditions and snowfall at Cataloochee Ski Area are sourced directly from the ski resort and are only recorded during the official ski season's opening to closing dates.
 Related News
-Park City, Utah—Year-Round Play, the Mountainkind™ Way
-Sushi, Shopping and Onsen: The Perfect End to a Hokkaido Ski Trip at New Chitose Airport
+Enjoy the Best of Both Worlds in Innsbruck, Austria With the SKI Plus CITY Pass
+Crested Butte Is a Colorado Ski Trip at Its Best
 Lake Placid: Where a Perfect Ski Getaway is Guaranteed, El Niño or Not
-Mammoth Lakes: A Winter Destination Like No Other
+Bucket-List-Worthy Ski Experiences in Oregon
 2026/27 Indy Pass Buyer's Guide
 Contact OnTheSnow /
 Advertise
