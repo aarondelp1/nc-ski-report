@@ -42,7 +42,7 @@ Base 12" · Summit 30"
 lifts open
 0 of 20
 runs open · 0%
-12 hours ago
+8 minutes ago
 Summit Snow Cam
 Terrain, lift hours and trail map Provide Feedback on the Snow Report
 Timberline Mountain snowfall
@@ -51,7 +51,7 @@ Last 7 days
 0"
 Reported by the resort
 Next 7 days
-3"
+5"
 Dec 27 to Jan 2 · forecast at the base
 Reported
 Forecast · Select a day for details
@@ -82,6 +82,7 @@ We
 30
 Th
 31
+2"
 Fr
 1
 Sa
@@ -110,23 +111,24 @@ Lift hours
 Every day
 View trail map
 On the mountain today
-Lifts 9:00 AM to 4:30 PM
+Now until last chair at 4:30 PM
 Cloudy from base to summit
 Elevation
 Temperature
 Wind
 Summit
 4,268'
-25° – 36°
-Wind 15 mph W , Gusts 38 mph
-15 mph W
-Gusts 38 mph
+33°
+Feels like 26°
+Wind 14 mph W , Gusts 33 mph
+14 mph W
+Gusts 33 mph
 Base
 3,268'
-28° – 40°
-Wind 9 mph W , Gusts 38 mph
+40°
+Wind 9 mph W , Gusts 33 mph
 9 mph W
-Gusts 38 mph
+Gusts 33 mph
 Full forecast and hourly detail
 Ask about Timberline Mountain
 SkiGPT knows this resort’s report, forecast, terrain and season history.
@@ -138,7 +140,7 @@ Cameras
 2 cameras
 All cameras
 Base Cam
-12 hr ago
+8 min ago
 Summit Snow Cam
 Base Cam
 Nearby Resorts
@@ -165,9 +167,9 @@ Snow & Ski Conditions Timberline Mountain
 Snow Report Last Updated: Dec 25.
 The Timberline Mountain snow report for Dec 25 is a 12" snow depth with 0 of 4 lifts open. Please note ski conditions and snowfall at Timberline Mountain are sourced directly from the ski resort and are only recorded during the official ski season's opening to closing dates.
 Related News
-Experience British Columbia: Four Bucket-List-Worthy Ski Adventures
-16 Resorts, Endless Powder: Discover the Pure Magic of Skiing in Utah
-Sun Valley Resort: America’s Original Destination Ski Resort
+Ski, Explore, and Experience Innsbruck All on One Pass
+Mammoth Lakes: A Winter Destination Like No Other
+Crested Butte Is a Colorado Ski Trip at Its Best
 2026-27 Long-Range Winter Weather Forecast for North America
 Where to Ski Around the World in Summer
 Contact OnTheSnow /

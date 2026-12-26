@@ -31,7 +31,7 @@ Lift Tickets
 Open · 9:00 AM to 4:30 PM
 Surface: Machine Groomed
 Snow Report Last Updated: Dec 25
-2" of fresh snow in the latest report.
+2" of fresh snow in the latest report. Only light snow is forecast, mostly tomorrow.
 2"
 new snow in 24 hr
 24–36"
@@ -41,7 +41,7 @@ Base 24" · Summit 36"
 lifts open
 12 of 21
 runs open · 57%
-11 hours ago
+8 minutes ago
 Lodge
 Terrain, lift hours and trail map Provide Feedback on the Snow Report
 Hatley Pointe snowfall
@@ -50,7 +50,7 @@ Last 7 days
 6"
 Reported by the resort
 Next 7 days
-0"
+2"
 Dec 27 to Jan 2
 Reported
 Forecast · Select a day for details
@@ -72,6 +72,7 @@ Fr
 Today
 Sa
 26
+2"
 Su
 27
 Mo
@@ -111,23 +112,23 @@ Night skiing
 6:00 PM to 10:00 PM Mon, Tue, Wed, Thu, Fri and Sun
 View trail map
 On the mountain today
-Lifts 9:00 AM to 4:30 PM
-Cloudy from base to summit
+Now until last chair at 4:30 PM
+Sunny from base to summit
 Elevation
 Temperature
 Wind
 Summit
 4,701'
-32° – 41°
-Wind 2 mph S , Gusts 15 mph
-2 mph S
-Gusts 15 mph
+41°
+Wind 3 mph SW , Gusts 16 mph
+3 mph SW
+Gusts 16 mph
 Base
 3,999'
-35° – 43°
-Wind 2 mph S , Gusts 15 mph
+43°
+Wind 2 mph S , Gusts 16 mph
 2 mph S
-Gusts 15 mph
+Gusts 16 mph
 Full forecast and hourly detail
 Ask about Hatley Pointe
 SkiGPT knows this resort’s report, forecast, terrain and season history.
@@ -137,7 +138,7 @@ Cameras
 3 cameras
 All cameras
 Broadway
-11 hr ago
+8 min ago
 Lodge
 Broadway
 Top of Lift
@@ -165,10 +166,10 @@ Snow & Ski Conditions Hatley Pointe
 Snow Report Last Updated: Dec 25.
 The Hatley Pointe snow report for Dec 25 is a 24" snow depth with 4 of 4 lifts open. Please note ski conditions and snowfall at Hatley Pointe are sourced directly from the ski resort and are only recorded during the official ski season's opening to closing dates.
 Related News
-Lake Placid: Where a Perfect Ski Getaway is Guaranteed, El Niño or Not
-Enjoy the Best of Both Worlds in Innsbruck, Austria With the SKI Plus CITY Pass
+Mammoth Lakes: A Winter Destination Like No Other
 Experience Telluride—the Soul of the Mountains
-5 Ways To Experience a Montana Winter
+Enjoy the Best of Both Worlds in Innsbruck, Austria With the SKI Plus CITY Pass
+Sun Valley Resort: America’s Original Destination Ski Resort
 From North America to Verbier: Make Your Epic Pass Truly Epic
 Contact OnTheSnow /
 Advertise
