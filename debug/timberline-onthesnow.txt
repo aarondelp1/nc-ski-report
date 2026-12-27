@@ -42,7 +42,7 @@ Base 12" · Summit 30"
 lifts open
 13 of 20
 runs open · 65%
-8 hours ago
+16 minutes ago
 Summit Snow Cam
 Terrain, lift hours and trail map Provide Feedback on the Snow Report
 Timberline Mountain snowfall
@@ -51,7 +51,7 @@ Last 7 days
 3"
 Reported by the resort
 Next 7 days
-4"
+3"
 Dec 28 to Jan 3 · forecast at the base
 Reported
 Forecast · Select a day for details
@@ -81,7 +81,6 @@ We
 30
 Th
 31
-1"
 Fr
 1
 Sa
@@ -90,7 +89,7 @@ Su
 3
 4,268' 3,268' Monday, Dec 28 · 3" forecast
 Snow all the way to the base
-47% chance of snow
+46% chance of snow
 Snow level details Snow level around 1,800'
 Temperature, wind and hourly
 Powder Alerts for Timberline Mountain
@@ -119,19 +118,20 @@ View trail map
 On the mountain today
 Lifts 9:00 AM to 4:30 PM
 Cloudy from base to summit
+Most of today's forecast snow is due after last chair.
 Elevation
 Temperature
 Wind
 Summit
 4,268'
-31° – 34°
+32°
 Feels like 26°
-Wind 8 mph SE , Gusts 25 mph
-8 mph SE
+Wind 7 mph SE , Gusts 25 mph
+7 mph SE
 Gusts 25 mph
 Base
 3,268'
-34° – 38°
+34°
 Wind 4 mph SE , Gusts 25 mph
 4 mph SE
 Gusts 25 mph
@@ -146,7 +146,7 @@ Cameras
 2 cameras
 All cameras
 Base Cam
-8 hr ago
+16 min ago
 Summit Snow Cam
 Base Cam
 Nearby Resorts
@@ -173,9 +173,9 @@ Snow & Ski Conditions Timberline Mountain
 Snow Report Last Updated: Dec 26.
 The Timberline Mountain snow report for Dec 26 is a 12" snow depth with 4 of 4 lifts open. Please note ski conditions and snowfall at Timberline Mountain are sourced directly from the ski resort and are only recorded during the official ski season's opening to closing dates.
 Related News
-Jackson Hole–Two Mountains, One Great Resort
-Lake Placid: Where a Perfect Ski Getaway is Guaranteed, El Niño or Not
-The Best Après-Ski Bars in America
+From North America to Verbier: Make Your Epic Pass Truly Epic
+Mammoth Lakes: A Winter Destination Like No Other
+16 Resorts, Endless Powder: Discover the Pure Magic of Skiing in Utah
 2026-27 Long-Range Winter Weather Forecast for North America
 Where to Ski Around the World in Summer
 Contact OnTheSnow /

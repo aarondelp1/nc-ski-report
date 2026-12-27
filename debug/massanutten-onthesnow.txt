@@ -41,7 +41,7 @@ Usually 20"
 lifts open
 0 of 23
 runs open · 0%
-8 hours ago
+16 minutes ago
 Cloud Camera
 Terrain, lift hours and trail map Provide Feedback on the Snow Report
 Massanutten snowfall
@@ -50,7 +50,7 @@ Last 7 days
 0"
 Reported by the resort
 Next 7 days
-7"
+5"
 Dec 28 to Jan 3 · forecast at 2,260' mid-mountain
 Reported
 Forecast · Select a day for details
@@ -66,11 +66,10 @@ Fr
 25
 Sa
 26
-1"
 Today
 Su
 27
-7"
+5"
 Mo
 28
 Tu
@@ -85,10 +84,10 @@ Sa
 2
 Su
 3
-2,927' 1,749' Monday, Dec 28 · 7" forecast
+2,927' 1,749' Monday, Dec 28 · 5" forecast
 Snow all the way to the base
-76% chance of snow
-Snow level details Snow level around 600'
+67% chance of snow
+Snow level details Snow level around 500'
 Temperature, wind and hourly
 Powder Alerts for Massanutten
 Get an email the day Massanutten reports 2" or more of new snow.
@@ -117,29 +116,33 @@ Night skiing
 View trail map
 On the mountain today
 Lifts 9:00 AM to 9:00 PM
-Cloudy from base to summit
-No snow expected before last chair.
 Elevation
+Sky
 Temperature
 Wind
 Summit
 2,927'
-33° – 40°
-Wind 5 mph SE , Gusts 13 mph
-5 mph SE
-Gusts 13 mph
+Cloudy
+0.3" of snow
+32° – 38°
+Feels like 25°
+Wind 5 mph E , Gusts 12 mph
+5 mph E
+Gusts 12 mph
 Mid-mountain
 2,260'
-35° – 43°
-Wind 2 mph SE , Gusts 13 mph
-2 mph SE
-Gusts 13 mph
+Cloudy
+34° – 40°
+Wind 2 mph NE , Gusts 12 mph
+2 mph NE
+Gusts 12 mph
 Base
 1,749'
-36° – 44°
-Wind 2 mph SE , Gusts 13 mph
-2 mph SE
-Gusts 13 mph
+Light Rain
+35° – 42°
+Wind 2 mph NE , Gusts 12 mph
+2 mph NE
+Gusts 12 mph
 Full forecast and hourly detail
 Ask about Massanutten
 SkiGPT knows this resort’s report, forecast, terrain and season history.
@@ -173,10 +176,10 @@ Snow Report Last Updated: Dec 26.
 Before putting on your skis, check the snow conditions at Massanutten one last time.
 Depth and quality of the snow, date of the last snowfall, today's weather, temperature, wind... all the information you are looking for to have a great day of skiing. Please note Massanutten snow reports are sourced directly from the ski resort and are only recorded during the official ski season's opening to closing dates.
 Related News
+Enjoy the Best of Both Worlds in Innsbruck, Austria With the SKI Plus CITY Pass
+Mammoth Lakes: A Winter Destination Like No Other
+Sun Valley Resort: America’s Original Destination Ski Resort
 Lake Placid: Where a Perfect Ski Getaway is Guaranteed, El Niño or Not
-From North America to Verbier: Make Your Epic Pass Truly Epic
-Alpe d'Huez and Les 2 Alpes: The French Resorts to Discover This Winter
-Sushi, Shopping and Onsen: The Perfect End to a Hokkaido Ski Trip at New Chitose Airport
 2026/27 Indy Pass Buyer's Guide
 Contact OnTheSnow /
 Advertise

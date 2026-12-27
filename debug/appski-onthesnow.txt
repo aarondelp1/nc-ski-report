@@ -31,7 +31,7 @@ Lift Tickets
 Open · 9:00 AM to 10:00 PM
 Surface: Machine Groomed
 Snow Report Last Updated: Dec 26
-2" of fresh snow in the last three days. Little or no snow is forecast over the next 7 days.
+No new snow in the last three days. Little or no snow is forecast over the next 7 days.
 0"
 new snow in 24 hr
 24–38"
@@ -41,7 +41,7 @@ Base 24" · Summit 38"
 lifts open
 7 of 9
 runs open · 78%
-7 hours ago
+16 minutes ago
 Slope Cam
 Lift and run breakdown Provide Feedback on the Snow Report
 Appalachian Ski Mountain snowfall
@@ -85,6 +85,8 @@ Sa
 2
 Su
 3
+Today:
+0" reported by the resort in the past 24 hours, and 2" forecast for the whole day.
 Powder Alerts for Appalachian Ski Mountain
 Get an email the day Appalachian Ski Mountain reports 2" or more of new snow.
 Email Address Alert me
@@ -113,24 +115,24 @@ Thu and Fri
 View trail map
 On the mountain today
 Lifts 9:00 AM to 10:00 PM
-Cloudy from base to summit
+Snow from base to summit
 Elevation
 Temperature
 Wind
 Summit
 3,999'
-30° – 35°
-Feels like 24°
-Wind 5 mph SW , Gusts 32 mph
-5 mph SW
-Gusts 32 mph
+29° – 33°
+Feels like 23°
+Wind 5 mph S , Gusts 26 mph
+5 mph S
+Gusts 26 mph
 Base
 3,635'
-31° – 36°
-Feels like 26°
-Wind 4 mph SW , Gusts 32 mph
-4 mph SW
-Gusts 32 mph
+29° – 34°
+Feels like 25°
+Wind 4 mph S , Gusts 26 mph
+4 mph S
+Gusts 26 mph
 Full forecast and hourly detail
 Ask about Appalachian Ski Mountain
 SkiGPT knows this resort’s report, forecast, terrain and season history.
@@ -140,7 +142,7 @@ Cameras
 4 cameras
 All cameras
 Slope Cam
-7 hr ago
+16 min ago
 Slope Cam
 Slope Cam
 Slope Image
@@ -169,11 +171,11 @@ Snow & Ski Conditions Appalachian Ski Mountain
 Snow Report Last Updated: Dec 26.
 The Appalachian Ski Mountain snow report for Dec 26 is a 24" snow depth with 6 of 6 lifts open. Please note ski conditions and snowfall at Appalachian Ski Mountain are sourced directly from the ski resort and are only recorded during the official ski season's opening to closing dates.
 Related News
-The Greatest Snow on Earth®: Your Complete Guide to Skiing Utah
-Sushi, Shopping and Onsen: The Perfect End to a Hokkaido Ski Trip at New Chitose Airport
-Experience British Columbia: Four Bucket-List-Worthy Ski Adventures
-5 Ways To Experience a Montana Winter
-Experience Telluride—the Soul of the Mountains
+The Perfect Family Ski Vacation: Ski Deer Valley, Stay in Heber Valley
+Alpe d'Huez and Les 2 Alpes: The French Resorts to Discover This Winter
+Sun Valley Resort: America’s Original Destination Ski Resort
+16 Resorts, Endless Powder: Discover the Pure Magic of Skiing in Utah
+Ski South Tyrol: Where the Alps Meet Italian Dolce Vita
 Contact OnTheSnow /
 Advertise
 Sign Up For Our Newsletter
