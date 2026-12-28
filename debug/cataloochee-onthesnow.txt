@@ -111,25 +111,25 @@ Night skiing
 View trail map
 On the mountain today
 Now until last chair at 10:00 PM
-Cloudy from base to summit
+Clear from base to summit
 No snow expected before last chair.
 Elevation
 Temperature
 Wind
 Summit
 5,400'
-28° – 33°
-Feels like 21°
-Wind 6 mph W , Gusts 29 mph
-6 mph W
-Gusts 29 mph
+25°
+Feels like 16°
+Wind 8 mph NW , Gusts 25 mph
+8 mph NW
+Gusts 25 mph
 Base
 4,659'
-31° – 35°
-Feels like 26°
-Wind 4 mph W , Gusts 29 mph
-4 mph W
-Gusts 29 mph
+27°
+Feels like 21°
+Wind 5 mph NW , Gusts 25 mph
+5 mph NW
+Gusts 25 mph
 Full forecast and hourly detail
 Ask about Cataloochee Ski Area
 SkiGPT knows this resort’s report, forecast, terrain and season history.
@@ -159,7 +159,7 @@ Reports & Videos
 All stories
 First hand report
 "Cover remains thin as the season gets started. Conditions are…"
-A skier · 27 days ago
+A skier · 28 days ago
 Snow & Ski Conditions Cataloochee Ski Area
 Snow Report Last Updated: Dec 27.
 The Cataloochee Ski Area snow report for Dec 27 is a 21" snow depth with 5 of 5 lifts open. Please note ski conditions and snowfall at Cataloochee Ski Area are sourced directly from the ski resort and are only recorded during the official ski season's opening to closing dates.
