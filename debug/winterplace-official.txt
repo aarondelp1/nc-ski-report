@@ -24,9 +24,9 @@ Web Accessibility plugin by DJ-Extensions.com
 -->
 No
 Snowmaking
-30"
+35"
 Snow Base
-14 of 28
+15 of 28
 Open Trails
 SNOW REPORT >
 BUY NOW &gt;
@@ -207,3 +207,7 @@ Dining and Entertainment
 Email Sign Up
 Media Center
 Employment
+&times;
+&times;
+Slopes are now open for 2026/2027 season. Check the snow report for hours of operation & terrain updates!
+Snowtubing is now open 9am-9pm through January 3rd!
