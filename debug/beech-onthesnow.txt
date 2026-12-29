@@ -30,13 +30,13 @@ Snow Planner
 Lift Tickets
 Open · 9:00 AM to 5:00 PM
 Surface: Machine Groomed
-Snow Report Last Updated: Dec 28
-4" of fresh snow in the latest report, 5" in three days.
+Updated today
+4" of fresh snow today, 8" in three days.
 4"
 new snow in 24 hr
-36–50"
+44–58"
 snow depth
-Base 36" · Summit 50"
+Base 44" · Summit 58"
 9 of 10
 lifts open
 10 of 17
@@ -45,7 +45,7 @@ Terrain, lift hours and trail map Provide Feedback on the Snow Report
 Beech Mountain Resort snowfall
 Snow history
 Last 7 days
-5"
+9"
 Reported by the resort
 Next 7 days
 0"
@@ -66,6 +66,7 @@ Su
 4"
 Mo
 28
+4"
 Today
 Tu
 29
@@ -108,24 +109,24 @@ Night skiing
 5:00 PM to 10:00 PM Thu and Fri
 View trail map
 On the mountain today
-Lifts 9:00 AM to 5:00 PM
-Fog from base to summit
+Now until last chair at 5:00 PM
+Snow from base to summit
 Elevation
 Temperature
 Wind
 Summit
 5,505'
-22° – 25°
+23°
 Feels like 9°
-Wind 11 mph NW , Gusts 36 mph
-11 mph NW
+Wind 15 mph NW , Gusts 36 mph
+15 mph NW
 Gusts 36 mph
 Base
 4,675'
-25° – 28°
+26°
 Feels like 14°
-Wind 8 mph NW , Gusts 36 mph
-8 mph NW
+Wind 11 mph NW , Gusts 36 mph
+11 mph NW
 Gusts 36 mph
 Full forecast and hourly detail
 Ask about Beech Mountain Resort
@@ -153,8 +154,8 @@ Virginia
 Snowshoe Mountain
 West Virginia
 Snow & Ski Conditions Beech Mountain Resort
-Snow Report Last Updated: Dec 28.
-The Beech Mountain Resort snow report for Dec 28 is a 36" snow depth with 9 of 10 lifts open. Please note ski conditions and snowfall at Beech Mountain Resort are sourced directly from the ski resort and are only recorded during the official ski season's opening to closing dates.
+Snow Report Last Updated: Dec 29.
+The Beech Mountain Resort snow report for Dec 29 is a 44" snow depth with 9 of 10 lifts open. Please note ski conditions and snowfall at Beech Mountain Resort are sourced directly from the ski resort and are only recorded during the official ski season's opening to closing dates.
 Related News
 You came for the game, Stay for The Greatest Snow on Earth®
 Mammoth Lakes: A Winter Destination Like No Other

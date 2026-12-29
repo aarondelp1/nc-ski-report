@@ -30,24 +30,24 @@ Snow Planner
 Lift Tickets
 Open · 9:00 AM to 5:00 PM
 Surface: Machine Groomed
-Snow Report Last Updated: Dec 28
-No new snow in the last three days. Only light snow is forecast, mostly Monday, Jan 4.
+Updated today
+8" of fresh snow in the last three days. Only light snow is forecast, mostly Monday, Jan 4.
 0"
 new snow in 24 hr
-9–15"
+12–18"
 snow depth
-Base 9" · Summit 15"
-4 of 8
+Base 12" · Summit 18"
+6 of 8
 lifts open
-7 of 23
-runs open · 30%
-8 minutes ago
+9 of 23
+runs open · 39%
+13 minutes ago
 Cloud Camera
 Terrain, lift hours and trail map Provide Feedback on the Snow Report
 Massanutten snowfall
 Snow history
 Last 7 days
-0"
+8"
 Reported by the resort
 Next 7 days
 1"
@@ -64,6 +64,7 @@ Sa
 26
 Su
 27
+8"
 Mo
 28
 Today
@@ -110,26 +111,26 @@ Night skiing
 4:30 PM to 9:00 PM Friday
 View trail map
 On the mountain today
-Lifts 9:00 AM to 5:00 PM
+Now until last chair at 5:00 PM
 Cloudy from base to summit
 Elevation
 Temperature
 Wind
 Summit
 2,927'
-27° – 35°
-Wind 4 mph N , Gusts 7 mph
+32°
+Feels like 24°
+Wind 4 mph N
 4 mph N
-Gusts 7 mph
 Mid-mountain
 2,260'
-30° – 37°
+35°
 Wind 2 mph N , Gusts 7 mph
 2 mph N
 Gusts 7 mph
 Base
 1,749'
-31° – 38°
+36°
 Wind 2 mph N , Gusts 7 mph
 2 mph N
 Gusts 7 mph
@@ -162,8 +163,8 @@ Pennsylvania
 Seven Springs
 Pennsylvania
 Snow & Ski Conditions Massanutten
-Snow Report Last Updated: Dec 28.
-The Massanutten snow report for Dec 28 is a 9" snow depth with 4 of 8 lifts open. Please note ski conditions and snowfall at Massanutten are sourced directly from the ski resort and are only recorded during the official ski season's opening to closing dates.
+Snow Report Last Updated: Dec 29.
+The Massanutten snow report for Dec 29 is a 12" snow depth with 6 of 8 lifts open. Please note ski conditions and snowfall at Massanutten are sourced directly from the ski resort and are only recorded during the official ski season's opening to closing dates.
 Related News
 The Perfect Family Ski Vacation: Ski Deer Valley, Stay in Heber Valley
 Crested Butte Is a Colorado Ski Trip at Its Best
