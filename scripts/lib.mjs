@@ -411,3 +411,49 @@ export function mergeConditions(ots, official, todayDate) {
   merged.found = hasData(primary) || merged.status === "closed";
   return merged;
 }
+
+// ---------- whole report ----------
+
+// Snow alerts and best day per region, from resorts whose days are already scored.
+// Shared by the scheduled job and the page (which re-scores with a live forecast).
+export function summarizeReport(resorts, nowMs = Date.now()) {
+  const snowAlerts = [];
+  for (const r of resorts) {
+    for (const d of r.forecast?.days || []) {
+      if (d.snowDayIn >= SETTINGS.snowAlertInches) snowAlerts.push({ resort: r.name, date: d.date, inches: d.snowDayIn });
+    }
+  }
+  // skip today after 9am, you'd be late
+  const startDate = localParts(nowMs).hour >= 9 ? localParts(nowMs + 86400000).date : localParts(nowMs).date;
+  const bestByRegion = {};
+  for (const r of resorts) {
+    for (const d of r.forecast?.days || []) {
+      if (d.date < startDate || d.label === "Closed") continue;
+      const cur = bestByRegion[r.region];
+      if (!cur || d.score > cur.score) bestByRegion[r.region] = { resortId: r.id, resort: r.name, date: d.date, score: d.score, label: d.label, reasons: d.reasons };
+    }
+  }
+  return { snowAlerts, bestByRegion, best: bestByRegion.nc || null };
+}
+
+// Fetch and summarize one resort's forecast from the National Weather Service.
+// fetchJson(url) must return parsed JSON. Works in Node and in the browser.
+export async function fetchForecast(fetchJson, { lat, lon, nws }, todayDate) {
+  const lookup = async () => {
+    const point = await fetchJson(`https://api.weather.gov/points/${lat},${lon}`);
+    return { grid: point.properties.forecastGridData, text: point.properties.forecast };
+  };
+  let urls = nws?.grid ? nws : await lookup();
+  let grid;
+  try {
+    grid = await fetchJson(urls.grid);
+  } catch (e) {
+    if (!nws?.grid) throw e;
+    urls = await lookup(); // saved address may be out of date; look it up again
+    grid = await fetchJson(urls.grid);
+  }
+  const text = await fetchJson(urls.text).catch(() => null);
+  const rows = hourlyFromGrid(grid);
+  const days = summarizeDays(rows, text?.properties?.periods || [], todayDate);
+  return { updated: grid.properties?.updateTime || new Date().toISOString(), days, nws: urls };
+}

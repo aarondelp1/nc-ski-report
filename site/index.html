@@ -29,9 +29,12 @@
     font: 16px/1.4 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, sans-serif;
     padding: env(safe-area-inset-top) 0 calc(24px + env(safe-area-inset-bottom)); }
   main { max-width: 640px; margin: 0 auto; padding: 0 14px; }
-  header { padding: 18px 2px 10px; display: flex; align-items: baseline; justify-content: space-between; gap: 8px; }
+  header { padding: 18px 2px 6px; display: flex; align-items: center; justify-content: space-between; gap: 8px; }
   h1 { font-size: 24px; margin: 0; letter-spacing: -0.02em; }
-  .updated { color: var(--muted); font-size: 13px; text-align: right; }
+  .updated { color: var(--muted); font-size: 13px; padding: 0 2px 4px; }
+  .refresh { font: inherit; font-size: 14px; font-weight: 600; color: var(--accent); background: var(--card);
+    border: 1px solid var(--line); border-radius: 999px; padding: 6px 12px; cursor: pointer; }
+  .refresh:disabled { opacity: .6; }
   .card { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 14px; margin: 12px 0; }
   .banner { background: var(--snow); color: var(--snow-ink); border: none; }
   .banner h2, .best h2, h2.sec { font-size: 13px; text-transform: uppercase; letter-spacing: .06em; margin: 0 0 6px; opacity: .8; }
@@ -91,15 +94,20 @@
 <main>
   <header>
     <h1>NC Ski Report</h1>
-    <div class="updated" id="updated"></div>
+    <div class="hright">
+      <button id="refresh" class="refresh" type="button" aria-label="Refresh">↻ Refresh</button>
+    </div>
   </header>
+  <div class="updated" id="updated"></div>
   <div id="app"><div class="empty-state">Loading…</div></div>
   <footer>
     <h3>Where the data comes from</h3>
-    <p>Forecasts from the National Weather Service. Trail and lift counts from each resort's snow report and OnTheSnow. Checked about every 3 hours. Always confirm on the resort's own report before you drive.</p>
+    <p>Forecasts from the National Weather Service. Trail and lift counts from each resort's snow report and OnTheSnow. The forecast is pulled live each time you open the page or tap Refresh. Trail reports are collected a few times a day, with extra checks in the early morning. Always confirm on the resort's own report before you drive.</p>
+    <p><a href="https://github.com/aarondelp1/nc-ski-report/actions/workflows/update.yml" target="_blank" rel="noopener">Update trail reports now on GitHub ↗</a><br><span class="small">Needs the repo owner's GitHub sign-in: tap "Run workflow". New reports appear here about 2 minutes later.</span></p>
   </footer>
 </main>
-<script>
+<script type="module">
+import { fetchForecast, scoreDay, summarizeReport, localParts } from "./lib.mjs";
 const $ = (s) => document.querySelector(s);
 const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 const dayDate = (d) => new Date(d + "T12:00:00");
@@ -133,7 +141,9 @@ function otherBest(data, today) {
 }
 
 function render(data) {
-  $("#updated").innerHTML = `Updated ${ago(data.generatedAt)}<br>${new Date(data.generatedAt).toLocaleString("en-US", { weekday: "short", hour: "numeric", minute: "2-digit" })}`;
+  const clock = (iso) => new Date(iso).toLocaleString("en-US", { weekday: "short", hour: "numeric", minute: "2-digit" });
+  const fc = data.liveAt ? `Forecast live as of ${clock(data.liveAt)}` : data.liveFailed ? `Forecast from ${clock(data.generatedAt)} (live forecast unavailable)` : `Forecast from ${clock(data.generatedAt)} · getting live forecast…`;
+  $("#updated").innerHTML = `${fc}<br>Trail reports ${ago(data.generatedAt)}`;
   const today = todayStr();
   let html = "";
 
@@ -253,15 +263,50 @@ document.addEventListener("click", (e) => {
   if (el) { el.open = true; el.scrollIntoView({ behavior: "smooth", block: "center" }); }
 });
 
+const nwsJson = async (url) => {
+  const res = await fetch(url, { cache: "no-store" });
+  if (!res.ok) throw new Error(`HTTP ${res.status}`);
+  return res.json();
+};
+
+// Re-score every resort with a fresh forecast from the weather service, straight from this phone.
+async function liveForecast(data) {
+  const today = localParts(Date.now()).date;
+  const results = await Promise.allSettled(data.resorts.map(async (r) => {
+    if (r.lat == null) throw new Error("no location");
+    const f = await fetchForecast(nwsJson, r, today);
+    for (const d of f.days) Object.assign(d, scoreDay(d, r.conditions));
+    r.forecast = { updated: f.updated, days: f.days, live: true };
+  }));
+  const ok = results.filter((x) => x.status === "fulfilled").length;
+  if (ok === 0) { data.liveFailed = true; return data; }
+  Object.assign(data, summarizeReport(data.resorts));
+  data.liveAt = new Date().toISOString();
+  return data;
+}
+
+let loading = false;
 async function load() {
+  if (loading) return;
+  loading = true;
+  const btn = $("#refresh");
+  btn.disabled = true;
+  btn.textContent = "Refreshing…";
   try {
     const res = await fetch("data.json?t=" + Date.now(), { cache: "no-store" });
     if (!res.ok) throw new Error(res.status);
-    render(await res.json());
+    const data = await res.json();
+    render(data); // show trail reports right away, then swap in the live forecast
+    render(await liveForecast(data));
   } catch (e) {
-    $("#app").innerHTML = `<div class="empty-state">No report yet. The first update runs shortly after setup.</div>`;
+    if (!$("#app .card")) $("#app").innerHTML = `<div class="empty-state">No report yet. The first update runs shortly after setup.</div>`;
+  } finally {
+    loading = false;
+    btn.disabled = false;
+    btn.textContent = "↻ Refresh";
   }
 }
+$("#refresh").addEventListener("click", load);
 load();
 document.addEventListener("visibilitychange", () => { if (!document.hidden) load(); });
 </script>

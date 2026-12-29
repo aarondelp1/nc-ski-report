@@ -4,7 +4,7 @@ import { readFile, writeFile, mkdir } from "node:fs/promises";
 import { RESORTS, REGIONS, onTheSnowUrl } from "./resorts.mjs";
 import {
   SETTINGS, localParts, hourlyFromGrid, summarizeDays, scoreDay,
-  parseOnTheSnow, parseOfficial, mergeConditions, htmlToText,
+  parseOnTheSnow, parseOfficial, mergeConditions, htmlToText, summarizeReport, fetchForecast,
 } from "./lib.mjs";
 
 const OUT = new URL("../site/data.json", import.meta.url);
@@ -43,17 +43,7 @@ async function saveDebug(name, html) {
   } catch {}
 }
 
-async function forecastFor(resort, todayDate) {
-  const point = await get(`https://api.weather.gov/points/${resort.lat},${resort.lon}`, { json: true, ua: NWS_UA });
-  const { forecastGridData, forecast } = point.properties;
-  const [grid, text] = await Promise.all([
-    get(forecastGridData, { json: true, ua: NWS_UA }),
-    get(forecast, { json: true, ua: NWS_UA }).catch(() => null),
-  ]);
-  const rows = hourlyFromGrid(grid);
-  const days = summarizeDays(rows, text?.properties?.periods || [], todayDate);
-  return { updated: grid.properties?.updateTime || new Date().toISOString(), days };
-}
+const nwsJson = (url) => get(url, { json: true, ua: NWS_UA });
 
 async function conditionsFor(resort, todayDate) {
   const [otsHtml, offHtml] = await Promise.all([
@@ -83,17 +73,20 @@ async function main() {
   for (const r of RESORTS) {
     const prev = previous?.resorts?.find((p) => p.id === r.id);
     const entry = {
-      id: r.id, name: r.name, town: r.town, summitFt: r.summitFt, region: r.region,
+      id: r.id, name: r.name, town: r.town, summitFt: r.summitFt, region: r.region, lat: r.lat, lon: r.lon,
       drives: r.drives,
       reportUrl: r.reportUrl, onTheSnowUrl: onTheSnowUrl(r.onTheSnow),
       errors: [],
     };
 
     try {
-      entry.forecast = await forecastFor(r, todayDate);
+      const f = await fetchForecast(nwsJson, { ...r, nws: prev?.nws }, todayDate);
+      entry.nws = f.nws; // the page uses these to pull a live forecast
+      entry.forecast = { updated: f.updated, days: f.days };
     } catch (e) {
       entry.errors.push(`forecast: ${e.message}`);
       // keep the last good forecast rather than showing nothing
+      if (prev?.nws) entry.nws = prev.nws;
       if (prev?.forecast) entry.forecast = { ...prev.forecast, days: prev.forecast.days.filter((d) => d.date >= todayDate), fromPreviousRun: true };
     }
 
@@ -115,25 +108,7 @@ async function main() {
     if (entry.errors.length) console.log(`  problems: ${entry.errors.join("; ")}`);
   }
 
-  // Snow alerts: any day with real natural snow in the forecast
-  const snowAlerts = [];
-  for (const r of resorts) {
-    for (const d of r.forecast?.days || []) {
-      if (d.snowDayIn >= SETTINGS.snowAlertInches) snowAlerts.push({ resort: r.name, date: d.date, inches: d.snowDayIn });
-    }
-  }
-
-  // Best upcoming day in each region (skip today after 9am, you'd be late)
-  const startDate = localParts(now).hour >= 9 ? localParts(now + 86400000).date : todayDate;
-  const bestByRegion = {};
-  for (const r of resorts) {
-    for (const d of r.forecast?.days || []) {
-      if (d.date < startDate || d.label === "Closed") continue;
-      const cur = bestByRegion[r.region];
-      if (!cur || d.score > cur.score) bestByRegion[r.region] = { resortId: r.id, resort: r.name, date: d.date, score: d.score, label: d.label, reasons: d.reasons };
-    }
-  }
-  const best = bestByRegion.nc || null;
+  const { snowAlerts, bestByRegion, best } = summarizeReport(resorts, now);
 
   const data = { generatedAt: new Date(now).toISOString(), settings: SETTINGS, regions: REGIONS, best, bestByRegion, snowAlerts, resorts };
   await mkdir(new URL("../site/", import.meta.url), { recursive: true });

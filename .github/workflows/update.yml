@@ -3,6 +3,7 @@ name: Update ski report
 on:
   schedule:
     - cron: "17 */3 * * *" # about every 3 hours (UTC)
+    - cron: "5 11,12,13 * * *" # extra checks around 6, 7 and 8am Eastern, when resorts post reports
   workflow_dispatch: # adds a "Run workflow" button in the Actions tab
   push:
     branches: [main]
@@ -46,6 +47,9 @@ jobs:
           git push || (git pull --rebase && git push)
 
       - uses: actions/configure-pages@v5
+
+      - name: Share the forecast code with the page
+        run: cp scripts/lib.mjs site/lib.mjs
 
       - uses: actions/upload-pages-artifact@v3
         with:
