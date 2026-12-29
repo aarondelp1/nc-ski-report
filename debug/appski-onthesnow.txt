@@ -30,8 +30,8 @@ Snow Planner
 Lift Tickets
 Open · 9:00 AM to 10:00 PM
 Surface: Machine Groomed
-Snow Report Last Updated: Dec 28
-No new snow in the last three days. The largest snowfall is forecast Tuesday, Jan 5.
+Updated today
+5" of fresh snow in the last three days. Little or no snow is forecast over the next 7 days.
 0"
 new snow in 24 hr
 24–38"
@@ -41,16 +41,16 @@ Base 24" · Summit 38"
 lifts open
 7 of 9
 runs open · 78%
-9 hours ago
+3 minutes ago
 Slope Cam
 Lift and run breakdown Provide Feedback on the Snow Report
 Appalachian Ski Mountain snowfall
 Snow history
 Last 7 days
-2"
+7"
 Reported by the resort
 Next 7 days
-4"
+0"
 Dec 30 to Jan 5
 Reported
 Forecast · Select a day for details
@@ -63,6 +63,7 @@ Fr
 25
 Sa
 26
+5"
 Su
 27
 Mo
@@ -82,7 +83,6 @@ Su
 3
 Mo
 4
-4"
 Tu
 5
 Powder Alerts for Appalachian Ski Mountain
@@ -113,25 +113,29 @@ Thu and Fri
 View trail map
 On the mountain today
 Lifts 9:00 AM to 10:00 PM
-Summit gusts to 42 mph. Upper lifts may go on wind hold.
-Cloudy from base to summit
+Summit gusts to 46 mph. Upper lifts may go on wind hold.
 Elevation
+Sky
 Temperature
 Wind
 Summit
 3,999'
-25° – 34°
+Snow
+0.4" of snow
+25° – 30°
 Feels like 11°
-Wind 13 mph NW , Gusts 42 mph
+Wind 13 mph NW , Gusts 46 mph
 13 mph NW
-Gusts 42 mph
+Gusts 46 mph
 Base
 3,635'
-26° – 35°
+Cloudy
+0.4" of snow
+26° – 31°
 Feels like 13°
-Wind 12 mph NW , Gusts 42 mph
-12 mph NW
-Gusts 42 mph
+Wind 11 mph NW , Gusts 46 mph
+11 mph NW
+Gusts 46 mph
 Full forecast and hourly detail
 Ask about Appalachian Ski Mountain
 SkiGPT knows this resort’s report, forecast, terrain and season history.
@@ -141,7 +145,7 @@ Cameras
 4 cameras
 All cameras
 Slope Cam
-9 hr ago
+3 min ago
 Slope Cam
 Slope Cam
 Slope Image
@@ -167,14 +171,14 @@ Virginia
 Snowshoe Mountain
 West Virginia
 Snow & Ski Conditions Appalachian Ski Mountain
-Snow Report Last Updated: Dec 28.
-The Appalachian Ski Mountain snow report for Dec 28 is a 24" snow depth with 6 of 6 lifts open. Please note ski conditions and snowfall at Appalachian Ski Mountain are sourced directly from the ski resort and are only recorded during the official ski season's opening to closing dates.
+Snow Report Last Updated: Dec 29.
+The Appalachian Ski Mountain snow report for Dec 29 is a 24" snow depth with 6 of 6 lifts open. Please note ski conditions and snowfall at Appalachian Ski Mountain are sourced directly from the ski resort and are only recorded during the official ski season's opening to closing dates.
 Related News
-Sun Valley Resort: America’s Original Destination Ski Resort
 Crested Butte Is a Colorado Ski Trip at Its Best
-Park City, Utah—Year-Round Play, the Mountainkind™ Way
-You came for the game, Stay for The Greatest Snow on Earth®
-The Perfect Family Ski Vacation: Ski Deer Valley, Stay in Heber Valley
+Ski, Explore, and Experience Innsbruck All on One Pass
+The Best Après-Ski Bars in America
+Experience Telluride—the Soul of the Mountains
+Lake Placid: Where a Perfect Ski Getaway is Guaranteed, El Niño or Not
 Contact OnTheSnow /
 Advertise
 Sign Up For Our Newsletter

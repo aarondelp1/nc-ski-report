@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T07:09:54.024Z",
+  "generatedAt": "2026-12-29T13:37:05.699Z",
   "settings": {
     "snowmakingWetBulbF": 28,
     "snowAlertInches": 2,
@@ -19,7 +19,7 @@
     "label": "Good",
     "reasons": [
       "1.3\" fresh snow on a solid base",
-      "44 snowmaking hrs in last 3 nights",
+      "37 snowmaking hrs in last 3 nights",
       "10/17 runs open now"
     ]
   },
@@ -32,7 +32,7 @@
       "label": "Good",
       "reasons": [
         "1.3\" fresh snow on a solid base",
-        "44 snowmaking hrs in last 3 nights",
+        "37 snowmaking hrs in last 3 nights",
         "10/17 runs open now"
       ]
     },
@@ -40,11 +40,11 @@
       "resortId": "timberline",
       "resort": "Timberline",
       "date": "2026-12-31",
-      "score": 73,
+      "score": 72,
       "label": "Go",
       "reasons": [
         "2.4\" fresh snow, counted at 50% (thin 12\" base)",
-        "39 snowmaking hrs in last 3 nights",
+        "38 snowmaking hrs in last 3 nights",
         "15/20 runs open now"
       ]
     }
@@ -63,6 +63,8 @@
       "town": "Banner Elk",
       "summitFt": 5300,
       "region": "nc",
+      "lat": 36.1286,
+      "lon": -81.8636,
       "drives": {
         "Raleigh": "about 3h 45m",
         "Annapolis": "about 7h 45m"
@@ -70,8 +72,12 @@
       "reportUrl": "https://www.skisugar.com/",
       "onTheSnowUrl": "https://www.onthesnow.com/north-carolina/sugar-mountain-resort/skireport",
       "errors": [],
+      "nws": {
+        "grid": "https://api.weather.gov/gridpoints/GSP/78,101",
+        "text": "https://api.weather.gov/gridpoints/GSP/78,101/forecast"
+      },
       "forecast": {
-        "updated": "2026-12-29T06:23:20+00:00",
+        "updated": "2026-12-29T11:13:41+00:00",
         "days": [
           {
             "date": "2026-12-29",
@@ -79,18 +85,18 @@
             "snowDuringSkiIn": 0.4,
             "freshIn": 0,
             "hiF": 27,
-            "loF": 26,
-            "snowmakingHrs": 14,
-            "snowmakingHrs3Nights": 14,
+            "loF": 25,
+            "snowmakingHrs": 9,
+            "snowmakingHrs3Nights": 9,
             "rainHours": 0,
             "maxGustMph": 31,
             "forecast": "Mostly Cloudy then Patchy Fog",
             "forecastDetail": "Patchy fog and a slight chance of snow between 1pm and 2pm, then a chance of snow and patchy fog. Mostly cloudy, with a high near 27. West northwest wind 5 to 22 mph, with gusts as high as 33 mph. Chance of precipitation is 50%. New snow accumulation of less than one inch possible.",
             "nightBefore": null,
-            "score": 38,
+            "score": 34,
             "label": "Fair",
             "reasons": [
-              "14 snowmaking hrs in last 3 nights",
+              "9 snowmaking hrs in last 3 nights",
               "10/20 runs open now"
             ]
           },
@@ -102,17 +108,17 @@
             "hiF": 25,
             "loF": 21,
             "snowmakingHrs": 15,
-            "snowmakingHrs3Nights": 29,
+            "snowmakingHrs3Nights": 24,
             "rainHours": 0,
             "maxGustMph": 25,
             "forecast": "Sunny",
             "forecastDetail": "Sunny, with a high near 26. Northwest wind 12 to 21 mph, with gusts as high as 30 mph.",
-            "nightBefore": "Mostly Cloudy",
-            "score": 57,
+            "nightBefore": "Chance Light Snow then Patchy Fog",
+            "score": 53,
             "label": "Good",
             "reasons": [
               "0.9\" fresh snow on a solid base",
-              "29 snowmaking hrs in last 3 nights",
+              "24 snowmaking hrs in last 3 nights",
               "10/20 runs open now"
             ]
           },
@@ -124,17 +130,17 @@
             "hiF": 34,
             "loF": 15,
             "snowmakingHrs": 15,
-            "snowmakingHrs3Nights": 44,
+            "snowmakingHrs3Nights": 39,
             "rainHours": 0,
             "maxGustMph": 6,
             "forecast": "Sunny",
-            "forecastDetail": "Sunny, with a high near 34.",
+            "forecastDetail": "Sunny, with a high near 34. West wind 1 to 7 mph.",
             "nightBefore": "Partly Cloudy",
             "score": 59,
             "label": "Good",
             "reasons": [
               "0.9\" fresh snow on a solid base",
-              "44 snowmaking hrs in last 3 nights",
+              "39 snowmaking hrs in last 3 nights",
               "10/20 runs open now"
             ]
           },
@@ -213,7 +219,7 @@
             "rainHours": 0,
             "maxGustMph": 18,
             "forecast": "Chance Light Snow",
-            "forecastDetail": "A chance of snow between 7am and 4pm, then a chance of rain and snow. Partly sunny, with a high near 34.",
+            "forecastDetail": "A chance of snow between 7am and 4pm, then a chance of rain and snow. Partly sunny, with a high near 34. Chance of precipitation is 40%.",
             "nightBefore": "Mostly Cloudy",
             "score": 47,
             "label": "Fair",
@@ -235,7 +241,7 @@
             "maxGustMph": 14,
             "forecast": null,
             "forecastDetail": null,
-            "nightBefore": null,
+            "nightBefore": "Rain And Snow Likely",
             "score": 48,
             "label": "Fair",
             "reasons": [
@@ -247,14 +253,15 @@
       },
       "conditions": {
         "source": "OnTheSnow",
-        "updated": "2026-12-28",
-        "baseIn": 32,
         "liftsOpen": 5,
-        "liftsTotal": 7,
         "runsOpen": 10,
+        "baseIn": 33,
+        "summitIn": 63,
+        "lastStorm": "6\" on 12-27-2026",
+        "updated": "2026-12-29",
+        "liftsTotal": 7,
         "runsTotal": 20,
         "new24In": 0,
-        "summitIn": 62,
         "status": "open",
         "stale": false,
         "found": true
@@ -266,6 +273,8 @@
       "town": "Beech Mountain",
       "summitFt": 5506,
       "region": "nc",
+      "lat": 36.1878,
+      "lon": -81.8798,
       "drives": {
         "Raleigh": "about 3h 45m",
         "Annapolis": "about 8h"
@@ -273,8 +282,12 @@
       "reportUrl": "https://www.beechmountainresort.com/",
       "onTheSnowUrl": "https://www.onthesnow.com/north-carolina/ski-beech-mountain-resort/skireport",
       "errors": [],
+      "nws": {
+        "grid": "https://api.weather.gov/gridpoints/GSP/77,104",
+        "text": "https://api.weather.gov/gridpoints/GSP/77,104/forecast"
+      },
       "forecast": {
-        "updated": "2026-12-29T06:23:20+00:00",
+        "updated": "2026-12-29T11:13:41+00:00",
         "days": [
           {
             "date": "2026-12-29",
@@ -282,18 +295,18 @@
             "snowDuringSkiIn": 0.7,
             "freshIn": 0,
             "hiF": 26,
-            "loF": 23,
-            "snowmakingHrs": 14,
-            "snowmakingHrs3Nights": 14,
+            "loF": 24,
+            "snowmakingHrs": 7,
+            "snowmakingHrs3Nights": 7,
             "rainHours": 0,
             "maxGustMph": 31,
             "forecast": "Mostly Cloudy then Patchy Fog",
-            "forecastDetail": "Patchy fog between noon and 1pm, then patchy fog and a slight chance of snow between 1pm and 2pm, then snow likely and patchy fog. Mostly cloudy, with a high near 26. West northwest wind 5 to 22 mph, with gusts as high as 33 mph. Chance of precipitation is 60%. New snow accumulation of around one inch possible.",
+            "forecastDetail": "Patchy fog and a slight chance of snow between 1pm and 2pm, then snow likely and patchy fog. Mostly cloudy, with a high near 26. West northwest wind 5 to 22 mph, with gusts as high as 33 mph. Chance of precipitation is 60%. New snow accumulation of around one inch possible.",
             "nightBefore": null,
-            "score": 41,
+            "score": 36,
             "label": "Fair",
             "reasons": [
-              "14 snowmaking hrs in last 3 nights",
+              "little snowmaking weather",
               "10/17 runs open now"
             ]
           },
@@ -305,17 +318,17 @@
             "hiF": 22,
             "loF": 18,
             "snowmakingHrs": 15,
-            "snowmakingHrs3Nights": 29,
+            "snowmakingHrs3Nights": 22,
             "rainHours": 0,
             "maxGustMph": 26,
             "forecast": "Patchy Fog then Mostly Sunny",
             "forecastDetail": "Patchy fog before 7am. Mostly sunny, with a high near 22. Northwest wind 10 to 21 mph, with gusts as high as 31 mph.",
-            "nightBefore": "Cloudy",
-            "score": 63,
+            "nightBefore": "Chance Light Snow",
+            "score": 57,
             "label": "Good",
             "reasons": [
               "1.3\" fresh snow on a solid base",
-              "29 snowmaking hrs in last 3 nights",
+              "22 snowmaking hrs in last 3 nights",
               "10/17 runs open now"
             ]
           },
@@ -327,17 +340,17 @@
             "hiF": 32,
             "loF": 12,
             "snowmakingHrs": 15,
-            "snowmakingHrs3Nights": 44,
+            "snowmakingHrs3Nights": 37,
             "rainHours": 0,
             "maxGustMph": 5,
             "forecast": "Sunny",
-            "forecastDetail": "Sunny, with a high near 32.",
+            "forecastDetail": "Sunny, with a high near 32. West wind 1 to 6 mph.",
             "nightBefore": "Partly Cloudy",
             "score": 65,
             "label": "Good",
             "reasons": [
               "1.3\" fresh snow on a solid base",
-              "44 snowmaking hrs in last 3 nights",
+              "37 snowmaking hrs in last 3 nights",
               "10/17 runs open now"
             ]
           },
@@ -416,7 +429,7 @@
             "rainHours": 0,
             "maxGustMph": 22,
             "forecast": "Chance Light Snow",
-            "forecastDetail": "A chance of snow after 7am. Partly sunny, with a high near 33. Little or no snow accumulation expected.",
+            "forecastDetail": "A chance of snow after 7am. Partly sunny, with a high near 33. Chance of precipitation is 40%. Little or no snow accumulation expected.",
             "nightBefore": "Mostly Cloudy",
             "score": 52,
             "label": "Good",
@@ -438,7 +451,7 @@
             "maxGustMph": 18,
             "forecast": null,
             "forecastDetail": null,
-            "nightBefore": null,
+            "nightBefore": "Rain And Snow Likely",
             "score": 54,
             "label": "Good",
             "reasons": [
@@ -470,6 +483,8 @@
       "town": "Blowing Rock",
       "summitFt": 4000,
       "region": "nc",
+      "lat": 36.1745,
+      "lon": -81.663,
       "drives": {
         "Raleigh": "about 3h 30m",
         "Annapolis": "about 7h 30m"
@@ -477,27 +492,31 @@
       "reportUrl": "https://appskimtn.com/",
       "onTheSnowUrl": "https://www.onthesnow.com/north-carolina/appalachian-ski-mtn/skireport",
       "errors": [],
+      "nws": {
+        "grid": "https://api.weather.gov/gridpoints/RNK/18,14",
+        "text": "https://api.weather.gov/gridpoints/RNK/18,14/forecast"
+      },
       "forecast": {
-        "updated": "2026-12-29T06:00:31+00:00",
+        "updated": "2026-12-29T12:30:37+00:00",
         "days": [
           {
             "date": "2026-12-29",
-            "snowDayIn": 0,
-            "snowDuringSkiIn": 0,
+            "snowDayIn": 0.2,
+            "snowDuringSkiIn": 0.1,
             "freshIn": 0,
-            "hiF": 31,
-            "loF": 26,
-            "snowmakingHrs": 9,
-            "snowmakingHrs3Nights": 9,
+            "hiF": 32,
+            "loF": 28,
+            "snowmakingHrs": 8,
+            "snowmakingHrs3Nights": 8,
             "rainHours": 0,
             "maxGustMph": 32,
             "forecast": "Partly Sunny then Chance Light Snow",
-            "forecastDetail": "A chance of snow after 3pm. Partly sunny, with a high near 32. Northwest wind 5 to 17 mph, with gusts as high as 35 mph. Chance of precipitation is 40%.",
+            "forecastDetail": "A chance of snow after 1pm. Partly sunny, with a high near 32. West wind 3 to 18 mph, with gusts as high as 35 mph. Chance of precipitation is 40%. New snow accumulation of less than half an inch possible.",
             "nightBefore": null,
-            "score": 38,
+            "score": 37,
             "label": "Fair",
             "reasons": [
-              "9 snowmaking hrs in last 3 nights",
+              "8 snowmaking hrs in last 3 nights",
               "7/9 runs open now"
             ]
           },
@@ -505,20 +524,20 @@
             "date": "2026-12-30",
             "snowDayIn": 0,
             "snowDuringSkiIn": 0,
-            "freshIn": 0,
-            "hiF": 31,
-            "loF": 22,
+            "freshIn": 0.2,
+            "hiF": 34,
+            "loF": 25,
             "snowmakingHrs": 15,
-            "snowmakingHrs3Nights": 24,
+            "snowmakingHrs3Nights": 23,
             "rainHours": 0,
-            "maxGustMph": 30,
+            "maxGustMph": 29,
             "forecast": "Sunny",
-            "forecastDetail": "Sunny, with a high near 31. Northwest wind 9 to 16 mph, with gusts as high as 32 mph.",
-            "nightBefore": "Mostly Cloudy",
-            "score": 50,
+            "forecastDetail": "Sunny, with a high near 34. Northwest wind 12 to 17 mph, with gusts as high as 32 mph.",
+            "nightBefore": "Chance Light Snow then Mostly Cloudy",
+            "score": 51,
             "label": "Good",
             "reasons": [
-              "24 snowmaking hrs in last 3 nights",
+              "23 snowmaking hrs in last 3 nights",
               "7/9 runs open now"
             ]
           },
@@ -526,20 +545,20 @@
             "date": "2026-12-31",
             "snowDayIn": 0,
             "snowDuringSkiIn": 0,
-            "freshIn": 0,
-            "hiF": 39,
-            "loF": 19,
+            "freshIn": 0.2,
+            "hiF": 38,
+            "loF": 18,
             "snowmakingHrs": 15,
-            "snowmakingHrs3Nights": 39,
+            "snowmakingHrs3Nights": 38,
             "rainHours": 0,
-            "maxGustMph": 6,
+            "maxGustMph": 7,
             "forecast": "Sunny",
-            "forecastDetail": "Sunny, with a high near 38.",
+            "forecastDetail": "Sunny, with a high near 38. West wind 1 to 6 mph.",
             "nightBefore": "Mostly Clear",
-            "score": 56,
+            "score": 58,
             "label": "Good",
             "reasons": [
-              "39 snowmaking hrs in last 3 nights",
+              "38 snowmaking hrs in last 3 nights",
               "7/9 runs open now"
             ]
           },
@@ -548,8 +567,8 @@
             "snowDayIn": 0,
             "snowDuringSkiIn": 0,
             "freshIn": 0,
-            "hiF": 40,
-            "loF": 25,
+            "hiF": 41,
+            "loF": 23,
             "snowmakingHrs": 15,
             "snowmakingHrs3Nights": 45,
             "rainHours": 0,
@@ -557,10 +576,11 @@
             "forecast": "Mostly Sunny",
             "forecastDetail": "Mostly sunny, with a high near 41.",
             "nightBefore": "Mostly Clear",
-            "score": 56,
-            "label": "Good",
+            "score": 48,
+            "label": "Fair",
             "reasons": [
               "45 snowmaking hrs in last 3 nights",
+              "mild (high 41°), softer snow",
               "7/9 runs open now"
             ]
           },
@@ -569,19 +589,20 @@
             "snowDayIn": 0,
             "snowDuringSkiIn": 0,
             "freshIn": 0,
-            "hiF": 38,
-            "loF": 31,
+            "hiF": 41,
+            "loF": 32,
             "snowmakingHrs": 0,
             "snowmakingHrs3Nights": 30,
             "rainHours": 0,
-            "maxGustMph": 15,
+            "maxGustMph": 13,
             "forecast": "Chance Light Rain then Partly Sunny",
             "forecastDetail": "A chance of rain before 7am. Partly sunny, with a high near 41. Chance of precipitation is 40%.",
             "nightBefore": "Chance Rain And Snow",
-            "score": 55,
-            "label": "Good",
+            "score": 47,
+            "label": "Fair",
             "reasons": [
               "30 snowmaking hrs in last 3 nights",
+              "mild (high 41°), softer snow",
               "7/9 runs open now"
             ]
           },
@@ -590,19 +611,19 @@
             "snowDayIn": 0,
             "snowDuringSkiIn": 0,
             "freshIn": 0,
-            "hiF": 40,
-            "loF": 27,
-            "snowmakingHrs": 9,
-            "snowmakingHrs3Nights": 24,
+            "hiF": 39,
+            "loF": 26,
+            "snowmakingHrs": 11,
+            "snowmakingHrs3Nights": 26,
             "rainHours": 0,
-            "maxGustMph": 9,
+            "maxGustMph": 8,
             "forecast": "Mostly Sunny",
             "forecastDetail": "Mostly sunny, with a high near 39.",
             "nightBefore": "Partly Cloudy",
-            "score": 50,
+            "score": 51,
             "label": "Good",
             "reasons": [
-              "24 snowmaking hrs in last 3 nights",
+              "26 snowmaking hrs in last 3 nights",
               "7/9 runs open now"
             ]
           },
@@ -611,19 +632,41 @@
             "snowDayIn": 0,
             "snowDuringSkiIn": 0,
             "freshIn": 0,
-            "hiF": 36,
-            "loF": 29,
-            "snowmakingHrs": 9,
-            "snowmakingHrs3Nights": 18,
+            "hiF": 34,
+            "loF": 26,
+            "snowmakingHrs": 14,
+            "snowmakingHrs3Nights": 25,
             "rainHours": 0,
-            "maxGustMph": 16,
+            "maxGustMph": 15,
             "forecast": "Slight Chance Light Snow",
-            "forecastDetail": "A slight chance of snow between 7am and 1pm, then a chance of rain and snow. Partly sunny, with a high near 35.",
+            "forecastDetail": "A slight chance of snow between 7am and 1pm, then a chance of rain and snow. Partly sunny, with a high near 35. Chance of precipitation is 40%.",
             "nightBefore": "Partly Cloudy",
-            "score": 45,
+            "score": 51,
+            "label": "Good",
+            "reasons": [
+              "25 snowmaking hrs in last 3 nights",
+              "7/9 runs open now"
+            ]
+          },
+          {
+            "date": "2027-01-05",
+            "snowDayIn": 0,
+            "snowDuringSkiIn": 0,
+            "freshIn": 0,
+            "hiF": 41,
+            "loF": 31,
+            "snowmakingHrs": 0,
+            "snowmakingHrs3Nights": 25,
+            "rainHours": 0,
+            "maxGustMph": 10,
+            "forecast": null,
+            "forecastDetail": null,
+            "nightBefore": "Rain And Snow Likely",
+            "score": 43,
             "label": "Fair",
             "reasons": [
-              "18 snowmaking hrs in last 3 nights",
+              "25 snowmaking hrs in last 3 nights",
+              "mild (high 41°), softer snow",
               "7/9 runs open now"
             ]
           }
@@ -631,7 +674,7 @@
       },
       "conditions": {
         "source": "OnTheSnow",
-        "updated": "2026-12-28",
+        "updated": "2026-12-29",
         "baseIn": 24,
         "liftsOpen": 6,
         "liftsTotal": 6,
@@ -651,6 +694,8 @@
       "town": "Mars Hill",
       "summitFt": 4700,
       "region": "nc",
+      "lat": 36.004,
+      "lon": -82.497,
       "drives": {
         "Raleigh": "about 4h 15m",
         "Annapolis": "about 7h 30m"
@@ -658,8 +703,12 @@
       "reportUrl": "https://hatleypointe.com/slope-report/",
       "onTheSnowUrl": "https://www.onthesnow.com/north-carolina/wolf-ridge-ski-resort/skireport",
       "errors": [],
+      "nws": {
+        "grid": "https://api.weather.gov/gridpoints/MRX/122,58",
+        "text": "https://api.weather.gov/gridpoints/MRX/122,58/forecast"
+      },
       "forecast": {
-        "updated": "2026-12-29T06:26:02+00:00",
+        "updated": "2026-12-29T11:36:00+00:00",
         "days": [
           {
             "date": "2026-12-29",
@@ -667,18 +716,18 @@
             "snowDuringSkiIn": 0.7,
             "freshIn": 0,
             "hiF": 29,
-            "loF": 25,
-            "snowmakingHrs": 11,
-            "snowmakingHrs3Nights": 11,
+            "loF": 28,
+            "snowmakingHrs": 4,
+            "snowmakingHrs3Nights": 4,
             "rainHours": 0,
             "maxGustMph": 25,
             "forecast": "Mostly Cloudy then Snow Showers",
             "forecastDetail": "Snow showers after noon. Mostly cloudy, with a high near 29. West wind 0 to 10 mph, with gusts as high as 30 mph. Chance of precipitation is 90%. New snow accumulation of around one inch possible.",
             "nightBefore": null,
-            "score": 40,
+            "score": 34,
             "label": "Fair",
             "reasons": [
-              "11 snowmaking hrs in last 3 nights",
+              "little snowmaking weather",
               "13/21 runs open now"
             ]
           },
@@ -690,17 +739,17 @@
             "hiF": 30,
             "loF": 23,
             "snowmakingHrs": 15,
-            "snowmakingHrs3Nights": 26,
+            "snowmakingHrs3Nights": 19,
             "rainHours": 0,
             "maxGustMph": 13,
             "forecast": "Mostly Sunny",
-            "forecastDetail": "Mostly sunny, with a high near 30. Northwest wind 0 to 5 mph.",
-            "nightBefore": "Cloudy",
-            "score": 60,
+            "forecastDetail": "Mostly sunny. High near 30, with temperatures falling to around 26 in the afternoon. Northwest wind 0 to 5 mph.",
+            "nightBefore": "Chance Snow Showers then Mostly Cloudy",
+            "score": 55,
             "label": "Good",
             "reasons": [
               "1.2\" fresh snow on a solid base",
-              "26 snowmaking hrs in last 3 nights",
+              "19 snowmaking hrs in last 3 nights",
               "13/21 runs open now"
             ]
           },
@@ -712,7 +761,7 @@
             "hiF": 39,
             "loF": 17,
             "snowmakingHrs": 15,
-            "snowmakingHrs3Nights": 41,
+            "snowmakingHrs3Nights": 34,
             "rainHours": 0,
             "maxGustMph": 3,
             "forecast": "Sunny",
@@ -722,7 +771,7 @@
             "label": "Good",
             "reasons": [
               "1.2\" fresh snow on a solid base",
-              "41 snowmaking hrs in last 3 nights",
+              "34 snowmaking hrs in last 3 nights",
               "13/21 runs open now"
             ]
           },
@@ -738,7 +787,7 @@
             "rainHours": 0,
             "maxGustMph": 7,
             "forecast": "Partly Sunny",
-            "forecastDetail": "Partly sunny, with a high near 40.",
+            "forecastDetail": "Partly sunny, with a high near 40. Southwest wind around 0 mph.",
             "nightBefore": "Mostly Clear",
             "score": 52,
             "label": "Good",
@@ -802,7 +851,7 @@
             "rainHours": 0,
             "maxGustMph": 21,
             "forecast": "Chance Snow Showers",
-            "forecastDetail": "A chance of snow showers between 7am and 10am, then a chance of rain and snow showers. Mostly cloudy, with a high near 40.",
+            "forecastDetail": "A chance of snow showers between 7am and 10am, then a chance of rain and snow showers. Mostly cloudy, with a high near 40. Chance of precipitation is 50%.",
             "nightBefore": "Mostly Cloudy",
             "score": 48,
             "label": "Fair",
@@ -824,7 +873,7 @@
             "maxGustMph": 16,
             "forecast": null,
             "forecastDetail": null,
-            "nightBefore": null,
+            "nightBefore": "Rain And Snow Showers Likely",
             "score": 40,
             "label": "Fair",
             "reasons": [
@@ -857,6 +906,8 @@
       "town": "Maggie Valley",
       "summitFt": 5400,
       "region": "nc",
+      "lat": 35.563,
+      "lon": -83.09,
       "drives": {
         "Raleigh": "about 4h 15m",
         "Annapolis": "about 8h"
@@ -864,27 +915,31 @@
       "reportUrl": "https://cataloochee.com/",
       "onTheSnowUrl": "https://www.onthesnow.com/north-carolina/cataloochee-ski-area/skireport",
       "errors": [],
+      "nws": {
+        "grid": "https://api.weather.gov/gridpoints/GSP/36,72",
+        "text": "https://api.weather.gov/gridpoints/GSP/36,72/forecast"
+      },
       "forecast": {
-        "updated": "2026-12-28T22:18:34+00:00",
+        "updated": "2026-12-29T11:13:41+00:00",
         "days": [
           {
             "date": "2026-12-29",
-            "snowDayIn": 0.1,
-            "snowDuringSkiIn": 0,
+            "snowDayIn": 0.3,
+            "snowDuringSkiIn": 0.2,
             "freshIn": 0,
-            "hiF": 29,
-            "loF": 24,
-            "snowmakingHrs": 15,
-            "snowmakingHrs3Nights": 15,
+            "hiF": 28,
+            "loF": 25,
+            "snowmakingHrs": 8,
+            "snowmakingHrs3Nights": 8,
             "rainHours": 0,
-            "maxGustMph": 25,
-            "forecast": "Partly Sunny then Chance Light Snow",
-            "forecastDetail": "A chance of snow after 1pm. Partly sunny, with a high near 28. West northwest wind 3 to 12 mph, with gusts as high as 26 mph. Chance of precipitation is 30%. New snow accumulation of less than half an inch possible.",
+            "maxGustMph": 26,
+            "forecast": "Mostly Cloudy then Chance Light Snow",
+            "forecastDetail": "A chance of snow after 1pm. Mostly cloudy, with a high near 29. West northwest wind 3 to 12 mph, with gusts as high as 26 mph. Chance of precipitation is 30%. New snow accumulation of less than half an inch possible.",
             "nightBefore": null,
-            "score": 40,
+            "score": 36,
             "label": "Fair",
             "reasons": [
-              "15 snowmaking hrs in last 3 nights",
+              "8 snowmaking hrs in last 3 nights",
               "12/18 runs open now"
             ]
           },
@@ -892,20 +947,20 @@
             "date": "2026-12-30",
             "snowDayIn": 0,
             "snowDuringSkiIn": 0,
-            "freshIn": 0.1,
+            "freshIn": 0.3,
             "hiF": 33,
-            "loF": 22,
+            "loF": 20,
             "snowmakingHrs": 15,
-            "snowmakingHrs3Nights": 30,
+            "snowmakingHrs3Nights": 23,
             "rainHours": 0,
-            "maxGustMph": 13,
+            "maxGustMph": 12,
             "forecast": "Mostly Sunny",
             "forecastDetail": "Mostly sunny, with a high near 34. North northwest wind 3 to 7 mph.",
-            "nightBefore": "Mostly Cloudy",
-            "score": 53,
-            "label": "Good",
+            "nightBefore": "Slight Chance Light Snow then Mostly Cloudy",
+            "score": 49,
+            "label": "Fair",
             "reasons": [
-              "30 snowmaking hrs in last 3 nights",
+              "23 snowmaking hrs in last 3 nights",
               "12/18 runs open now"
             ]
           },
@@ -913,20 +968,21 @@
             "date": "2026-12-31",
             "snowDayIn": 0,
             "snowDuringSkiIn": 0,
-            "freshIn": 0.1,
-            "hiF": 40,
-            "loF": 21,
+            "freshIn": 0.3,
+            "hiF": 41,
+            "loF": 18,
             "snowmakingHrs": 15,
-            "snowmakingHrs3Nights": 45,
+            "snowmakingHrs3Nights": 38,
             "rainHours": 0,
-            "maxGustMph": 5,
+            "maxGustMph": 3,
             "forecast": "Sunny",
-            "forecastDetail": "Sunny, with a high near 41.",
+            "forecastDetail": "Sunny, with a high near 41. West southwest wind around 3 mph.",
             "nightBefore": "Partly Cloudy",
-            "score": 56,
-            "label": "Good",
+            "score": 49,
+            "label": "Fair",
             "reasons": [
-              "45 snowmaking hrs in last 3 nights",
+              "38 snowmaking hrs in last 3 nights",
+              "mild (high 41°), softer snow",
               "12/18 runs open now"
             ]
           },
@@ -936,11 +992,11 @@
             "snowDuringSkiIn": 0,
             "freshIn": 0,
             "hiF": 41,
-            "loF": 27,
+            "loF": 25,
             "snowmakingHrs": 15,
             "snowmakingHrs3Nights": 45,
             "rainHours": 0,
-            "maxGustMph": 9,
+            "maxGustMph": 7,
             "forecast": "Partly Sunny",
             "forecastDetail": "Partly sunny, with a high near 41.",
             "nightBefore": "Mostly Clear",
@@ -957,19 +1013,20 @@
             "snowDayIn": 0,
             "snowDuringSkiIn": 0,
             "freshIn": 0,
-            "hiF": 40,
-            "loF": 32,
+            "hiF": 42,
+            "loF": 33,
             "snowmakingHrs": 0,
             "snowmakingHrs3Nights": 30,
             "rainHours": 0,
-            "maxGustMph": 9,
+            "maxGustMph": 8,
             "forecast": "Chance Light Snow then Partly Sunny",
             "forecastDetail": "A chance of snow before 7am. Partly sunny, with a high near 42. Chance of precipitation is 30%.",
             "nightBefore": "Chance Light Snow",
-            "score": 52,
-            "label": "Good",
+            "score": 44,
+            "label": "Fair",
             "reasons": [
               "30 snowmaking hrs in last 3 nights",
+              "mild (high 42°), softer snow",
               "12/18 runs open now"
             ]
           },
@@ -979,18 +1036,18 @@
             "snowDuringSkiIn": 0,
             "freshIn": 0,
             "hiF": 43,
-            "loF": 29,
-            "snowmakingHrs": 13,
-            "snowmakingHrs3Nights": 28,
+            "loF": 30,
+            "snowmakingHrs": 9,
+            "snowmakingHrs3Nights": 24,
             "rainHours": 0,
-            "maxGustMph": 8,
+            "maxGustMph": 7,
             "forecast": "Mostly Sunny",
             "forecastDetail": "Mostly sunny, with a high near 43.",
             "nightBefore": "Partly Cloudy",
-            "score": 43,
+            "score": 40,
             "label": "Fair",
             "reasons": [
-              "28 snowmaking hrs in last 3 nights",
+              "24 snowmaking hrs in last 3 nights",
               "mild (high 43°), softer snow",
               "12/18 runs open now"
             ]
@@ -1001,19 +1058,41 @@
             "snowDuringSkiIn": 0,
             "freshIn": 0,
             "hiF": 38,
-            "loF": 32,
-            "snowmakingHrs": 3,
-            "snowmakingHrs3Nights": 16,
+            "loF": 31,
+            "snowmakingHrs": 13,
+            "snowmakingHrs3Nights": 22,
             "rainHours": 4,
-            "maxGustMph": 18,
+            "maxGustMph": 17,
             "forecast": "Rain And Snow Likely",
-            "forecastDetail": "A chance of snow between 7am and 10am, then rain and snow likely. Mostly cloudy, with a high near 38.",
+            "forecastDetail": "A chance of snow between 7am and 10am, then rain and snow likely. Mostly cloudy, with a high near 38. Chance of precipitation is 60%.",
             "nightBefore": "Mostly Cloudy",
-            "score": 16,
+            "score": 21,
             "label": "Skip",
             "reasons": [
-              "16 snowmaking hrs in last 3 nights",
+              "22 snowmaking hrs in last 3 nights",
               "rain during the day",
+              "12/18 runs open now"
+            ]
+          },
+          {
+            "date": "2027-01-05",
+            "snowDayIn": 0,
+            "snowDuringSkiIn": 0,
+            "freshIn": 0,
+            "hiF": 43,
+            "loF": 35,
+            "snowmakingHrs": 0,
+            "snowmakingHrs3Nights": 22,
+            "rainHours": 0,
+            "maxGustMph": 15,
+            "forecast": null,
+            "forecastDetail": null,
+            "nightBefore": "Rain And Snow Likely",
+            "score": 38,
+            "label": "Fair",
+            "reasons": [
+              "22 snowmaking hrs in last 3 nights",
+              "mild (high 43°), softer snow",
               "12/18 runs open now"
             ]
           }
@@ -1021,6 +1100,7 @@
       },
       "conditions": {
         "source": "OnTheSnow",
+        "note": "We`re so excited to see everyone today and looking ahead as the 2026-2027 season is now certainly underway. We will continue snowmaking as temperatures allow, and are working hard to get more terrain opened for you as quickly as possible. As we head into…",
         "updated": "2026-12-28",
         "baseIn": 22,
         "liftsOpen": 5,
@@ -1040,6 +1120,8 @@
       "town": "McGaheysville, VA",
       "summitFt": 2925,
       "region": "other",
+      "lat": 38.409,
+      "lon": -78.745,
       "drives": {
         "Raleigh": "about 4h 15m",
         "Annapolis": "about 2h 45m"
@@ -1047,8 +1129,12 @@
       "reportUrl": "https://www.massresort.com/",
       "onTheSnowUrl": "https://www.onthesnow.com/virginia/massanutten/skireport",
       "errors": [],
+      "nws": {
+        "grid": "https://api.weather.gov/gridpoints/LWX/40,42",
+        "text": "https://api.weather.gov/gridpoints/LWX/40,42/forecast"
+      },
       "forecast": {
-        "updated": "2026-12-29T06:23:04+00:00",
+        "updated": "2026-12-29T11:53:16+00:00",
         "days": [
           {
             "date": "2026-12-29",
@@ -1056,15 +1142,15 @@
             "snowDuringSkiIn": 0,
             "freshIn": 0,
             "hiF": 39,
-            "loF": 28,
-            "snowmakingHrs": 1,
-            "snowmakingHrs3Nights": 1,
+            "loF": 32,
+            "snowmakingHrs": 0,
+            "snowmakingHrs3Nights": 0,
             "rainHours": 0,
             "maxGustMph": 5,
             "forecast": "Partly Sunny then Slight Chance Light Rain",
-            "forecastDetail": "A slight chance of rain after 5pm. Partly sunny, with a high near 40. Northwest wind 0 to 5 mph. Chance of precipitation is 20%. New rainfall amounts less than a tenth of an inch possible.",
+            "forecastDetail": "A slight chance of rain after 5pm. Partly sunny, with a high near 40. North wind around 1 mph. Chance of precipitation is 20%. New rainfall amounts less than a tenth of an inch possible.",
             "nightBefore": null,
-            "score": 22,
+            "score": 21,
             "label": "Skip",
             "reasons": [
               "little snowmaking weather",
@@ -1079,13 +1165,13 @@
             "hiF": 36,
             "loF": 27,
             "snowmakingHrs": 6,
-            "snowmakingHrs3Nights": 7,
+            "snowmakingHrs3Nights": 6,
             "rainHours": 0,
             "maxGustMph": 12,
             "forecast": "Sunny",
             "forecastDetail": "Sunny, with a high near 36. Northwest wind around 5 mph.",
-            "nightBefore": "Mostly Clear",
-            "score": 27,
+            "nightBefore": "Chance Rain And Snow then Partly Cloudy",
+            "score": 26,
             "label": "Skip",
             "reasons": [
               "little snowmaking weather",
@@ -1100,16 +1186,16 @@
             "hiF": 36,
             "loF": 21,
             "snowmakingHrs": 15,
-            "snowmakingHrs3Nights": 22,
+            "snowmakingHrs3Nights": 21,
             "rainHours": 0,
             "maxGustMph": 3,
             "forecast": "Sunny",
-            "forecastDetail": "Sunny, with a high near 36.",
+            "forecastDetail": "Sunny, with a high near 36. Wind around 0 mph.",
             "nightBefore": "Mostly Clear",
-            "score": 39,
+            "score": 38,
             "label": "Fair",
             "reasons": [
-              "22 snowmaking hrs in last 3 nights",
+              "21 snowmaking hrs in last 3 nights",
               "7/23 runs open now"
             ]
           },
@@ -1210,7 +1296,7 @@
             "maxGustMph": 7,
             "forecast": null,
             "forecastDetail": null,
-            "nightBefore": null,
+            "nightBefore": "Chance Rain And Snow",
             "score": 33,
             "label": "Fair",
             "reasons": [
@@ -1223,7 +1309,6 @@
       },
       "conditions": {
         "source": "OnTheSnow",
-        "note": "December 28: Our teams are working hard to get the Resort fully operational following last night’s winter storm. Please be patient with any delayed openings. The Ice Rink will be closed today due to a downed tree. Check local road conditions before heading…",
         "updated": "2026-12-28",
         "baseIn": 9,
         "liftsOpen": 4,
@@ -1244,6 +1329,8 @@
       "town": "Ghent, WV",
       "summitFt": 3600,
       "region": "other",
+      "lat": 37.581,
+      "lon": -81.113,
       "drives": {
         "Raleigh": "about 3h 45m",
         "Annapolis": "about 6h"
@@ -1251,24 +1338,28 @@
       "reportUrl": "https://www.winterplace.com/",
       "onTheSnowUrl": "https://www.onthesnow.com/west-virginia/winterplace-ski-resort/skireport",
       "errors": [],
+      "nws": {
+        "grid": "https://api.weather.gov/gridpoints/RNK/31,79",
+        "text": "https://api.weather.gov/gridpoints/RNK/31,79/forecast"
+      },
       "forecast": {
-        "updated": "2026-12-29T06:00:31+00:00",
+        "updated": "2026-12-29T12:30:37+00:00",
         "days": [
           {
             "date": "2026-12-29",
-            "snowDayIn": 0.3,
-            "snowDuringSkiIn": 0.1,
+            "snowDayIn": 0.7,
+            "snowDuringSkiIn": 0.3,
             "freshIn": 0,
-            "hiF": 28,
-            "loF": 29,
-            "snowmakingHrs": 0,
-            "snowmakingHrs3Nights": 0,
+            "hiF": 29,
+            "loF": 28,
+            "snowmakingHrs": 1,
+            "snowmakingHrs3Nights": 1,
             "rainHours": 0,
             "maxGustMph": 22,
             "forecast": "Cloudy then Chance Light Snow",
-            "forecastDetail": "A chance of snow between 1pm and 2pm, then a chance of snow and a slight chance of freezing rain. Cloudy, with a high near 29. Northwest wind 3 to 13 mph, with gusts as high as 23 mph. Chance of precipitation is 50%. Little or no snow accumulation expected.",
+            "forecastDetail": "A chance of snow after noon. Cloudy, with a high near 29. Northwest wind 5 to 14 mph. Chance of precipitation is 30%. New snow accumulation of less than one inch possible.",
             "nightBefore": null,
-            "score": 26,
+            "score": 28,
             "label": "Skip",
             "reasons": [
               "little snowmaking weather",
@@ -1279,20 +1370,21 @@
             "date": "2026-12-30",
             "snowDayIn": 0,
             "snowDuringSkiIn": 0,
-            "freshIn": 0.3,
-            "hiF": 27,
-            "loF": 23,
+            "freshIn": 0.7,
+            "hiF": 28,
+            "loF": 24,
             "snowmakingHrs": 15,
-            "snowmakingHrs3Nights": 15,
+            "snowmakingHrs3Nights": 16,
             "rainHours": 0,
             "maxGustMph": 24,
-            "forecast": "Mostly Sunny",
-            "forecastDetail": "Mostly sunny, with a high near 28. Northwest wind 7 to 13 mph, with gusts as high as 25 mph.",
-            "nightBefore": "Cloudy",
-            "score": 41,
+            "forecast": "Partly Sunny",
+            "forecastDetail": "Partly sunny, with a high near 28. Northwest wind around 13 mph, with gusts as high as 25 mph.",
+            "nightBefore": "Chance Light Snow then Mostly Cloudy",
+            "score": 46,
             "label": "Fair",
             "reasons": [
-              "15 snowmaking hrs in last 3 nights",
+              "0.7\" fresh snow on a solid base",
+              "16 snowmaking hrs in last 3 nights",
               "15/28 runs open now"
             ]
           },
@@ -1300,20 +1392,21 @@
             "date": "2026-12-31",
             "snowDayIn": 0,
             "snowDuringSkiIn": 0,
-            "freshIn": 0.3,
+            "freshIn": 0.7,
             "hiF": 34,
-            "loF": 16,
+            "loF": 17,
             "snowmakingHrs": 15,
-            "snowmakingHrs3Nights": 30,
+            "snowmakingHrs3Nights": 31,
             "rainHours": 0,
             "maxGustMph": 6,
             "forecast": "Sunny",
-            "forecastDetail": "Sunny, with a high near 34.",
+            "forecastDetail": "Sunny, with a high near 34. West wind around 2 mph.",
             "nightBefore": "Partly Cloudy",
-            "score": 53,
+            "score": 58,
             "label": "Good",
             "reasons": [
-              "30 snowmaking hrs in last 3 nights",
+              "0.7\" fresh snow on a solid base",
+              "31 snowmaking hrs in last 3 nights",
               "15/28 runs open now"
             ]
           },
@@ -1322,12 +1415,12 @@
             "snowDayIn": 0,
             "snowDuringSkiIn": 0,
             "freshIn": 0,
-            "hiF": 36,
+            "hiF": 37,
             "loF": 22,
             "snowmakingHrs": 15,
             "snowmakingHrs3Nights": 45,
             "rainHours": 0,
-            "maxGustMph": 14,
+            "maxGustMph": 13,
             "forecast": "Partly Sunny",
             "forecastDetail": "Partly sunny, with a high near 37.",
             "nightBefore": "Mostly Clear",
@@ -1343,7 +1436,7 @@
             "snowDayIn": 0,
             "snowDuringSkiIn": 0,
             "freshIn": 0,
-            "hiF": 33,
+            "hiF": 34,
             "loF": 32,
             "snowmakingHrs": 0,
             "snowmakingHrs3Nights": 30,
@@ -1364,19 +1457,19 @@
             "snowDayIn": 0,
             "snowDuringSkiIn": 0,
             "freshIn": 0,
-            "hiF": 36,
+            "hiF": 37,
             "loF": 25,
-            "snowmakingHrs": 13,
-            "snowmakingHrs3Nights": 28,
+            "snowmakingHrs": 12,
+            "snowmakingHrs3Nights": 27,
             "rainHours": 0,
             "maxGustMph": 10,
             "forecast": "Mostly Sunny",
             "forecastDetail": "Mostly sunny, with a high near 37.",
             "nightBefore": "Mostly Cloudy",
-            "score": 48,
+            "score": 47,
             "label": "Fair",
             "reasons": [
-              "28 snowmaking hrs in last 3 nights",
+              "27 snowmaking hrs in last 3 nights",
               "15/28 runs open now"
             ]
           },
@@ -1386,18 +1479,40 @@
             "snowDuringSkiIn": 0,
             "freshIn": 0,
             "hiF": 37,
-            "loF": 27,
-            "snowmakingHrs": 12,
-            "snowmakingHrs3Nights": 25,
+            "loF": 26,
+            "snowmakingHrs": 14,
+            "snowmakingHrs3Nights": 26,
             "rainHours": 0,
             "maxGustMph": 23,
             "forecast": "Partly Sunny then Chance Rain And Snow",
-            "forecastDetail": "A chance of rain and snow after 1pm. Partly sunny, with a high near 38.",
+            "forecastDetail": "A chance of rain and snow after 1pm. Partly sunny, with a high near 38. Chance of precipitation is 30%.",
             "nightBefore": "Partly Cloudy",
-            "score": 46,
+            "score": 47,
             "label": "Fair",
             "reasons": [
-              "25 snowmaking hrs in last 3 nights",
+              "26 snowmaking hrs in last 3 nights",
+              "15/28 runs open now"
+            ]
+          },
+          {
+            "date": "2027-01-05",
+            "snowDayIn": 0,
+            "snowDuringSkiIn": 0,
+            "freshIn": 0,
+            "hiF": 42,
+            "loF": 34,
+            "snowmakingHrs": 0,
+            "snowmakingHrs3Nights": 26,
+            "rainHours": 0,
+            "maxGustMph": 20,
+            "forecast": null,
+            "forecastDetail": null,
+            "nightBefore": "Chance Rain And Snow then Rain And Snow Likely",
+            "score": 39,
+            "label": "Fair",
+            "reasons": [
+              "26 snowmaking hrs in last 3 nights",
+              "mild (high 42°), softer snow",
               "15/28 runs open now"
             ]
           }
@@ -1405,6 +1520,7 @@
       },
       "conditions": {
         "source": "OnTheSnow",
+        "note": "Slopes are now open for 2026/2027 season. Check the snow report for hours of operation & terrain updates! Snowtubing is now open 9am-9pm through January 3rd!",
         "updated": "2026-12-28",
         "baseIn": 35,
         "liftsOpen": 8,
@@ -1424,6 +1540,8 @@
       "town": "Snowshoe, WV",
       "summitFt": 4848,
       "region": "other",
+      "lat": 38.409,
+      "lon": -79.994,
       "drives": {
         "Raleigh": "about 6h",
         "Annapolis": "about 5h 30m"
@@ -1431,8 +1549,12 @@
       "reportUrl": "https://www.snowshoemtn.com/",
       "onTheSnowUrl": "https://www.onthesnow.com/west-virginia/snowshoe-mountain-resort/skireport",
       "errors": [],
+      "nws": {
+        "grid": "https://api.weather.gov/gridpoints/RLX/120,76",
+        "text": "https://api.weather.gov/gridpoints/RLX/120,76/forecast"
+      },
       "forecast": {
-        "updated": "2026-12-29T05:33:11+00:00",
+        "updated": "2026-12-29T11:48:07+00:00",
         "days": [
           {
             "date": "2026-12-29",
@@ -1440,18 +1562,18 @@
             "snowDuringSkiIn": 0.1,
             "freshIn": 0,
             "hiF": 28,
-            "loF": 24,
-            "snowmakingHrs": 12,
-            "snowmakingHrs3Nights": 12,
+            "loF": 25,
+            "snowmakingHrs": 9,
+            "snowmakingHrs3Nights": 9,
             "rainHours": 0,
             "maxGustMph": 21,
             "forecast": "Areas Of Fog",
-            "forecastDetail": "Areas of fog and a chance of freezing drizzle before 1pm, then patchy fog and a slight chance of snow between 1pm and 3pm, then a chance of snow and patchy fog. Mostly cloudy, with a high near 28. Northwest wind 5 to 14 mph, with gusts as high as 25 mph. Chance of precipitation is 50%. New snow accumulation of less than half an inch possible.",
+            "forecastDetail": "Areas of fog before 1pm, then patchy fog and a slight chance of snow between 1pm and 3pm, then a chance of snow and patchy fog. Mostly cloudy, with a high near 28. Northwest wind 5 to 14 mph, with gusts as high as 25 mph. Chance of precipitation is 50%. New snow accumulation of less than half an inch possible.",
             "nightBefore": null,
-            "score": 32,
+            "score": 30,
             "label": "Fair",
             "reasons": [
-              "12 snowmaking hrs in last 3 nights",
+              "9 snowmaking hrs in last 3 nights",
               "21/61 runs open now"
             ]
           },
@@ -1463,17 +1585,17 @@
             "hiF": 23,
             "loF": 20,
             "snowmakingHrs": 15,
-            "snowmakingHrs3Nights": 27,
+            "snowmakingHrs3Nights": 24,
             "rainHours": 0,
             "maxGustMph": 35,
             "forecast": "Patchy Fog then Partly Sunny",
             "forecastDetail": "Patchy fog before 10am. Partly sunny, with a high near 24. Northwest wind 12 to 21 mph, with gusts as high as 37 mph.",
-            "nightBefore": "Chance Freezing Drizzle",
-            "score": 63,
+            "nightBefore": "Light Snow Likely",
+            "score": 61,
             "label": "Good",
             "reasons": [
               "2\" fresh snow on a solid base",
-              "27 snowmaking hrs in last 3 nights",
+              "24 snowmaking hrs in last 3 nights",
               "21/61 runs open now"
             ]
           },
@@ -1485,17 +1607,17 @@
             "hiF": 32,
             "loF": 12,
             "snowmakingHrs": 15,
-            "snowmakingHrs3Nights": 42,
+            "snowmakingHrs3Nights": 39,
             "rainHours": 0,
             "maxGustMph": 9,
             "forecast": "Sunny",
-            "forecastDetail": "Sunny, with a high near 32.",
+            "forecastDetail": "Sunny, with a high near 32. West wind 2 to 8 mph.",
             "nightBefore": "Partly Cloudy",
             "score": 67,
             "label": "Good",
             "reasons": [
               "2\" fresh snow on a solid base",
-              "42 snowmaking hrs in last 3 nights",
+              "39 snowmaking hrs in last 3 nights",
               "21/61 runs open now"
             ]
           },
@@ -1527,17 +1649,17 @@
             "freshIn": 0,
             "hiF": 29,
             "loF": 27,
-            "snowmakingHrs": 11,
-            "snowmakingHrs3Nights": 41,
+            "snowmakingHrs": 15,
+            "snowmakingHrs3Nights": 45,
             "rainHours": 0,
-            "maxGustMph": 20,
-            "forecast": "Light Snow Likely",
-            "forecastDetail": "Snow likely. Mostly cloudy, with a high near 29. Chance of precipitation is 60%.",
-            "nightBefore": "Light Snow Likely",
+            "maxGustMph": 17,
+            "forecast": "Chance Light Snow",
+            "forecastDetail": "A chance of snow before 1pm. Mostly cloudy, with a high near 29. Chance of precipitation is 50%.",
+            "nightBefore": "Chance Light Snow",
             "score": 47,
             "label": "Fair",
             "reasons": [
-              "41 snowmaking hrs in last 3 nights",
+              "45 snowmaking hrs in last 3 nights",
               "21/61 runs open now"
             ]
           },
@@ -1547,18 +1669,18 @@
             "snowDuringSkiIn": 0,
             "freshIn": 0,
             "hiF": 34,
-            "loF": 18,
+            "loF": 17,
             "snowmakingHrs": 15,
-            "snowmakingHrs3Nights": 41,
+            "snowmakingHrs3Nights": 45,
             "rainHours": 0,
-            "maxGustMph": 9,
+            "maxGustMph": 8,
             "forecast": "Mostly Sunny",
             "forecastDetail": "Mostly sunny, with a high near 34.",
-            "nightBefore": "Slight Chance Light Snow then Mostly Cloudy",
+            "nightBefore": "Mostly Cloudy",
             "score": 47,
             "label": "Fair",
             "reasons": [
-              "41 snowmaking hrs in last 3 nights",
+              "45 snowmaking hrs in last 3 nights",
               "21/61 runs open now"
             ]
           },
@@ -1568,18 +1690,39 @@
             "snowDuringSkiIn": 0,
             "freshIn": 0,
             "hiF": 34,
-            "loF": 21,
+            "loF": 19,
             "snowmakingHrs": 15,
-            "snowmakingHrs3Nights": 41,
+            "snowmakingHrs3Nights": 45,
             "rainHours": 0,
             "maxGustMph": 15,
-            "forecast": "Chance Light Snow",
-            "forecastDetail": "A chance of snow after 7am. Partly sunny, with a high near 35.",
+            "forecast": "Mostly Sunny then Slight Chance Light Snow",
+            "forecastDetail": "A slight chance of snow after 1pm. Mostly sunny, with a high near 35.",
             "nightBefore": "Partly Cloudy",
             "score": 47,
             "label": "Fair",
             "reasons": [
-              "41 snowmaking hrs in last 3 nights",
+              "45 snowmaking hrs in last 3 nights",
+              "21/61 runs open now"
+            ]
+          },
+          {
+            "date": "2027-01-05",
+            "snowDayIn": 0,
+            "snowDuringSkiIn": 0,
+            "freshIn": 0,
+            "hiF": 37,
+            "loF": 28,
+            "snowmakingHrs": 14,
+            "snowmakingHrs3Nights": 44,
+            "rainHours": 0,
+            "maxGustMph": 15,
+            "forecast": null,
+            "forecastDetail": null,
+            "nightBefore": "Chance Light Snow",
+            "score": 47,
+            "label": "Fair",
+            "reasons": [
+              "44 snowmaking hrs in last 3 nights",
               "21/61 runs open now"
             ]
           }
@@ -1606,6 +1749,8 @@
       "town": "Davis, WV",
       "summitFt": 4268,
       "region": "other",
+      "lat": 39.044,
+      "lon": -79.41,
       "drives": {
         "Raleigh": "about 6h 15m",
         "Annapolis": "about 4h"
@@ -1613,8 +1758,12 @@
       "reportUrl": "https://www.timberlinemountain.com/",
       "onTheSnowUrl": "https://www.onthesnow.com/west-virginia/timberline-four-seasons/skireport",
       "errors": [],
+      "nws": {
+        "grid": "https://api.weather.gov/gridpoints/PBZ/105,6",
+        "text": "https://api.weather.gov/gridpoints/PBZ/105,6/forecast"
+      },
       "forecast": {
-        "updated": "2026-12-29T06:21:12+00:00",
+        "updated": "2026-12-29T12:33:18+00:00",
         "days": [
           {
             "date": "2026-12-29",
@@ -1622,18 +1771,18 @@
             "snowDuringSkiIn": 0.3,
             "freshIn": 0,
             "hiF": 30,
-            "loF": 26,
-            "snowmakingHrs": 9,
-            "snowmakingHrs3Nights": 9,
+            "loF": 27,
+            "snowmakingHrs": 8,
+            "snowmakingHrs3Nights": 8,
             "rainHours": 0,
             "maxGustMph": 14,
-            "forecast": "Mostly Cloudy then Chance Snow Showers",
-            "forecastDetail": "A chance of snow showers after 2pm. Mostly cloudy, with a high near 30. Northwest wind around 5 mph. Chance of precipitation is 50%. New snow accumulation of less than half an inch possible.",
+            "forecast": "Cloudy then Chance Snow Showers",
+            "forecastDetail": "A chance of snow showers after 2pm. Cloudy, with a high near 30. West wind 1 to 5 mph. Chance of precipitation is 50%. New snow accumulation of less than half an inch possible.",
             "nightBefore": null,
-            "score": 38,
+            "score": 37,
             "label": "Fair",
             "reasons": [
-              "9 snowmaking hrs in last 3 nights",
+              "8 snowmaking hrs in last 3 nights",
               "15/20 runs open now"
             ]
           },
@@ -1645,17 +1794,17 @@
             "hiF": 26,
             "loF": 22,
             "snowmakingHrs": 15,
-            "snowmakingHrs3Nights": 24,
+            "snowmakingHrs3Nights": 23,
             "rainHours": 0,
             "maxGustMph": 29,
             "forecast": "Partly Sunny",
             "forecastDetail": "Partly sunny, with a high near 26. West wind 7 to 12 mph, with gusts as high as 32 mph. New snow accumulation of less than half an inch possible.",
-            "nightBefore": "Mostly Cloudy",
-            "score": 61,
+            "nightBefore": "Snow Showers",
+            "score": 60,
             "label": "Good",
             "reasons": [
               "2.4\" fresh snow, counted at 50% (thin 12\" base)",
-              "24 snowmaking hrs in last 3 nights",
+              "23 snowmaking hrs in last 3 nights",
               "15/20 runs open now"
             ]
           },
@@ -1667,17 +1816,17 @@
             "hiF": 33,
             "loF": 14,
             "snowmakingHrs": 15,
-            "snowmakingHrs3Nights": 39,
+            "snowmakingHrs3Nights": 38,
             "rainHours": 0,
             "maxGustMph": 8,
             "forecast": "Sunny",
-            "forecastDetail": "Sunny, with a high near 33.",
+            "forecastDetail": "Sunny, with a high near 33. West wind around 2 mph.",
             "nightBefore": "Partly Cloudy",
-            "score": 73,
+            "score": 72,
             "label": "Go",
             "reasons": [
               "2.4\" fresh snow, counted at 50% (thin 12\" base)",
-              "39 snowmaking hrs in last 3 nights",
+              "38 snowmaking hrs in last 3 nights",
               "15/20 runs open now"
             ]
           },
@@ -1778,7 +1927,7 @@
             "maxGustMph": 13,
             "forecast": null,
             "forecastDetail": null,
-            "nightBefore": null,
+            "nightBefore": "Chance Light Snow",
             "score": 54,
             "label": "Good",
             "reasons": [

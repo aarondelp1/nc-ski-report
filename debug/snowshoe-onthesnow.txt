@@ -70,7 +70,7 @@ Su
 18"
 Mo
 28
-2"
+1"
 Today
 Tu
 29
@@ -80,13 +80,13 @@ Th
 31
 Fr
 1
+1"
 Sa
 2
 Su
 3
 Mo
 4
-1"
 Tu
 5
 Powder Alerts for Snowshoe Mountain
@@ -123,18 +123,18 @@ Temperature
 Wind
 Summit
 4,849'
-23° – 28°
-Feels like 16°
-Wind 6 mph N , Gusts 22 mph
-6 mph N
-Gusts 22 mph
+23° – 29°
+Feels like 15°
+Wind 5 mph N , Gusts 19 mph
+5 mph N
+Gusts 19 mph
 Base
 3,346'
-25° – 30°
-Feels like 21°
-Wind 4 mph N , Gusts 25 mph
+25° – 31°
+Feels like 20°
+Wind 4 mph N , Gusts 26 mph
 4 mph N
-Gusts 25 mph
+Gusts 26 mph
 Full forecast and hourly detail
 Ask about Snowshoe Mountain
 SkiGPT knows this resort’s report, forecast, terrain and season history.
@@ -174,9 +174,9 @@ Snow & Ski Conditions Snowshoe Mountain
 Snow Report Last Updated: Dec 28.
 The Snowshoe Mountain snow report for Dec 28 is a 50" snow depth with 6 of 14 lifts open. Please note ski conditions and snowfall at Snowshoe Mountain are sourced directly from the ski resort and are only recorded during the official ski season's opening to closing dates.
 Related News
-From North America to Verbier: Make Your Epic Pass Truly Epic
-Ski, Explore, and Experience Innsbruck All on One Pass
+16 Resorts, Endless Powder: Discover the Pure Magic of Skiing in Utah
 The Best Après-Ski Bars in America
+Trade Lift Lines for Laps in Snowmass
 The Best North America Ski Resorts for the Holidays
 Ski Pass Comparison: Ikon Pass vs. Epic Pass
 Contact OnTheSnow /

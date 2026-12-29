@@ -30,13 +30,13 @@ Snow Planner
 Lift Tickets
 Open · 9:00 AM to 4:30 PM
 Surface: Machine Made
-Snow Report Last Updated: Dec 28
-6" of fresh snow in the last three days. The largest snowfall is forecast Tuesday, Jan 5.
+Updated today
+6" of fresh snow in the last three days. Little or no snow is forecast over the next 7 days.
 0"
 new snow in 24 hr
-32–62"
+33–63"
 snow depth
-Base 32" · Summit 62"
+Base 33" · Summit 63"
 5 of 7
 lifts open
 10 of 20
@@ -48,7 +48,7 @@ Last 7 days
 8"
 Reported by the resort
 Next 7 days
-4"
+0"
 Dec 30 to Jan 5
 Reported
 Forecast · Select a day for details
@@ -81,7 +81,6 @@ Su
 3
 Mo
 4
-4"
 Tu
 5
 Powder Alerts for Sugar Mountain Resort
@@ -112,28 +111,24 @@ Night skiing
 View trail map
 On the mountain today
 Lifts 9:00 AM to 4:30 PM
-Summit gusts to 43 mph. Upper lifts may go on wind hold.
+Fog from base to summit
 Elevation
-Sky
 Temperature
 Wind
 Summit
 5,299'
-Fog
-0.2" of snow
-24° – 30°
-Feels like 10°
-Wind 13 mph NW , Gusts 43 mph
-13 mph NW
-Gusts 43 mph
+24° – 27°
+Feels like 9°
+Wind 12 mph NW , Gusts 38 mph
+12 mph NW
+Gusts 38 mph
 Base
 4,101'
-Sunny
-28° – 34°
-Feels like 16°
-Wind 9 mph NW , Gusts 43 mph
+28° – 31°
+Feels like 18°
+Wind 9 mph NW , Gusts 38 mph
 9 mph NW
-Gusts 43 mph
+Gusts 38 mph
 Full forecast and hourly detail
 Ask about Sugar Mountain Resort
 SkiGPT knows this resort’s report, forecast, terrain and season history.
@@ -163,12 +158,12 @@ Virginia
 Snowshoe Mountain
 West Virginia
 Snow & Ski Conditions Sugar Mountain Resort
-Snow Report Last Updated: Dec 28.
-The Sugar Mountain Resort snow report for Dec 28 is a 32" snow depth with 5 of 7 lifts open. Please note ski conditions and snowfall at Sugar Mountain Resort are sourced directly from the ski resort and are only recorded during the official ski season's opening to closing dates.
+Snow Report Last Updated: Dec 29.
+The Sugar Mountain Resort snow report for Dec 29 is a 33" snow depth with 5 of 7 lifts open. Please note ski conditions and snowfall at Sugar Mountain Resort are sourced directly from the ski resort and are only recorded during the official ski season's opening to closing dates.
 Related News
-Ski South Tyrol: Where the Alps Meet Italian Dolce Vita
-Park City, Utah—Year-Round Play, the Mountainkind™ Way
-Jackson Hole–Two Mountains, One Great Resort
+Experience Telluride—the Soul of the Mountains
+Mammoth Lakes: A Winter Destination Like No Other
+Enjoy the Best of Both Worlds in Innsbruck, Austria With the SKI Plus CITY Pass
 Top Ski Town Celebrations for New Year's Eve
 What's New for the 2025-26 Ski Season
 Contact OnTheSnow /

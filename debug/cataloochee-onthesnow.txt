@@ -48,7 +48,7 @@ Last 7 days
 2"
 Reported by the resort
 Next 7 days
-1"
+0"
 Dec 30 to Jan 5
 Reported
 Forecast · Select a day for details
@@ -80,7 +80,6 @@ Su
 3
 Mo
 4
-1"
 Tu
 5
 Powder Alerts for Cataloochee Ski Area
@@ -110,25 +109,25 @@ Night skiing
 View trail map
 On the mountain today
 Lifts 9:00 AM to 10:00 PM
-Summit gusts to 45 mph. Upper lifts may go on wind hold.
+Summit gusts to 46 mph. Upper lifts may go on wind hold.
 Cloudy from base to summit
 Elevation
 Temperature
 Wind
 Summit
 5,400'
-20° – 29°
+21° – 27°
 Feels like 8°
-Wind 10 mph NW , Gusts 45 mph
+Wind 10 mph NW , Gusts 46 mph
 10 mph NW
-Gusts 45 mph
+Gusts 46 mph
 Base
 4,659'
-23° – 31°
+23° – 29°
 Feels like 14°
-Wind 7 mph NW , Gusts 45 mph
+Wind 7 mph NW , Gusts 46 mph
 7 mph NW
-Gusts 45 mph
+Gusts 46 mph
 Full forecast and hourly detail
 Ask about Cataloochee Ski Area
 SkiGPT knows this resort’s report, forecast, terrain and season history.
@@ -163,10 +162,10 @@ Snow & Ski Conditions Cataloochee Ski Area
 Snow Report Last Updated: Dec 28.
 The Cataloochee Ski Area snow report for Dec 28 is a 22" snow depth with 5 of 5 lifts open. Please note ski conditions and snowfall at Cataloochee Ski Area are sourced directly from the ski resort and are only recorded during the official ski season's opening to closing dates.
 Related News
-Park City, Utah—Year-Round Play, the Mountainkind™ Way
-Alpe d'Huez and Les 2 Alpes: The French Resorts to Discover This Winter
 Sun Valley Resort: America’s Original Destination Ski Resort
-Ski South Tyrol: Where the Alps Meet Italian Dolce Vita
+Crested Butte Is a Colorado Ski Trip at Its Best
+The Perfect Family Ski Vacation: Ski Deer Valley, Stay in Heber Valley
+You came for the game, Stay for The Greatest Snow on Earth®
 2026/27 Indy Pass Buyer's Guide
 Contact OnTheSnow /
 Advertise

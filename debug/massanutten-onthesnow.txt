@@ -31,7 +31,7 @@ Lift Tickets
 Open · 9:00 AM to 5:00 PM
 Surface: Machine Groomed
 Snow Report Last Updated: Dec 28
-No new snow in the last three days. Little or no snow is forecast over the next 7 days.
+No new snow in the last three days. Only light snow is forecast, mostly Monday, Jan 4.
 0"
 new snow in 24 hr
 9–15"
@@ -41,7 +41,7 @@ Base 9" · Summit 15"
 lifts open
 7 of 23
 runs open · 30%
-9 hours ago
+33 minutes ago
 Cloud Camera
 Terrain, lift hours and trail map Provide Feedback on the Snow Report
 Massanutten snowfall
@@ -50,7 +50,7 @@ Last 7 days
 0"
 Reported by the resort
 Next 7 days
-0"
+1"
 Dec 30 to Jan 5 · forecast at 2,260' mid-mountain
 Reported
 Forecast · Select a day for details
@@ -79,6 +79,7 @@ Sa
 2
 Su
 3
+1"
 Mo
 4
 Tu
@@ -117,21 +118,21 @@ Wind
 Summit
 2,927'
 27° – 35°
-Wind 4 mph NE , Gusts 10 mph
-4 mph NE
-Gusts 10 mph
+Wind 4 mph N , Gusts 7 mph
+4 mph N
+Gusts 7 mph
 Mid-mountain
 2,260'
-29° – 38°
-Wind 3 mph NE , Gusts 10 mph
-3 mph NE
-Gusts 10 mph
+30° – 37°
+Wind 2 mph N , Gusts 7 mph
+2 mph N
+Gusts 7 mph
 Base
 1,749'
-31° – 39°
-Wind 3 mph NE , Gusts 10 mph
-3 mph NE
-Gusts 10 mph
+31° – 38°
+Wind 2 mph N , Gusts 7 mph
+2 mph N
+Gusts 7 mph
 Full forecast and hourly detail
 Ask about Massanutten
 SkiGPT knows this resort’s report, forecast, terrain and season history.
@@ -164,10 +165,10 @@ Snow & Ski Conditions Massanutten
 Snow Report Last Updated: Dec 28.
 The Massanutten snow report for Dec 28 is a 9" snow depth with 4 of 8 lifts open. Please note ski conditions and snowfall at Massanutten are sourced directly from the ski resort and are only recorded during the official ski season's opening to closing dates.
 Related News
-5 Ways To Experience a Montana Winter
-Ski South Tyrol: Where the Alps Meet Italian Dolce Vita
-Jackson Hole–Two Mountains, One Great Resort
-Enjoy the Best of Both Worlds in Innsbruck, Austria With the SKI Plus CITY Pass
+The Perfect Family Ski Vacation: Ski Deer Valley, Stay in Heber Valley
+Crested Butte Is a Colorado Ski Trip at Its Best
+Ski, Explore, and Experience Innsbruck All on One Pass
+The Best Après-Ski Bars in America
 2026/27 Indy Pass Buyer's Guide
 Contact OnTheSnow /
 Advertise
