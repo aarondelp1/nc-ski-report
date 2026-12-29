@@ -29,7 +29,7 @@ Trail Map
 Snow Planner
 Lift Tickets
 Ski Vacations
-Open · 9:00 AM to 4:30 PM
+Closed for the day · First chair tomorrow 9:00 AM
 Surface: Machine Groomed
 Updated today
 4" of fresh snow today, 20" in three days.
@@ -39,10 +39,10 @@ new snow in 24 hr
 snow depth
 Base 18" · Summit 36"
 4 of 4
-lifts open
+lifts open today
 15 of 20
-runs open · 75%
-13 minutes ago
+runs open today · 75%
+2 hours ago
 Summit Snow Cam
 Terrain, lift hours and trail map Provide Feedback on the Snow Report
 Timberline Mountain snowfall
@@ -51,7 +51,7 @@ Last 7 days
 23"
 Reported by the resort
 Next 7 days
-1"
+0"
 Dec 30 to Jan 5 · forecast at the base
 Reported
 Forecast · Select a day for details
@@ -69,7 +69,7 @@ Su
 16"
 Mo
 28
-1"
+4"
 Today
 Tu
 29
@@ -79,7 +79,6 @@ Th
 31
 Fr
 1
-1"
 Sa
 2
 Su
@@ -88,8 +87,6 @@ Mo
 4
 Tu
 5
-Today:
-4" reported by the resort in the past 24 hours, and 1" forecast for the whole day.
 Powder Alerts for Timberline Mountain
 Get an email the day Timberline Mountain reports 2" or more of new snow.
 Email Address Alert me
@@ -113,43 +110,38 @@ Lift hours
 9:00 AM to 4:30 PM
 Every day
 View trail map
-On the mountain today
-Now until last chair at 4:30 PM
-Most of today's forecast snow is due after last chair.
+On the mountain tomorrow
+Wednesday, Dec 30 · whole day
+Fog from base to summit
 Elevation
-Sky
 Temperature
 Wind
 Summit
 4,268'
-Fog
-0.3" of snow
-26°
-Feels like 17°
-Wind 6 mph NW , Gusts 17 mph
-6 mph NW
-Gusts 17 mph
+21°
+Feels like 8°
+Wind 12 mph NW , Gusts 37 mph
+12 mph NW
+Gusts 37 mph
 Base
 3,268'
-Cloudy
-0.2" of snow
-30°
-Feels like 22°
-Wind 4 mph NW , Gusts 17 mph
-4 mph NW
-Gusts 17 mph
+25°
+Feels like 14°
+Wind 9 mph NW , Gusts 37 mph
+9 mph NW
+Gusts 37 mph
 Full forecast and hourly detail
 Ask about Timberline Mountain
 SkiGPT knows this resort’s report, forecast, terrain and season history.
 SkiGPT
-Is Timberline Mountain worth skiing today? Which runs at Timberline Mountain hold the best snow today? Timberline Mountain or a nearby resort today?
+Is Timberline Mountain worth skiing tomorrow? Which runs at Timberline Mountain hold the best snow tomorrow? Timberline Mountain or a nearby resort tomorrow?
 Plan Your Trip
 Timberline ski vacations
 Cameras
 2 cameras
 All cameras
 Base Cam
-13 min ago
+2 hr ago
 Summit Snow Cam
 Base Cam
 Nearby Resorts
@@ -176,9 +168,9 @@ Snow & Ski Conditions Timberline Mountain
 Snow Report Last Updated: Dec 29.
 The Timberline Mountain snow report for Dec 29 is a 18" snow depth with 4 of 4 lifts open. Please note ski conditions and snowfall at Timberline Mountain are sourced directly from the ski resort and are only recorded during the official ski season's opening to closing dates.
 Related News
-Crested Butte Is a Colorado Ski Trip at Its Best
-Experience British Columbia: Four Bucket-List-Worthy Ski Adventures
-Alpe d'Huez and Les 2 Alpes: The French Resorts to Discover This Winter
+The Greatest Snow on Earth®: Your Complete Guide to Skiing Utah
+Sun Valley Resort: America’s Original Destination Ski Resort
+Experience Telluride—the Soul of the Mountains
 2026-27 Long-Range Winter Weather Forecast for North America
 Where to Ski Around the World in Summer
 Contact OnTheSnow /

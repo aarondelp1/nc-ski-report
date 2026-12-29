@@ -110,7 +110,7 @@ Bike Park Map
 Lodging
 Events
 Summer Hours Pricing
-Comments
+Email
 This field is for validation purposes and should be left unchanged.
 Arrival
 (Required)
@@ -131,9 +131,9 @@ Discounts
 Lodging
 Upcoming
 Events
-Midnight on the Mountain NYE with Eric Wayne Band
-Learn More
 Family New Year’s Eve at Beech Mountain Resort
+Learn More
+Midnight on the Mountain NYE with Eric Wayne Band
 Learn More
 Winter Music Series With Tuatha Dea
 Learn More
