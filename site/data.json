@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T13:37:05.699Z",
+  "generatedAt": "2026-12-29T13:42:36.968Z",
   "settings": {
     "snowmakingWetBulbF": 28,
     "snowAlertInches": 2,
@@ -253,15 +253,14 @@
       },
       "conditions": {
         "source": "OnTheSnow",
-        "liftsOpen": 5,
-        "runsOpen": 10,
-        "baseIn": 33,
-        "summitIn": 63,
-        "lastStorm": "6\" on 12-27-2026",
         "updated": "2026-12-29",
+        "baseIn": 33,
+        "liftsOpen": 5,
         "liftsTotal": 7,
+        "runsOpen": 10,
         "runsTotal": 20,
         "new24In": 0,
+        "summitIn": 63,
         "status": "open",
         "stale": false,
         "found": true
@@ -1100,7 +1099,6 @@
       },
       "conditions": {
         "source": "OnTheSnow",
-        "note": "We`re so excited to see everyone today and looking ahead as the 2026-2027 season is now certainly underway. We will continue snowmaking as temperatures allow, and are working hard to get more terrain opened for you as quickly as possible. As we head into…",
         "updated": "2026-12-28",
         "baseIn": 22,
         "liftsOpen": 5,
@@ -1520,7 +1518,6 @@
       },
       "conditions": {
         "source": "OnTheSnow",
-        "note": "Slopes are now open for 2026/2027 season. Check the snow report for hours of operation & terrain updates! Snowtubing is now open 9am-9pm through January 3rd!",
         "updated": "2026-12-28",
         "baseIn": 35,
         "liftsOpen": 8,
