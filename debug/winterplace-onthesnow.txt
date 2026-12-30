@@ -29,18 +29,18 @@ Trail Map
 Snow Planner
 Lift Tickets
 Ski Vacations
-Closed for the day · First chair tomorrow 9:00 AM
+Open · 9:00 AM to 9:00 PM
 Surface: Machine Groomed
-Updated today
+Snow Report Last Updated: Dec 29
 6" of fresh snow in the last three days. Little or no snow is forecast over the next 7 days.
 0"
 new snow in 24 hr
 35"
 mid-mountain
 9 of 11
-lifts open today
+lifts open
 15 of 28
-runs open today · 54%
+runs open · 54%
 Terrain, lift hours and trail map Provide Feedback on the Snow Report
 Winterplace Ski Resort snowfall
 Snow history
@@ -49,11 +49,9 @@ Last 7 days
 Reported by the resort
 Next 7 days
 0"
-Dec 30 to Jan 5
+Dec 31 to Jan 6
 Reported
 Forecast · Select a day for details
-We
-23
 Th
 24
 Fr
@@ -65,9 +63,9 @@ Su
 6"
 Mo
 28
-Today
 Tu
 29
+Today
 We
 30
 Th
@@ -82,6 +80,8 @@ Mo
 4
 Tu
 5
+We
+6
 Powder Alerts for Winterplace Ski Resort
 Get an email the day Winterplace Ski Resort reports 2" or more of new snow.
 Email Address Alert me
@@ -105,31 +105,31 @@ Mon and Tue
 9:00 AM to 9:00 PM
 Wed to Sun
 View trail map
-On the mountain tomorrow
-Wednesday, Dec 30 · whole day
-Fog from base to summit
+On the mountain today
+Lifts 9:00 AM to 9:00 PM
+Cloudy from base to summit
 Elevation
 Temperature
 Wind
 Summit
 3,599'
-23°
+23° – 26°
 Feels like 13°
-Wind 10 mph NW , Gusts 23 mph
+Wind 10 mph NW , Gusts 24 mph
 10 mph NW
-Gusts 23 mph
+Gusts 24 mph
 Base
 2,995'
-25°
+24° – 28°
 Feels like 16°
-Wind 8 mph NW , Gusts 23 mph
+Wind 8 mph NW , Gusts 24 mph
 8 mph NW
-Gusts 23 mph
+Gusts 24 mph
 Full forecast and hourly detail
 Ask about Winterplace Ski Resort
 SkiGPT knows this resort’s report, forecast, terrain and season history.
 SkiGPT
-Is Winterplace Ski Resort worth skiing tomorrow? Which runs at Winterplace Ski Resort hold the best snow tomorrow? Winterplace Ski Resort or a nearby resort tomorrow?
+Is Winterplace Ski Resort worth skiing today? Which runs at Winterplace Ski Resort hold the best snow today? Winterplace Ski Resort or a nearby resort today?
 Plan Your Trip
 Winterplace ski vacations
 Nearby Resorts
@@ -156,10 +156,10 @@ Snow & Ski Conditions Winterplace Ski Resort
 Snow Report Last Updated: Dec 29.
 The Winterplace Ski Resort snow report for Dec 29 is a 35" snow depth with 9 of 11 lifts open. Please note ski conditions and snowfall at Winterplace Ski Resort are sourced directly from the ski resort and are only recorded during the official ski season's opening to closing dates.
 Related News
-The Best Après-Ski Bars in America
-Mammoth Lakes: A Winter Destination Like No Other
-Sushi, Shopping and Onsen: The Perfect End to a Hokkaido Ski Trip at New Chitose Airport
-Experience British Columbia: Four Bucket-List-Worthy Ski Adventures
+Enjoy the Best of Both Worlds in Innsbruck, Austria With the SKI Plus CITY Pass
+Lake Placid: Where a Perfect Ski Getaway is Guaranteed, El Niño or Not
+16 Resorts, Endless Powder: Discover the Pure Magic of Skiing in Utah
+Ski South Tyrol: Where the Alps Meet Italian Dolce Vita
 2026/27 Indy Pass Buyer's Guide
 Contact OnTheSnow /
 Advertise

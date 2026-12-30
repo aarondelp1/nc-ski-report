@@ -30,7 +30,7 @@ Snow Planner
 Lift Tickets
 Open · 9:00 AM to 10:00 PM
 Surface: Machine Made
-Updated today
+Snow Report Last Updated: Dec 29
 2" of fresh snow in the last three days. Little or no snow is forecast over the next 7 days.
 0"
 new snow in 24 hr
@@ -49,11 +49,9 @@ Last 7 days
 Reported by the resort
 Next 7 days
 0"
-Dec 30 to Jan 5
+Dec 31 to Jan 6
 Reported
 Forecast · Select a day for details
-We
-23
 Th
 24
 Fr
@@ -65,9 +63,9 @@ Su
 2"
 Mo
 28
-Today
 Tu
 29
+Today
 We
 30
 Th
@@ -82,6 +80,8 @@ Mo
 4
 Tu
 5
+We
+6
 Powder Alerts for Cataloochee Ski Area
 Get an email the day Cataloochee Ski Area reports 2" or more of new snow.
 Email Address Alert me
@@ -108,26 +108,24 @@ Night skiing
 6:00 PM to 10:00 PM Every day
 View trail map
 On the mountain today
-Now until last chair at 10:00 PM
-Summit gusts to 44 mph. Upper lifts may go on wind hold.
-Clear from base to summit
+Lifts 9:00 AM to 10:00 PM
+Cloudy from base to summit
 Elevation
 Temperature
 Wind
 Summit
 5,400'
-22°
-Feels like 8°
-Wind 12 mph NW , Gusts 44 mph
-12 mph NW
-Gusts 44 mph
+22° – 32°
+Feels like 15°
+Wind 7 mph NW , Gusts 29 mph
+7 mph NW
+Gusts 29 mph
 Base
 4,659'
-24°
-Feels like 14°
-Wind 8 mph NW , Gusts 44 mph
-8 mph NW
-Gusts 44 mph
+25° – 34°
+Wind 4 mph NW , Gusts 29 mph
+4 mph NW
+Gusts 29 mph
 Full forecast and hourly detail
 Ask about Cataloochee Ski Area
 SkiGPT knows this resort’s report, forecast, terrain and season history.
@@ -157,10 +155,10 @@ Snow & Ski Conditions Cataloochee Ski Area
 Snow Report Last Updated: Dec 29.
 The Cataloochee Ski Area snow report for Dec 29 is a 22" snow depth with 5 of 5 lifts open. Please note ski conditions and snowfall at Cataloochee Ski Area are sourced directly from the ski resort and are only recorded during the official ski season's opening to closing dates.
 Related News
-Jackson Hole–Two Mountains, One Great Resort
-Enjoy the Best of Both Worlds in Innsbruck, Austria With the SKI Plus CITY Pass
-Alpe d'Huez and Les 2 Alpes: The French Resorts to Discover This Winter
+The Perfect Family Ski Vacation: Ski Deer Valley, Stay in Heber Valley
+The Greatest Snow on Earth®: Your Complete Guide to Skiing Utah
 Ski South Tyrol: Where the Alps Meet Italian Dolce Vita
+Trade Lift Lines for Laps in Snowmass
 2026/27 Indy Pass Buyer's Guide
 Contact OnTheSnow /
 Advertise
