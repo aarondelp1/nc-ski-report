@@ -39,8 +39,8 @@ snow depth
 Base 35" · Summit 66"
 5 of 7
 lifts open
-13 of 20
-runs open · 65%
+14 of 20
+runs open · 70%
 Lift and run breakdown Provide Feedback on the Snow Report
 Sugar Mountain Resort snowfall
 Snow history
@@ -93,7 +93,7 @@ Skiable terrain
 125 acres
 Terrain by difficulty
 Beginner
-6 of 8 open
+7 of 8 open
 37%
 Intermediate
 5 of 8 open
@@ -111,25 +111,24 @@ Night skiing
 6:00 PM to 10:00 PM Every day
 View trail map
 On the mountain today
-Lifts 9:00 AM to 4:30 PM
-Summit gusts to 41 mph. Upper lifts may go on wind hold.
+Now until last chair at 4:30 PM
 Sunny from base to summit
 Elevation
 Temperature
 Wind
 Summit
 5,299'
-19° – 24°
-Feels like 11°
-Wind 16 mph NW , Gusts 41 mph
-16 mph NW
-Gusts 41 mph
+25°
+Wind 12 mph NW , Gusts 34 mph
+12 mph NW
+Gusts 34 mph
 Base
 4,101'
-24° – 29°
-Wind 8 mph NW , Gusts 41 mph
-8 mph NW
-Gusts 41 mph
+29°
+Feels like 20°
+Wind 7 mph NW , Gusts 34 mph
+7 mph NW
+Gusts 34 mph
 Full forecast and hourly detail
 Ask about Sugar Mountain Resort
 SkiGPT knows this resort’s report, forecast, terrain and season history.
@@ -162,14 +161,14 @@ Reports & Videos
 All stories
 First hand report
 "This is a picture from across the street looking at all of Sugar…"
-A skier · 22 hr ago
+A skier · 1 day ago
 Snow & Ski Conditions Sugar Mountain Resort
 Snow Report Last Updated: Dec 30.
 The Sugar Mountain Resort snow report for Dec 30 is a 35" snow depth with 5 of 7 lifts open. Please note ski conditions and snowfall at Sugar Mountain Resort are sourced directly from the ski resort and are only recorded during the official ski season's opening to closing dates.
 Related News
-Ski, Explore, and Experience Innsbruck All on One Pass
 Jackson Hole–Two Mountains, One Great Resort
 The Greatest Snow on Earth®: Your Complete Guide to Skiing Utah
+Alpe d'Huez and Les 2 Alpes: The French Resorts to Discover This Winter
 Top Ski Town Celebrations for New Year's Eve
 What's New for the 2025-26 Ski Season
 Contact OnTheSnow /

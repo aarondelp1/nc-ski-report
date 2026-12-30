@@ -30,9 +30,9 @@ Snow Planner
 Lift Tickets
 Open · 9:00 AM to 5:00 PM
 Surface: Machine Groomed
-Snow Report Last Updated: Dec 29
-4" of fresh snow in the latest report, 8" in three days.
-4"
+Updated today
+8" of fresh snow in the last three days. Little or no snow is forecast over the next 7 days.
+0"
 new snow in 24 hr
 44–58"
 snow depth
@@ -109,24 +109,24 @@ Night skiing
 5:00 PM to 10:00 PM Thu and Fri
 View trail map
 On the mountain today
-Lifts 9:00 AM to 5:00 PM
-Summit gusts to 44 mph. Upper lifts may go on wind hold.
+Now until last chair at 5:00 PM
 Sunny from base to summit
 Elevation
 Temperature
 Wind
 Summit
 5,505'
-19° – 23°
-Wind 13 mph NW , Gusts 44 mph
-13 mph NW
-Gusts 44 mph
+23°
+Wind 10 mph NW , Gusts 36 mph
+10 mph NW
+Gusts 36 mph
 Base
 4,675'
-21° – 25°
-Wind 8 mph NW , Gusts 44 mph
-8 mph NW
-Gusts 44 mph
+25°
+Feels like 17°
+Wind 7 mph NW , Gusts 36 mph
+7 mph NW
+Gusts 36 mph
 Full forecast and hourly detail
 Ask about Beech Mountain Resort
 SkiGPT knows this resort’s report, forecast, terrain and season history.
@@ -153,8 +153,8 @@ Virginia
 Snowshoe Mountain
 West Virginia
 Snow & Ski Conditions Beech Mountain Resort
-Snow Report Last Updated: Dec 29.
-The Beech Mountain Resort snow report for Dec 29 is a 44" snow depth with 9 of 10 lifts open. Please note ski conditions and snowfall at Beech Mountain Resort are sourced directly from the ski resort and are only recorded during the official ski season's opening to closing dates.
+Snow Report Last Updated: Dec 30.
+The Beech Mountain Resort snow report for Dec 30 is a 44" snow depth with 9 of 10 lifts open. Please note ski conditions and snowfall at Beech Mountain Resort are sourced directly from the ski resort and are only recorded during the official ski season's opening to closing dates.
 Related News
 The Perfect Family Ski Vacation: Ski Deer Valley, Stay in Heber Valley
 5 Ways To Experience a Montana Winter

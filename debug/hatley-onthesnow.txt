@@ -30,8 +30,8 @@ Snow Planner
 Lift Tickets
 Open · 9:00 AM to 4:30 PM
 Surface: Machine Groomed
-Snow Report Last Updated: Dec 29
-4" of fresh snow in the latest report, 8" in three days.
+Updated today
+4" of fresh snow today, 10" in three days.
 4"
 new snow in 24 hr
 24–36"
@@ -39,15 +39,15 @@ snow depth
 Base 24" · Summit 36"
 3 of 4
 lifts open
-13 of 21
-runs open · 62%
-26 minutes ago
+14 of 21
+runs open · 67%
+29 minutes ago
 Lodge
 Terrain, lift hours and trail map Provide Feedback on the Snow Report
 Hatley Pointe snowfall
 Snow history
 Last 7 days
-10"
+14"
 Reported by the resort
 Next 7 days
 0"
@@ -70,6 +70,7 @@ Mo
 4"
 Tu
 29
+4"
 Today
 We
 30
@@ -112,25 +113,23 @@ Night skiing
 6:00 PM to 10:00 PM Mon, Tue, Wed, Thu, Fri and Sun
 View trail map
 On the mountain today
-Lifts 9:00 AM to 4:30 PM
+Now until last chair at 4:30 PM
+Sunny from base to summit
 Elevation
-Sky
 Temperature
 Wind
 Summit
 4,701'
-Sunny
-22° – 26°
-Wind 8 mph NW , Gusts 26 mph
-8 mph NW
-Gusts 26 mph
+24° – 27°
+Wind 7 mph NW , Gusts 24 mph
+7 mph NW
+Gusts 24 mph
 Base
 3,999'
-Cloudy
-25° – 30°
-Wind 5 mph NW , Gusts 26 mph
+28° – 32°
+Wind 5 mph NW , Gusts 24 mph
 5 mph NW
-Gusts 26 mph
+Gusts 24 mph
 Full forecast and hourly detail
 Ask about Hatley Pointe
 SkiGPT knows this resort’s report, forecast, terrain and season history.
@@ -140,7 +139,7 @@ Cameras
 2 cameras
 All cameras
 Broadway
-26 min ago
+29 min ago
 Lodge
 Broadway
 Nearby Resorts
@@ -164,14 +163,14 @@ Virginia
 Snowshoe Mountain
 West Virginia
 Snow & Ski Conditions Hatley Pointe
-Snow Report Last Updated: Dec 29.
-The Hatley Pointe snow report for Dec 29 is a 24" snow depth with 3 of 4 lifts open. Please note ski conditions and snowfall at Hatley Pointe are sourced directly from the ski resort and are only recorded during the official ski season's opening to closing dates.
+Snow Report Last Updated: Dec 30.
+The Hatley Pointe snow report for Dec 30 is a 24" snow depth with 3 of 4 lifts open. Please note ski conditions and snowfall at Hatley Pointe are sourced directly from the ski resort and are only recorded during the official ski season's opening to closing dates.
 Related News
 Bucket-List-Worthy Ski Experiences in Oregon
-Ski South Tyrol: Where the Alps Meet Italian Dolce Vita
+Enjoy the Best of Both Worlds in Innsbruck, Austria With the SKI Plus CITY Pass
+Alpe d'Huez and Les 2 Alpes: The French Resorts to Discover This Winter
 The Best Après-Ski Bars in America
 The Greatest Snow on Earth®: Your Complete Guide to Skiing Utah
-Crested Butte Is a Colorado Ski Trip at Its Best
 Contact OnTheSnow /
 Advertise
 Sign Up For Our Newsletter
