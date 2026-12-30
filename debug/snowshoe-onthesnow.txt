@@ -32,7 +32,7 @@ Snow Planner
 Lift Tickets
 Lift Access
 Ski Vacations
-Open · 9:00 AM to 4:30 PM
+Closed for the day · First chair tomorrow 9:00 AM
 Surface: Packed Powder
 Updated today
 1" of fresh snow today, 26" in three days.
@@ -42,9 +42,9 @@ new snow in 24 hr
 base
 Usually 33"
 7 of 14
-lifts open
-21 of 61
-runs open · 34%
+lifts open today
+23 of 61
+runs open today · 38%
 Terrain, lift hours and trail map Provide Feedback on the Snow Report
 Snowshoe Mountain snowfall
 Snow history
@@ -115,31 +115,29 @@ Every day
 Night skiing
 4:30 PM to 9:00 PM Every day
 View trail map
-On the mountain today
-Now until last chair at 4:30 PM
-Fog from base to summit
+On the mountain tomorrow
+Thursday, Dec 31 · whole day
+Sunny from base to summit
 Elevation
 Temperature
 Wind
 Summit
 4,849'
-19°
-Feels like 9°
-Wind 9 mph NW , Gusts 32 mph
-9 mph NW
-Gusts 32 mph
+19° – 28°
+Wind 3 mph N , Gusts 12 mph
+3 mph N
+Gusts 12 mph
 Base
 3,346'
-21°
-Feels like 14°
-Wind 7 mph NW , Gusts 35 mph
-7 mph NW
-Gusts 35 mph
+22° – 30°
+Wind 3 mph NW , Gusts 16 mph
+3 mph NW
+Gusts 16 mph
 Full forecast and hourly detail
 Ask about Snowshoe Mountain
 SkiGPT knows this resort’s report, forecast, terrain and season history.
 SkiGPT
-Is Snowshoe Mountain worth skiing today? Which runs at Snowshoe Mountain hold the best snow today? Snowshoe Mountain or a nearby resort today?
+Is Snowshoe Mountain worth skiing tomorrow? Which runs at Snowshoe Mountain hold the best snow tomorrow? Snowshoe Mountain or a nearby resort tomorrow?
 Plan Your Trip
 Lift tickets at snowshoemtn.com
 Ski Rental

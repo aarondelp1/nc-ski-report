@@ -91,15 +91,15 @@ Details
 Night Skiing at Sugar Mountain
 Details
 BASE
-25.3&deg;
-HI: 25.4&deg;
+24.2&deg;
+HI: 26.7&deg;
 LO: 20.1&deg;
-12/30/26 12:51pm
+12/30/26 6:06pm
 SUMMIT
-20.8&deg;
-HI: 20.8&deg;
+19.6&deg;
+HI: 23.5&deg;
 LO: 15.3&deg;
-12/30/26 1:09pm
+12/30/26 6:24pm
 AveryWeather.com
 Weather.com
 SNOWMAKING IN PROGRESS
@@ -108,16 +108,13 @@ LIFTS OPEN
 5 ( MAP )
 NUMBER OF
 SLOPES OPEN
-14 ( MAP )
-SNOWFALL
-LAST 24 HOURS
-2"
+11 ( MAP )
 SNOWFALL
 LAST STORM
 2" (12-29-2026)
 AVERAGE
 DEPTH
-35" 66"
+37" 70"
 ANNUAL
 SNOWFALL
 29.5"
@@ -126,9 +123,7 @@ Manmade Powder
 Snowmaking is in progress.
 Ice skating is open with sessions at 10am, 12pm, 2pm, 4pm, 6pm, and 8pm.
 The Tubing Park is open with sessions at 10am, 12pm, 2pm, 4pm, 6pm, and 8pm.
-Gunther’s Way and Tom Terrific are open!
-NASTAR today!
-Wednesday, December 30, 2026 8:31am
+Wednesday, December 30, 2026 4:06pm
 Sugar Mountain Resort, Inc.
 1009 Sugar Mountain Drive
 Sugar Mountain, NC 28604
@@ -146,8 +141,8 @@ at 09:00AM, Sunday 03 January 2027
 Sugar Mountain Ski Snowboard Adult Race League
 at 00:00AM, Monday 04 January 2027
 See What's Open ~ Sugar Mountain Slopes and Lifts
-Day Session Report
-Last Updated: Wednesday, December 30, 2026 8:31am
+Night Session Report
+Last Updated: Wednesday, December 30, 2026 4:05pm
 Lifts
 Summit Express
 Easy Street Express

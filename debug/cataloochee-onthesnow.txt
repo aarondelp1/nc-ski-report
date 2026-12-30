@@ -31,8 +31,8 @@ Lift Tickets
 Open · 9:00 AM to 10:00 PM
 Surface: Machine Made
 Updated today
-2" of fresh snow in the last three days. Little or no snow is forecast over the next 7 days.
-0"
+1" of fresh snow today, 3" in three days.
+1"
 new snow in 24 hr
 24–44"
 snow depth
@@ -45,7 +45,7 @@ Terrain, lift hours and trail map Provide Feedback on the Snow Report
 Cataloochee Ski Area snowfall
 Snow history
 Last 7 days
-2"
+3"
 Reported by the resort
 Next 7 days
 0"
@@ -65,6 +65,7 @@ Mo
 28
 Tu
 29
+1"
 Today
 We
 30
@@ -109,23 +110,23 @@ Night skiing
 View trail map
 On the mountain today
 Now until last chair at 10:00 PM
-Sunny from base to summit
+Clear from base to summit
 Elevation
 Temperature
 Wind
 Summit
 5,400'
-26° – 33°
-Feels like 19°
-Wind 7 mph NW , Gusts 26 mph
-7 mph NW
-Gusts 26 mph
+29°
+Feels like 20°
+Wind 6 mph NW , Gusts 25 mph
+6 mph NW
+Gusts 25 mph
 Base
 4,659'
-28° – 35°
-Wind 4 mph NW , Gusts 26 mph
+31°
+Wind 4 mph NW , Gusts 25 mph
 4 mph NW
-Gusts 26 mph
+Gusts 25 mph
 Full forecast and hourly detail
 Ask about Cataloochee Ski Area
 SkiGPT knows this resort’s report, forecast, terrain and season history.
@@ -155,10 +156,10 @@ Snow & Ski Conditions Cataloochee Ski Area
 Snow Report Last Updated: Dec 30.
 The Cataloochee Ski Area snow report for Dec 30 is a 24" snow depth with 5 of 5 lifts open. Please note ski conditions and snowfall at Cataloochee Ski Area are sourced directly from the ski resort and are only recorded during the official ski season's opening to closing dates.
 Related News
-Experience Telluride—the Soul of the Mountains
-Sun Valley Resort: America’s Original Destination Ski Resort
-Ski South Tyrol: Where the Alps Meet Italian Dolce Vita
-Crested Butte Is a Colorado Ski Trip at Its Best
+Park City, Utah—Year-Round Play, the Mountainkind™ Way
+Enjoy the Best of Both Worlds in Innsbruck, Austria With the SKI Plus CITY Pass
+The Greatest Snow on Earth®: Your Complete Guide to Skiing Utah
+The Perfect Family Ski Vacation: Ski Deer Valley, Stay in Heber Valley
 2026/27 Indy Pass Buyer's Guide
 Contact OnTheSnow /
 Advertise

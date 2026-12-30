@@ -28,24 +28,24 @@ Reviews
 Trail Map
 Snow Planner
 Lift Tickets
-Open · 9:00 AM to 5:00 PM
+Closed for the day · First chair tomorrow 9:00 AM
 Surface: Machine Groomed
 Updated today
-8" of fresh snow in the last three days. Only light snow is forecast, mostly Wednesday, Jan 6.
-0"
+4" of fresh snow today, 12" in three days.
+4"
 new snow in 24 hr
 44–58"
 snow depth
 Base 44" · Summit 58"
 9 of 10
-lifts open
+lifts open today
 10 of 17
-runs open · 59%
+runs open today · 59%
 Terrain, lift hours and trail map Provide Feedback on the Snow Report
 Beech Mountain Resort snowfall
 Snow history
 Last 7 days
-9"
+13"
 Reported by the resort
 Next 7 days
 2"
@@ -67,6 +67,7 @@ Mo
 4"
 Tu
 29
+4"
 Today
 We
 30
@@ -109,30 +110,29 @@ Night skiing
 Night skiing
 5:00 PM to 10:00 PM Thu and Fri
 View trail map
-On the mountain today
-Now until last chair at 5:00 PM
+On the mountain tomorrow
+Thursday, Dec 31 · whole day
 Sunny from base to summit
 Elevation
 Temperature
 Wind
 Summit
 5,505'
-23°
-Wind 10 mph NW , Gusts 34 mph
-10 mph NW
-Gusts 34 mph
+21° – 31°
+Wind 3 mph W , Gusts 14 mph
+3 mph W
+Gusts 14 mph
 Base
 4,675'
-25°
-Feels like 18°
-Wind 7 mph NW , Gusts 34 mph
-7 mph NW
-Gusts 34 mph
+24° – 33°
+Wind 1 mph SW , Gusts 14 mph
+1 mph SW
+Gusts 14 mph
 Full forecast and hourly detail
 Ask about Beech Mountain Resort
 SkiGPT knows this resort’s report, forecast, terrain and season history.
 SkiGPT
-Is Beech Mountain Resort worth skiing today? Which runs at Beech Mountain Resort hold the best snow today? Beech Mountain Resort or a nearby resort today?
+Is Beech Mountain Resort worth skiing tomorrow? Which runs at Beech Mountain Resort hold the best snow tomorrow? Beech Mountain Resort or a nearby resort tomorrow?
 Nearby Resorts
 View All Nearby Resorts
 Sugar Mountain Resort

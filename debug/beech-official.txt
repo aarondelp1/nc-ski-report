@@ -110,7 +110,7 @@ Bike Park Map
 Lodging
 Events
 Summer Hours Pricing
-X/Twitter
+URL
 This field is for validation purposes and should be left unchanged.
 Arrival
 (Required)
@@ -139,7 +139,7 @@ Winter Music Series With Tuatha Dea
 Learn More
 Winter Music Series With Alpine Motel
 Learn More
-Winter Music Series With Spell of Leaves with Them Teasters
+Music Bingo Game Night with DJ Pete
 Learn More
 More Events
 More Ways
