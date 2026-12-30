@@ -31,7 +31,7 @@ Lift Tickets
 Open · 9:00 AM to 10:00 PM
 Surface: Machine Groomed
 Updated today
-3" of fresh snow in the last three days. Little or no snow is forecast over the next 7 days.
+3" of fresh snow in the last three days. Only light snow is forecast, mostly Wednesday, Jan 6.
 0"
 new snow in 24 hr
 30–44"
@@ -41,7 +41,7 @@ Base 30" · Summit 44"
 lifts open
 7 of 9
 runs open · 78%
-28 minutes ago
+20 minutes ago
 Slope Cam
 Lift and run breakdown Provide Feedback on the Snow Report
 Appalachian Ski Mountain snowfall
@@ -50,7 +50,7 @@ Last 7 days
 10"
 Reported by the resort
 Next 7 days
-0"
+1"
 Dec 31 to Jan 6
 Reported
 Forecast · Select a day for details
@@ -84,6 +84,7 @@ Mo
 4
 Tu
 5
+1"
 We
 6
 Powder Alerts for Appalachian Ski Mountain
@@ -120,7 +121,7 @@ Temperature
 Wind
 Summit
 3,999'
-23° – 29°
+23° – 28°
 Feels like 13°
 Wind 10 mph NW , Gusts 33 mph
 10 mph NW
@@ -128,7 +129,7 @@ Gusts 33 mph
 Base
 3,635'
 26° – 30°
-Feels like 18°
+Feels like 19°
 Wind 8 mph NW , Gusts 33 mph
 8 mph NW
 Gusts 33 mph
@@ -141,7 +142,7 @@ Cameras
 4 cameras
 All cameras
 Slope Cam
-28 min ago
+20 min ago
 Slope Cam
 Slope Cam
 Slope Image

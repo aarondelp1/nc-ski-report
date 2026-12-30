@@ -115,18 +115,17 @@ Temperature
 Wind
 Summit
 5,400'
-23° – 34°
-Feels like 16°
-Wind 7 mph NW , Gusts 29 mph
+26° – 33°
+Feels like 19°
+Wind 7 mph NW , Gusts 26 mph
 7 mph NW
-Gusts 29 mph
+Gusts 26 mph
 Base
 4,659'
-26° – 36°
-Feels like 22°
-Wind 5 mph NW , Gusts 29 mph
-5 mph NW
-Gusts 29 mph
+28° – 35°
+Wind 4 mph NW , Gusts 26 mph
+4 mph NW
+Gusts 26 mph
 Full forecast and hourly detail
 Ask about Cataloochee Ski Area
 SkiGPT knows this resort’s report, forecast, terrain and season history.

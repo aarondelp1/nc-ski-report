@@ -32,7 +32,7 @@ Ski Vacations
 Open · 9:00 AM to 9:00 PM
 Surface: Machine Groomed
 Updated today
-6" of fresh snow in the last three days. Little or no snow is forecast over the next 7 days.
+6" of fresh snow in the last three days. Only light snow is forecast, mostly Wednesday, Jan 6.
 0"
 new snow in 24 hr
 35"
@@ -48,7 +48,7 @@ Last 7 days
 6"
 Reported by the resort
 Next 7 days
-0"
+2"
 Dec 31 to Jan 6
 Reported
 Forecast · Select a day for details
@@ -80,6 +80,7 @@ Mo
 4
 Tu
 5
+2"
 We
 6
 Powder Alerts for Winterplace Ski Resort
@@ -115,16 +116,16 @@ Summit
 3,599'
 21° – 25°
 Feels like 11°
-Wind 9 mph NW , Gusts 23 mph
+Wind 9 mph NW , Gusts 22 mph
 9 mph NW
-Gusts 23 mph
+Gusts 22 mph
 Base
 2,995'
-22° – 27°
-Feels like 13°
-Wind 7 mph NW , Gusts 23 mph
+22° – 26°
+Feels like 14°
+Wind 7 mph NW , Gusts 22 mph
 7 mph NW
-Gusts 23 mph
+Gusts 22 mph
 Full forecast and hourly detail
 Ask about Winterplace Ski Resort
 SkiGPT knows this resort’s report, forecast, terrain and season history.

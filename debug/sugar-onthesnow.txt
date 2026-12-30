@@ -31,7 +31,7 @@ Lift Tickets
 Open · 9:00 AM to 4:30 PM
 Surface: Machine Made
 Updated today
-2" of fresh snow in the last three days. Little or no snow is forecast over the next 7 days.
+2" of fresh snow in the last three days. Only light snow is forecast, mostly Wednesday, Jan 6.
 0"
 new snow in 24 hr
 35–66"
@@ -48,7 +48,7 @@ Last 7 days
 10"
 Reported by the resort
 Next 7 days
-0"
+1"
 Dec 31 to Jan 6
 Reported
 Forecast · Select a day for details
@@ -82,6 +82,7 @@ Mo
 4
 Tu
 5
+1"
 We
 6
 Powder Alerts for Sugar Mountain Resort
@@ -118,17 +119,18 @@ Temperature
 Wind
 Summit
 5,299'
-25°
-Wind 12 mph NW , Gusts 34 mph
+24°
+Feels like 19°
+Wind 12 mph NW , Gusts 29 mph
 12 mph NW
-Gusts 34 mph
+Gusts 29 mph
 Base
 4,101'
 29°
 Feels like 20°
-Wind 7 mph NW , Gusts 34 mph
+Wind 7 mph NW , Gusts 29 mph
 7 mph NW
-Gusts 34 mph
+Gusts 29 mph
 Full forecast and hourly detail
 Ask about Sugar Mountain Resort
 SkiGPT knows this resort’s report, forecast, terrain and season history.

@@ -52,7 +52,7 @@ Last 7 days
 29"
 Reported by the resort
 Next 7 days
-0"
+1"
 Dec 31 to Jan 6 · forecast at 3,799' mid-mountain
 Reported
 Forecast · Select a day for details
@@ -87,6 +87,7 @@ Mo
 4
 Tu
 5
+1"
 We
 6
 Powder Alerts for Snowshoe Mountain
@@ -123,14 +124,14 @@ Wind
 Summit
 4,849'
 19°
-Feels like 10°
-Wind 10 mph NW , Gusts 33 mph
-10 mph NW
-Gusts 33 mph
+Feels like 9°
+Wind 9 mph NW , Gusts 32 mph
+9 mph NW
+Gusts 32 mph
 Base
 3,346'
 21°
-Feels like 15°
+Feels like 14°
 Wind 7 mph NW , Gusts 35 mph
 7 mph NW
 Gusts 35 mph
@@ -173,9 +174,9 @@ Snow & Ski Conditions Snowshoe Mountain
 Snow Report Last Updated: Dec 30.
 The Snowshoe Mountain snow report for Dec 30 is a 50" snow depth with 7 of 14 lifts open. Please note ski conditions and snowfall at Snowshoe Mountain are sourced directly from the ski resort and are only recorded during the official ski season's opening to closing dates.
 Related News
-Experience Telluride—the Soul of the Mountains
 Crested Butte Is a Colorado Ski Trip at Its Best
-Trade Lift Lines for Laps in Snowmass
+The Greatest Snow on Earth®: Your Complete Guide to Skiing Utah
+Experience Telluride—the Soul of the Mountains
 The Best North America Ski Resorts for the Holidays
 Ski Pass Comparison: Ikon Pass vs. Epic Pass
 Contact OnTheSnow /
