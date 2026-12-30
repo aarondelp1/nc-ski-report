@@ -110,7 +110,7 @@ Bike Park Map
 Lodging
 Events
 Summer Hours Pricing
-Comments
+Name
 This field is for validation purposes and should be left unchanged.
 Arrival
 (Required)
@@ -131,9 +131,9 @@ Discounts
 Lodging
 Upcoming
 Events
-Midnight on the Mountain NYE with Eric Wayne Band
-Learn More
 Family New Year’s Eve at Beech Mountain Resort
+Learn More
+Midnight on the Mountain NYE with Eric Wayne Band
 Learn More
 Winter Music Series With Tuatha Dea
 Learn More
@@ -159,8 +159,8 @@ Learn More
 Holiday Hours & Important Guest Information
 We are open daily from 9:00 a.m. to 10:00 p.m. through January 3.
 To help make your visit as smooth and efficient as possible, please review the following information before arriving.
-Lift Tickets
-We strongly encourage all guests to purchase lift tickets online in advance to save time and avoid ticket booth lines.
+Slope Tickets
+We strongly encourage all guests to purchase slope tickets online in advance to save time and avoid ticket booth lines. Slope tickets are required to be on the snow.
 After purchasing online, proceed to the ticket pickup kiosk located outside the ticket booth. Scan the barcode from your purchase confirmation at the kiosk to print and collect your lift tickets. Please note: Your online purchase confirmation is a receipt, not your lift ticket. Tickets must be printed at the kiosk before heading to the lifts. We do not offer Apple Wallet or mobile lift tickets.
 Once you've collected your tickets, you're ready to head straight to the lift!
 All rental equipment must be purchased online in advance.
