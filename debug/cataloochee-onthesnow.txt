@@ -116,17 +116,17 @@ Temperature
 Wind
 Summit
 5,400'
-32° – 39°
+32°
 Feels like 26°
-Wind 3 mph SW , Gusts 17 mph
-3 mph SW
-Gusts 17 mph
+Wind 5 mph SW , Gusts 14 mph
+5 mph SW
+Gusts 14 mph
 Base
 4,659'
-34° – 41°
-Wind 3 mph SW , Gusts 17 mph
-3 mph SW
-Gusts 17 mph
+35°
+Wind 4 mph SW , Gusts 14 mph
+4 mph SW
+Gusts 14 mph
 Full forecast and hourly detail
 Ask about Cataloochee Ski Area
 SkiGPT knows this resort’s report, forecast, terrain and season history.
@@ -156,10 +156,10 @@ Snow & Ski Conditions Cataloochee Ski Area
 Snow Report Last Updated: Dec 31.
 The Cataloochee Ski Area snow report for Dec 31 is a 24" snow depth with 5 of 5 lifts open. Please note ski conditions and snowfall at Cataloochee Ski Area are sourced directly from the ski resort and are only recorded during the official ski season's opening to closing dates.
 Related News
-Experience Telluride—the Soul of the Mountains
-You came for the game, Stay for The Greatest Snow on Earth®
+Bucket-List-Worthy Ski Experiences in Oregon
 The Best Après-Ski Bars in America
-Experience British Columbia: Four Bucket-List-Worthy Ski Adventures
+Alpe d'Huez and Les 2 Alpes: The French Resorts to Discover This Winter
+Enjoy the Best of Both Worlds in Innsbruck, Austria With the SKI Plus CITY Pass
 2026/27 Indy Pass Buyer's Guide
 Contact OnTheSnow /
 Advertise
