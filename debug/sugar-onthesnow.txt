@@ -123,7 +123,7 @@ Wind 2 mph SW , Gusts 9 mph
 Gusts 9 mph
 Base
 4,101'
-37°
+38°
 Wind 1 mph S , Gusts 9 mph
 1 mph S
 Gusts 9 mph
