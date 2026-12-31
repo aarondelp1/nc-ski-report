@@ -91,15 +91,15 @@ Details
 Night Skiing at Sugar Mountain
 Details
 BASE
-24.2&deg;
-HI: 26.7&deg;
-LO: 20.1&deg;
-12/30/26 6:06pm
+21.5&deg;
+HI: 21.9&deg;
+LO: 21.5&deg;
+12/31/26 12:51am
 SUMMIT
-19.6&deg;
-HI: 23.5&deg;
-LO: 15.3&deg;
-12/30/26 6:24pm
+16.7&deg;
+HI: 17.3&deg;
+LO: 16.6&deg;
+12/31/26 1:09am
 AveryWeather.com
 Weather.com
 SNOWMAKING IN PROGRESS

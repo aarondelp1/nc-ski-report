@@ -31,7 +31,7 @@ Lift Tickets
 Ski Vacations
 Open · 9:00 AM to 9:00 PM
 Surface: Machine Groomed
-Updated today
+Snow Report Last Updated: Dec 30
 6" of fresh snow in the last three days. Only light snow is forecast, mostly Wednesday, Jan 6.
 0"
 new snow in 24 hr
@@ -49,11 +49,9 @@ Last 7 days
 Reported by the resort
 Next 7 days
 2"
-Dec 31 to Jan 6
+Jan 1 to Jan 7
 Reported
 Forecast · Select a day for details
-Th
-24
 Fr
 25
 Sa
@@ -65,9 +63,9 @@ Mo
 28
 Tu
 29
-Today
 We
 30
+Today
 Th
 31
 Fr
@@ -83,6 +81,8 @@ Tu
 2"
 We
 6
+Th
+7
 Powder Alerts for Winterplace Ski Resort
 Get an email the day Winterplace Ski Resort reports 2" or more of new snow.
 Email Address Alert me
@@ -107,25 +107,23 @@ Mon and Tue
 Wed to Sun
 View trail map
 On the mountain today
-Now until last chair at 9:00 PM
-Cloudy from base to summit
+Lifts 9:00 AM to 9:00 PM
+Sunny from base to summit
 Elevation
 Temperature
 Wind
 Summit
 3,599'
-22°
-Feels like 12°
-Wind 8 mph NW , Gusts 19 mph
-8 mph NW
-Gusts 19 mph
+22° – 30°
+Wind 2 mph NE , Gusts 9 mph
+2 mph NE
+Gusts 9 mph
 Base
 2,995'
-23°
-Feels like 15°
-Wind 7 mph NW , Gusts 19 mph
-7 mph NW
-Gusts 19 mph
+24° – 31°
+Wind 2 mph N , Gusts 9 mph
+2 mph N
+Gusts 9 mph
 Full forecast and hourly detail
 Ask about Winterplace Ski Resort
 SkiGPT knows this resort’s report, forecast, terrain and season history.
@@ -157,10 +155,10 @@ Snow & Ski Conditions Winterplace Ski Resort
 Snow Report Last Updated: Dec 30.
 The Winterplace Ski Resort snow report for Dec 30 is a 35" snow depth with 9 of 11 lifts open. Please note ski conditions and snowfall at Winterplace Ski Resort are sourced directly from the ski resort and are only recorded during the official ski season's opening to closing dates.
 Related News
-Ski, Explore, and Experience Innsbruck All on One Pass
-Experience Telluride—the Soul of the Mountains
-Park City, Utah—Year-Round Play, the Mountainkind™ Way
-Sun Valley Resort: America’s Original Destination Ski Resort
+Enjoy the Best of Both Worlds in Innsbruck, Austria With the SKI Plus CITY Pass
+Jackson Hole–Two Mountains, One Great Resort
+Bucket-List-Worthy Ski Experiences in Oregon
+The Perfect Family Ski Vacation: Ski Deer Valley, Stay in Heber Valley
 2026/27 Indy Pass Buyer's Guide
 Contact OnTheSnow /
 Advertise
