@@ -30,13 +30,13 @@ Snow Planner
 Lift Tickets
 Open · 9:00 AM to 4:30 PM
 Surface: Machine Made
-Snow Report Last Updated: Dec 30
-2" of fresh snow in the last three days. Only light snow is forecast, mostly Wednesday, Jan 6.
+Updated today
+2" of fresh snow in the last three days. Little or no snow is forecast over the next 7 days.
 0"
 new snow in 24 hr
-37–70"
+40–75"
 snow depth
-Base 37" · Summit 70"
+Base 40" · Summit 75"
 5 of 7
 lifts open
 14 of 20
@@ -48,7 +48,7 @@ Last 7 days
 8"
 Reported by the resort
 Next 7 days
-1"
+0"
 Jan 1 to Jan 7
 Reported
 Forecast · Select a day for details
@@ -79,7 +79,6 @@ Mo
 4
 Tu
 5
-1"
 We
 6
 Th
@@ -111,23 +110,23 @@ Night skiing
 6:00 PM to 10:00 PM Every day
 View trail map
 On the mountain today
-Lifts 9:00 AM to 4:30 PM
-Sunny from base to summit
+Now until last chair at 4:30 PM
+Cloudy from base to summit
 Elevation
 Temperature
 Wind
 Summit
 5,299'
-22° – 33°
-Wind 4 mph W , Gusts 14 mph
-4 mph W
-Gusts 14 mph
+34°
+Wind 2 mph SW , Gusts 9 mph
+2 mph SW
+Gusts 9 mph
 Base
 4,101'
-24° – 37°
-Wind 1 mph S , Gusts 14 mph
+37°
+Wind 1 mph S , Gusts 9 mph
 1 mph S
-Gusts 14 mph
+Gusts 9 mph
 Full forecast and hourly detail
 Ask about Sugar Mountain Resort
 SkiGPT knows this resort’s report, forecast, terrain and season history.
@@ -160,14 +159,14 @@ Reports & Videos
 All stories
 First hand report
 "This is a picture from across the street looking at all of Sugar…"
-A skier · 1 day ago
+A skier · 2 days ago
 Snow & Ski Conditions Sugar Mountain Resort
-Snow Report Last Updated: Dec 30.
-The Sugar Mountain Resort snow report for Dec 30 is a 37" snow depth with 5 of 7 lifts open. Please note ski conditions and snowfall at Sugar Mountain Resort are sourced directly from the ski resort and are only recorded during the official ski season's opening to closing dates.
+Snow Report Last Updated: Dec 31.
+The Sugar Mountain Resort snow report for Dec 31 is a 40" snow depth with 5 of 7 lifts open. Please note ski conditions and snowfall at Sugar Mountain Resort are sourced directly from the ski resort and are only recorded during the official ski season's opening to closing dates.
 Related News
-The Perfect Family Ski Vacation: Ski Deer Valley, Stay in Heber Valley
-5 Ways To Experience a Montana Winter
 Experience British Columbia: Four Bucket-List-Worthy Ski Adventures
+The Perfect Family Ski Vacation: Ski Deer Valley, Stay in Heber Valley
+Ski South Tyrol: Where the Alps Meet Italian Dolce Vita
 Top Ski Town Celebrations for New Year's Eve
 What's New for the 2025-26 Ski Season
 Contact OnTheSnow /

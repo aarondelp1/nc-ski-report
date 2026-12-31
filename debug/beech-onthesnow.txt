@@ -30,9 +30,9 @@ Snow Planner
 Lift Tickets
 Open · 9:00 AM to 5:00 PM
 Surface: Machine Groomed
-Snow Report Last Updated: Dec 30
-4" of fresh snow in the latest report, 12" in three days.
-4"
+Updated today
+8" of fresh snow in the last three days. Little or no snow is forecast over the next 7 days.
+0"
 new snow in 24 hr
 44–58"
 snow depth
@@ -48,7 +48,7 @@ Last 7 days
 13"
 Reported by the resort
 Next 7 days
-1"
+0"
 Jan 1 to Jan 7
 Reported
 Forecast · Select a day for details
@@ -81,7 +81,6 @@ Mo
 4
 Tu
 5
-1"
 We
 6
 Th
@@ -111,23 +110,23 @@ Night skiing
 5:00 PM to 10:00 PM Thu and Fri
 View trail map
 On the mountain today
-Lifts 9:00 AM to 5:00 PM
-Sunny from base to summit
+Now until last chair at 5:00 PM
+Cloudy from base to summit
 Elevation
 Temperature
 Wind
 Summit
 5,505'
-22° – 32°
-Wind 3 mph W , Gusts 13 mph
-3 mph W
-Gusts 13 mph
+32°
+Wind 2 mph SW , Gusts 7 mph
+2 mph SW
+Gusts 7 mph
 Base
 4,675'
-25° – 34°
-Wind 1 mph W , Gusts 13 mph
-1 mph W
-Gusts 13 mph
+34°
+Wind 1 mph SW , Gusts 7 mph
+1 mph SW
+Gusts 7 mph
 Full forecast and hourly detail
 Ask about Beech Mountain Resort
 SkiGPT knows this resort’s report, forecast, terrain and season history.
@@ -157,16 +156,16 @@ Reports & Videos
 All stories
 First hand report
 "Lots of snow and people, lift lines 15-25 minutes for the main quads,…"
-Jacob · 7 hr ago
+Jacob · 18 hr ago
 Snow & Ski Conditions Beech Mountain Resort
-Snow Report Last Updated: Dec 30.
-The Beech Mountain Resort snow report for Dec 30 is a 44" snow depth with 9 of 10 lifts open. Please note ski conditions and snowfall at Beech Mountain Resort are sourced directly from the ski resort and are only recorded during the official ski season's opening to closing dates.
+Snow Report Last Updated: Dec 31.
+The Beech Mountain Resort snow report for Dec 31 is a 44" snow depth with 9 of 10 lifts open. Please note ski conditions and snowfall at Beech Mountain Resort are sourced directly from the ski resort and are only recorded during the official ski season's opening to closing dates.
 Related News
-Alpe d'Huez and Les 2 Alpes: The French Resorts to Discover This Winter
-Bucket-List-Worthy Ski Experiences in Oregon
-From North America to Verbier: Make Your Epic Pass Truly Epic
-Experience Telluride—the Soul of the Mountains
-You came for the game, Stay for The Greatest Snow on Earth®
+16 Resorts, Endless Powder: Discover the Pure Magic of Skiing in Utah
+Sun Valley Resort: America’s Original Destination Ski Resort
+The Perfect Family Ski Vacation: Ski Deer Valley, Stay in Heber Valley
+Crested Butte Is a Colorado Ski Trip at Its Best
+Jackson Hole–Two Mountains, One Great Resort
 Contact OnTheSnow /
 Advertise
 Sign Up For Our Newsletter

@@ -30,17 +30,17 @@ Snow Planner
 Lift Tickets
 Open · 9:00 AM to 10:00 PM
 Surface: Machine Made
-Snow Report Last Updated: Dec 30
-1" of fresh snow in the latest report, 3" in three days.
-1"
+Updated today
+1" of fresh snow in the last three days. Little or no snow is forecast over the next 7 days.
+0"
 new snow in 24 hr
-24–44"
+24–48"
 snow depth
-Base 24" · Summit 44"
+Base 24" · Summit 48"
 5 of 5
 lifts open
-14 of 18
-runs open · 78%
+15 of 18
+runs open · 83%
 Terrain, lift hours and trail map Provide Feedback on the Snow Report
 Cataloochee Ski Area snowfall
 Snow history
@@ -48,7 +48,7 @@ Last 7 days
 3"
 Reported by the resort
 Next 7 days
-2"
+0"
 Jan 1 to Jan 7
 Reported
 Forecast · Select a day for details
@@ -79,7 +79,6 @@ Mo
 4
 Tu
 5
-2"
 We
 6
 Th
@@ -110,23 +109,24 @@ Night skiing
 6:00 PM to 10:00 PM Every day
 View trail map
 On the mountain today
-Lifts 9:00 AM to 10:00 PM
-Sunny from base to summit
+Now until last chair at 10:00 PM
+Clear from base to summit
 Elevation
 Temperature
 Wind
 Summit
 5,400'
-26° – 38°
-Wind 3 mph W , Gusts 15 mph
-3 mph W
-Gusts 15 mph
+31° – 38°
+Feels like 25°
+Wind 3 mph SW , Gusts 17 mph
+3 mph SW
+Gusts 17 mph
 Base
 4,659'
-29° – 41°
-Wind 2 mph W , Gusts 15 mph
-2 mph W
-Gusts 15 mph
+33° – 40°
+Wind 3 mph SW , Gusts 17 mph
+3 mph SW
+Gusts 17 mph
 Full forecast and hourly detail
 Ask about Cataloochee Ski Area
 SkiGPT knows this resort’s report, forecast, terrain and season history.
@@ -153,13 +153,13 @@ Virginia
 Snowshoe Mountain
 West Virginia
 Snow & Ski Conditions Cataloochee Ski Area
-Snow Report Last Updated: Dec 30.
-The Cataloochee Ski Area snow report for Dec 30 is a 24" snow depth with 5 of 5 lifts open. Please note ski conditions and snowfall at Cataloochee Ski Area are sourced directly from the ski resort and are only recorded during the official ski season's opening to closing dates.
+Snow Report Last Updated: Dec 31.
+The Cataloochee Ski Area snow report for Dec 31 is a 24" snow depth with 5 of 5 lifts open. Please note ski conditions and snowfall at Cataloochee Ski Area are sourced directly from the ski resort and are only recorded during the official ski season's opening to closing dates.
 Related News
-From North America to Verbier: Make Your Epic Pass Truly Epic
-Ski, Explore, and Experience Innsbruck All on One Pass
-The Greatest Snow on Earth®: Your Complete Guide to Skiing Utah
-Ski South Tyrol: Where the Alps Meet Italian Dolce Vita
+Experience Telluride—the Soul of the Mountains
+5 Ways To Experience a Montana Winter
+Sun Valley Resort: America’s Original Destination Ski Resort
+Park City, Utah—Year-Round Play, the Mountainkind™ Way
 2026/27 Indy Pass Buyer's Guide
 Contact OnTheSnow /
 Advertise
