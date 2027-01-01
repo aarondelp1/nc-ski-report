@@ -196,56 +196,78 @@ export function summarizeDays(rows, periods = [], todayDate) {
 
 // ---------- scoring ----------
 
-// Score a ski day 0-100. Weighted toward natural snow, then snowmaking
-// weather, then the day itself, then how much of the mountain is open.
+// Score a ski day 0-100. Built so a normal good day (solid base, most of the
+// mountain open, dry and sunny) lands in "Good" even with no new snow, and
+// fresh snow or great weather pushes it to "Go".
+//   On the ground now: up to 30 for terrain open, up to 20 for base depth
+//   Fresh snow: up to 20, scaled by the base underneath it
+//   Snowmaking nights: up to 10 (more when the base is thin)
+//   Ski-day weather: up to 12 for temperature, up to 8 for sun and dry skies
+//   Rain and strong gusts take points off.
+export const LABELS = [[80, "Go"], [55, "Good"], [35, "Fair"], [0, "Skip"]];
+
+function skyPoints(text) {
+  if (!text) return 4; // no text forecast: neutral
+  const t = text.toLowerCase();
+  if (/rain|drizzle|freezing|sleet|thunder|fog/.test(t)) return /slight chance|chance/.test(t) ? 2 : 0;
+  if (/snow/.test(t)) return 4;
+  if (/sunny|clear|partly cloudy/.test(t)) return 8;
+  return 4; // cloudy
+}
+
 export function scoreDay(day, conditions) {
   const reasons = [];
+  const c = conditions || {};
   let score = 0;
 
-  const c = conditions || {};
-  const credit = baseCredit(c.baseIn);
-  const fresh = day.freshIn + day.snowDuringSkiIn * 0.5;
-  const snowPts = Math.min(40, fresh * 10) * credit;
-  score += snowPts;
-  if (fresh >= 0.5) {
-    if (credit < 1) {
-      const why = c.baseIn == null ? "no base reported" : `thin ${c.baseIn}" base`;
-      reasons.push(`${round1(fresh)}" fresh snow, counted at ${Math.round(credit * 100)}% (${why})`);
-    } else reasons.push(`${round1(fresh)}" fresh snow on a solid base`);
+  // what's on the ground now
+  if (c.status !== "closed") {
+    if (c.runsOpen != null && c.runsTotal) {
+      score += (c.runsOpen / c.runsTotal) * 30;
+      reasons.push(`${c.runsOpen}/${c.runsTotal} runs open`);
+    } else score += 15;
+    const credit = baseCredit(c.baseIn);
+    score += credit * 20;
+    if (c.baseIn != null) reasons.push(c.baseIn >= SETTINGS.fullBaseInches ? `solid ${c.baseIn}" base` : `thin ${c.baseIn}" base`);
   }
 
-  // with a thin base, cold nights matter more: snowmaking gets the points fresh snow can't
-  const makeMax = 25 + (1 - credit) * 15;
-  const makePts = Math.min(makeMax, day.snowmakingHrs3Nights * 0.8);
-  score += makePts;
+  // fresh snow, worth less on a thin base
+  const credit = baseCredit(c.baseIn);
+  const fresh = day.freshIn + day.snowDuringSkiIn * 0.5;
+  score += Math.min(20, fresh * 5) * credit;
+  if (fresh >= 0.5) {
+    reasons.unshift(credit < 1
+      ? `${round1(fresh)}" fresh snow, counted at ${Math.round(credit * 100)}% (${c.baseIn == null ? "no base reported" : `thin ${c.baseIn}" base`})`
+      : `${round1(fresh)}" fresh snow on a solid base`);
+  }
+
+  // snowmaking nights keep the surface fresh; they matter more on a thin base
+  const makeMax = 10 + (1 - credit) * 10;
+  score += Math.min(makeMax, day.snowmakingHrs3Nights * 0.8);
   if (day.snowmakingHrs3Nights >= 8) reasons.push(`${day.snowmakingHrs3Nights} snowmaking hrs in last 3 nights`);
-  else reasons.push("little snowmaking weather");
 
-  if (day.hiF <= 20) { score += 8; reasons.push(`very cold (high ${day.hiF}°)`); }
-  else if (day.hiF <= 40) score += 15;
-  else if (day.hiF <= 48) { score += 7; reasons.push(`mild (high ${day.hiF}°), softer snow`); }
-  else reasons.push(`warm (high ${day.hiF}°)`);
+  // the day itself
+  if (day.hiF < 15) { score += 6; reasons.push(`very cold (high ${day.hiF}°)`); }
+  else if (day.hiF <= 45) score += 12;
+  else if (day.hiF <= 52) { score += 7; reasons.push(`warm (high ${day.hiF}°), soft snow by afternoon`); }
+  else { score += 2; reasons.push(`hot (high ${day.hiF}°), slushy`); }
+  const sky = skyPoints(day.forecast);
+  score += sky;
+  if (sky === 8 && day.rainHours < 1) reasons.push(day.forecast ? day.forecast.toLowerCase() : "dry");
 
-  if (day.rainHours >= 2) { score -= 25; reasons.push("rain during the day"); }
+  if (day.rainHours >= 4) { score -= 40; reasons.push("rain most of the day"); }
+  else if (day.rainHours >= 2) { score -= 25; reasons.push("some rain during the day"); }
   if (day.maxGustMph != null && day.maxGustMph >= SETTINGS.windHoldGustMph) {
     score -= 10;
     reasons.push(`gusts to ${day.maxGustMph} mph, possible lift holds`);
   }
 
   if (c.status === "closed") {
-    reasons.push("resort not open yet");
-  } else if (c.runsOpen != null && c.runsTotal) {
-    const pct = c.runsOpen / c.runsTotal;
-    score += pct * 20;
-    reasons.push(`${c.runsOpen}/${c.runsTotal} runs open now`);
-  } else {
-    score += 10; // unknown: neutral
+    return { score: 0, label: "Closed", reasons: [c.temporarily ? "resort closed for now" : "resort not open yet", ...reasons] };
   }
-
   score = Math.max(0, Math.min(100, Math.round(score)));
-  let label = score >= 70 ? "Go" : score >= 50 ? "Good" : score >= 30 ? "Fair" : "Skip";
-  if (c.status === "closed") label = "Closed";
-  return { score: c.status === "closed" ? 0 : score, label, reasons };
+  const label = LABELS.find(([min]) => score >= min)[1];
+  return { score, label, reasons };
 }
 
 // ---------- resort conditions (scraped pages) ----------

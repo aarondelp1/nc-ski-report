@@ -134,7 +134,7 @@ function otherBest(data, today) {
   return regionsOf(data).filter((k) => k !== "nc").map((k) => {
     const b = (data.bestByRegion || {})[k];
     const name = regionName(data, k);
-    return b && b.date >= today && b.score >= 30
+    return b && b.date >= today && b.score >= 35
       ? `<div class="other-best"><b>${esc(name)}:</b> ${relDay(b.date)} at ${esc(b.resort)} <span class="chip ${b.label}">${b.label}</span></div>`
       : `<div class="other-best"><b>${esc(name)}:</b> nothing worth the drive yet</div>`;
   }).join("");
@@ -165,7 +165,7 @@ function render(data) {
   }
 
   // Best day
-  if (data.best && data.best.date >= today && data.best.score >= 30) {
+  if (data.best && data.best.date >= today && data.best.score >= 35) {
     const b = data.best;
     html += `<section class="card best"><h2>Best day to go</h2>
       <div class="big">${relDay(b.date)} · ${esc(b.resort)} <span class="chip ${b.label}">${b.label}</span></div>
@@ -179,9 +179,9 @@ function render(data) {
   const wb = data.settings?.snowmakingWetBulbF ?? 28;
   const fullBase = data.settings?.fullBaseInches ?? 24;
   html += `<section class="card"><h2 class="sec">How the score works</h2>
-    <p class="small" style="margin:0 0 8px">Each day gets 0 to 100 points: up to 40 for fresh natural snow (the 48 hours before the lifts open), up to 25 for snowmaking weather over the three nights before (hours with a wet-bulb temperature of ${wb}°F or colder), up to 15 for a good ski-day temperature, and up to 20 for how much of the mountain is open now. Rain and strong gusts take points off.</p>
-    <p class="small" style="margin:0 0 8px">Fresh snow only gets full credit on a base of ${fullBase}" or more. On a thinner base it counts for less (a 6" base gets a quarter of the credit, 12" gets half), and cold nights for snowmaking count for more instead.</p>
-    <div class="legend small"><span><span class="chip Go">Go</span> 70+</span><span><span class="chip Good">Good</span> 50–69</span><span><span class="chip Fair">Fair</span> 30–49</span><span><span class="chip Skip">Skip</span> under 30</span></div></section>`;
+    <p class="small" style="margin:0 0 8px">Each day gets 0 to 100 points. Most come from what's on the ground: up to 30 for how much of the mountain is open and up to 20 for base depth (full points at ${fullBase}" or more). Up to 20 more for fresh natural snow, which counts for less on a thin base. Up to 10 for cold nights when the resort can make snow. Up to 20 for the day itself: a high of 45°F or below and sunny, dry skies. Rain and strong gusts take points off.</p>
+    <p class="small" style="margin:0 0 8px">A normal day with a solid base, most runs open and good weather lands in Good. It takes fresh snow or an exceptional day to reach Go.</p>
+    <div class="legend small"><span><span class="chip Go">Go</span> 80+</span><span><span class="chip Good">Good</span> 55–79</span><span><span class="chip Fair">Fair</span> 35–54</span><span><span class="chip Skip">Skip</span> under 35</span></div></section>`;
 
   // Week grid
   const dates = [...new Set(data.resorts.flatMap((r) => (r.forecast?.days || []).map((d) => d.date)))].filter((d) => d >= today).sort().slice(0, 7);

@@ -37,7 +37,7 @@ test("forecast summary and scoring", () => {
   const d4 = days.find((d) => d.date === "2026-12-01");
   assert.ok(d4.freshIn >= 3.5, `fresh ${d4.freshIn}`);
   assert.ok(d4.snowmakingHrs > 5);
-  const s = scoreDay(d4, { status: "open", runsOpen: 10, runsTotal: 20 });
+  const s = scoreDay(d4, { status: "open", runsOpen: 10, runsTotal: 20, baseIn: 30 });
   assert.ok(s.score >= 70, JSON.stringify(s));
   assert.equal(s.label, "Go");
   const closed = scoreDay(d4, { status: "closed" });
@@ -171,4 +171,15 @@ test("OnTheSnow layout from Dec 2026", async () => {
   assert.ok(s.runsOpen > 0);
   const t = parseOnTheSnow(await page("timberline-onthesnow-2026-12"), "2026-12-19");
   assert.equal(t.status, "closed");
+});
+
+test("a normal good day with no new snow scores Good", () => {
+  // Hatley Pointe, Jan 1 2027: 24" base, 13/21 open, sunny, 44F, no new snow
+  const day = { freshIn: 0, snowDuringSkiIn: 0, snowmakingHrs3Nights: 14, hiF: 44, rainHours: 0, maxGustMph: 8, forecast: "Mostly Sunny" };
+  const s = scoreDay(day, { status: "open", runsOpen: 13, runsTotal: 21, baseIn: 24 });
+  assert.equal(s.label, "Good", JSON.stringify(s));
+  const powder = scoreDay({ ...day, freshIn: 5, hiF: 28 }, { status: "open", runsOpen: 13, runsTotal: 21, baseIn: 24 });
+  assert.equal(powder.label, "Go", JSON.stringify(powder));
+  const rainy = scoreDay({ ...day, rainHours: 5, forecast: "Rain" }, { status: "open", runsOpen: 13, runsTotal: 21, baseIn: 24 });
+  assert.ok(rainy.score < 35, JSON.stringify(rainy));
 });
