@@ -32,7 +32,7 @@ Snow Planner
 Lift Tickets
 Lift Access
 Ski Vacations
-Open · 9:00 AM to 4:30 PM
+Closed for the day · First chair tomorrow 9:00 AM
 Surface: Packed Powder
 Updated today
 1" of fresh snow in the last three days. Little or no snow is forecast over the next 7 days.
@@ -42,9 +42,9 @@ new snow in 24 hr
 base
 Usually 33"
 8 of 14
-lifts open
+lifts open today
 27 of 61
-runs open · 44%
+runs open today · 44%
 Lift and run breakdown Provide Feedback on the Snow Report
 A note from Snowshoe Mountain
 See Snowshoe offers
@@ -212,29 +212,31 @@ Intermediate
 Bluehorn
 Groomed
 Show all 28
-On the mountain today
-Now until last chair at 4:30 PM
-Sunny from base to summit
+On the mountain tomorrow
+Saturday, Jan 2 · whole day
+Fog from base to summit
 Elevation
 Temperature
 Wind
 Summit
 4,849'
-30°
-Wind 9 mph W , Gusts 18 mph
-9 mph W
-Gusts 18 mph
+18° – 20°
+Feels like 6°
+Wind 14 mph N , Gusts 36 mph
+14 mph N
+Gusts 36 mph
 Base
 3,346'
-32°
-Wind 4 mph W , Gusts 21 mph
-4 mph W
-Gusts 21 mph
+20° – 22°
+Feels like 12°
+Wind 9 mph N , Gusts 42 mph
+9 mph N
+Gusts 42 mph
 Full forecast and hourly detail
 Ask about Snowshoe Mountain
 SkiGPT knows this resort’s report, forecast, terrain and season history.
 SkiGPT
-Is Snowshoe Mountain worth skiing today? Which runs at Snowshoe Mountain hold the best snow today? Snowshoe Mountain or a nearby resort today?
+Is Snowshoe Mountain worth skiing tomorrow? Which runs at Snowshoe Mountain hold the best snow tomorrow? Snowshoe Mountain or a nearby resort tomorrow?
 Plan Your Trip
 Lift tickets at snowshoemtn.com
 Ski Rental
@@ -269,9 +271,9 @@ Snow & Ski Conditions Snowshoe Mountain
 Snow Report Last Updated: Jan 01.
 The Snowshoe Mountain snow report for Jan 01 is a 50" snow depth with 8 of 14 lifts open. Please note ski conditions and snowfall at Snowshoe Mountain are sourced directly from the ski resort and are only recorded during the official ski season's opening to closing dates.
 Related News
-Jackson Hole–Two Mountains, One Great Resort
-Trade Lift Lines for Laps in Snowmass
-5 Ways To Experience a Montana Winter
+Mammoth Lakes: A Winter Destination Like No Other
+Sun Valley Resort: America’s Original Destination Ski Resort
+Ski, Explore, and Experience Innsbruck All on One Pass
 The Best North America Ski Resorts for the Holidays
 Ski Pass Comparison: Ikon Pass vs. Epic Pass
 Contact OnTheSnow /
