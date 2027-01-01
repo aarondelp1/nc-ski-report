@@ -310,3 +310,13 @@ test("cold morning, warm afternoon: mornings still score well", () => {
   assert.equal(s.label, "Good", JSON.stringify(s));
   assert.match(s.reasons.join(" "), /best before about 1pm, thin spots may show after/);
 });
+
+test("weekends: capped resort is fine, other day trips lose a little", () => {
+  const c = { status: "open", runsOpen: 15, runsTotal: 20, baseIn: 30 };
+  const d = { freshIn: 0, snowDuringSkiIn: 0, snowmakingHrs: 5, snowmakingHrs3Nights: 10, amHiF: 35, hiF: 38, loF: 30, prevHiF: 38, rainHours: 0, rainBeforeHours: 0, iceHours: 0, driveSnowIn: 0, maxGustMph: 10, forecast: "Sunny" };
+  const weekday = scoreDay({ ...d, date: "2027-01-06" }, c, { region: "nc" }).score; // Wednesday
+  const sat = { ...d, date: "2027-01-09" };
+  assert.equal(weekday - scoreDay(sat, c, { region: "nc" }).score, 8);
+  assert.equal(scoreDay(sat, c, { region: "nc", capsCrowds: true }).score, weekday);
+  assert.equal(scoreDay(sat, c, { region: "other" }).score, weekday); // meet-up trips are weekend trips anyway
+});

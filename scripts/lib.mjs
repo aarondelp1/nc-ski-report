@@ -17,6 +17,7 @@ export const SETTINGS = {
   skiFromHour: 9, // the day being scored: lifts open...
   skiToHour: 14, // ...until early afternoon
   holidayPenalty: 15, // MLK, Presidents' Day, Thanksgiving and Christmas-New Year crowds
+  weekendPenalty: 8, // ordinary Saturdays and Sundays at day-trip resorts without a ticket cap
 };
 
 // Big holiday weekends worth avoiding. Returns a name, or null.
@@ -373,10 +374,15 @@ export function scoreDay(day, conditions, resort = {}) {
   }
 
   // big holiday weekends are crowded, except where the resort caps ticket sales
+  // Hatley caps ticket sales, so it's the pick for busy days; the other day trips are best on weekdays
   const holiday = holidayName(day.date);
+  const weekend = day.date && [0, 6].includes(new Date(day.date + "T12:00:00Z").getUTCDay());
   if (holiday) {
     if (resort.capsCrowds) reasons.push(`${holiday}, but ticket sales are capped`);
     else { score -= SETTINGS.holidayPenalty; reasons.push(`${holiday} crowds`); flags.push("crowds"); }
+  } else if (weekend && resort.region === "nc") {
+    if (resort.capsCrowds) reasons.push("weekend, but ticket sales are capped");
+    else { score -= SETTINGS.weekendPenalty; reasons.push("weekend crowds, better on a weekday"); flags.push("crowds"); }
   }
 
   if (day.rainHours >= 4) { score -= 40; reasons.push("rain most of the day"); }
