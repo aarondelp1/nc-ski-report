@@ -374,6 +374,13 @@ export function scoreDay(day, conditions, resort = {}) {
         : `${snow24}" in the last day: mountain roads to the lodge may be snowy`);
       flags.push("roads");
     }
+    // mountain size: longer runs and more terrain make a better day (Hatley, 700 ft, is the yardstick)
+    if (resort.verticalFt) {
+      const size = Math.max(-4, Math.min(5, (resort.verticalFt - 700) / 100));
+      score += size;
+      if (size >= 3) reasons.push(`bigger mountain (${resort.verticalFt.toLocaleString("en-US")} ft vertical)`);
+      else if (size <= -2) reasons.push(`small mountain, short runs (${resort.verticalFt} ft vertical)`);
+    }
     if (resort.region === "nc") {
       const ease = Math.max(0, (SETTINGS.dayTripMaxMinutes - (resort.driveMinutes ?? SETTINGS.dayTripMaxMinutes)) / 10)
         + (resort.access === "easy" ? 3 : resort.access === "steep" ? -2 : 0);

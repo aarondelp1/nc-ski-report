@@ -77,7 +77,7 @@ async function main() {
   for (const r of RESORTS) {
     const prev = previous?.resorts?.find((p) => p.id === r.id);
     const entry = {
-      id: r.id, name: r.name, town: r.town, summitFt: r.summitFt, region: r.region, lat: r.lat, lon: r.lon, route: r.route, capsCrowds: !!r.capsCrowds, driveMinutes: r.driveMinutes, access: r.access,
+      id: r.id, name: r.name, town: r.town, summitFt: r.summitFt, region: r.region, lat: r.lat, lon: r.lon, route: r.route, capsCrowds: !!r.capsCrowds, driveMinutes: r.driveMinutes, access: r.access, verticalFt: r.verticalFt, acres: r.acres, longestRunMi: r.longestRunMi,
       drives: r.drives,
       reportUrl: r.reportUrl, onTheSnowUrl: onTheSnowUrl(r.onTheSnow),
       errors: [],

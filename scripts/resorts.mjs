@@ -1,5 +1,6 @@
 // The resorts the report covers. Coordinates are near each summit so the
 // forecast reflects ski-area elevation rather than the valley below.
+// verticalFt / acres / longestRunMi: mountain size (resort and OnTheSnow listings; the longer-trip ones are less certain).
 // access: how hard the last climb to the lodge is after snow.
 //   easy = just off a main highway, moderate = some mountain road, steep = long switchbacks, 4WD/chains signs
 // Drive times are rough estimates without traffic or snow. Add another
@@ -17,6 +18,9 @@ export const RESORTS = [
     region: "nc",
     driveMinutes: 225,
     access: "moderate",
+    verticalFt: 1200,
+    acres: 125,
+    longestRunMi: 1.5,
     route: "boone",
     onTheSnow: "north-carolina/sugar-mountain-resort",
   },
@@ -32,6 +36,9 @@ export const RESORTS = [
     region: "nc",
     driveMinutes: 225,
     access: "steep",
+    verticalFt: 830,
+    acres: 95,
+    longestRunMi: 1.0,
     route: "boone",
     onTheSnow: "north-carolina/ski-beech-mountain-resort",
   },
@@ -47,6 +54,9 @@ export const RESORTS = [
     region: "nc",
     driveMinutes: 210,
     access: "easy",
+    verticalFt: 365,
+    acres: 27,
+    longestRunMi: 0.5,
     route: "boone",
     onTheSnow: "north-carolina/appalachian-ski-mtn",
   },
@@ -63,6 +73,9 @@ export const RESORTS = [
     capsCrowds: true,
     driveMinutes: 240,
     access: "moderate",
+    verticalFt: 700,
+    acres: 54,
+    longestRunMi: 0.7,
     route: "west",
     onTheSnow: "north-carolina/wolf-ridge-ski-resort",
   },
@@ -79,6 +92,9 @@ export const RESORTS = [
     route: "north",
     driveMinutes: 225,
     access: "easy",
+    verticalFt: 603,
+    acres: 90,
+    longestRunMi: 1.25,
     onTheSnow: "west-virginia/winterplace-ski-resort",
   },
   {
@@ -93,6 +109,9 @@ export const RESORTS = [
     region: "other",
     driveMinutes: 270,
     access: "steep",
+    verticalFt: 740,
+    acres: 50,
+    longestRunMi: 0.66,
     route: "west",
     onTheSnow: "north-carolina/cataloochee-ski-area",
   },
@@ -108,6 +127,8 @@ export const RESORTS = [
     region: "other",
     driveMinutes: 255,
     access: "moderate",
+    verticalFt: 1110,
+    acres: 71,
     onTheSnow: "virginia/massanutten",
   },
   {
@@ -122,6 +143,8 @@ export const RESORTS = [
     region: "other",
     driveMinutes: 360,
     access: "steep",
+    verticalFt: 1500,
+    acres: 251,
     onTheSnow: "west-virginia/snowshoe-mountain-resort",
   },
   {
@@ -136,6 +159,8 @@ export const RESORTS = [
     region: "other",
     driveMinutes: 375,
     access: "moderate",
+    verticalFt: 1000,
+    acres: 100,
     onTheSnow: "west-virginia/timberline-four-seasons",
   },
 ];

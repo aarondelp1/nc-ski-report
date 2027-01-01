@@ -334,3 +334,14 @@ test("fresh snow on the access road and easy drives", () => {
   const diff = scoreDay(dry, c, { region: "nc", access: "easy", driveMinutes: 210 }).score - scoreDay(dry, c, { region: "nc", access: "steep", driveMinutes: 225 }).score;
   assert.ok(diff >= 5 && diff <= 8, String(diff));
 });
+
+test("mountain size nudges the score", () => {
+  const c = { status: "open", runsOpen: 15, runsTotal: 20, baseIn: 30 };
+  const d = { date: "2027-01-06", freshIn: 0, snowDuringSkiIn: 0, snow24In: 0, snowmakingHrs: 5, snowmakingHrs3Nights: 10, amHiF: 30, hiF: 35, loF: 25, prevHiF: 35, rainHours: 0, rainBeforeHours: 0, iceHours: 0, driveSnowIn: 0, maxGustMph: 10, forecast: "Sunny" };
+  const sugar = scoreDay(d, c, { region: "nc", access: "moderate", driveMinutes: 225, verticalFt: 1200 });
+  const app = scoreDay(d, c, { region: "nc", access: "easy", driveMinutes: 210, verticalFt: 365 });
+  const hatley = scoreDay(d, c, { region: "nc", access: "moderate", driveMinutes: 240, verticalFt: 700 });
+  assert.ok(sugar.score > app.score && app.score > hatley.score - 1, `${sugar.score} ${app.score} ${hatley.score}`);
+  assert.match(app.reasons.join(" "), /small mountain, short runs/);
+  assert.match(sugar.reasons.join(" "), /bigger mountain/);
+});
