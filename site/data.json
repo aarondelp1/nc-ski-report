@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T17:22:00.339Z",
+  "generatedAt": "2027-01-01T17:27:01.296Z",
   "settings": {
     "snowmakingWetBulbF": 28,
     "snowAlertInches": 2,
@@ -65,9 +65,9 @@
   },
   "routeUrls": {
     "Raleigh": "https://api.weather.gov/gridpoints/RAH/74,57",
+    "I-40 Old Fort grade": "https://api.weather.gov/gridpoints/GSP/68,77",
     "US-421 climb to Boone": "https://api.weather.gov/gridpoints/RNK/23,17",
-    "I-40 near Statesville": "https://api.weather.gov/gridpoints/GSP/115,89",
-    "I-40 Old Fort grade": "https://api.weather.gov/gridpoints/GSP/68,77"
+    "I-40 near Statesville": "https://api.weather.gov/gridpoints/GSP/115,89"
   },
   "best": {
     "resortId": "hatley",
@@ -409,16 +409,14 @@
       },
       "conditions": {
         "source": "OnTheSnow",
-        "liftsOpen": 6,
-        "runsOpen": 14,
-        "baseIn": 42,
-        "summitIn": 77,
-        "lastStorm": "2\" on 12-29-2026",
-        "note": "Snowmaking is not in progress.",
         "updated": "2027-01-01",
+        "baseIn": 42,
+        "liftsOpen": 6,
         "liftsTotal": 7,
+        "runsOpen": 14,
         "runsTotal": 20,
         "new24In": 0,
+        "summitIn": 77,
         "status": "open",
         "stale": false,
         "found": true
@@ -1396,7 +1394,7 @@
             "driveSnowIn": 0,
             "maxGustMph": 8,
             "forecast": "Partly Sunny",
-            "forecastDetail": "Partly sunny. High near 46, with temperatures falling to around 40 in the afternoon. West wind around 3 mph.",
+            "forecastDetail": "Partly sunny. High near 46, with temperatures falling to around 40 in the afternoon. West wind around 2 mph.",
             "nightBefore": null,
             "road": {
               "ice": [],
@@ -1654,7 +1652,6 @@
       },
       "conditions": {
         "source": "OnTheSnow",
-        "note": "We`re so excited to see everyone today and looking ahead as the 2026-2027 season is now certainly underway. We will continue snowmaking as temperatures allow, and are working hard to get more terrain opened for you as quickly as possible. As we head into…",
         "updated": "2027-01-01",
         "baseIn": 28,
         "liftsOpen": 5,
@@ -2190,7 +2187,6 @@
       },
       "conditions": {
         "source": "OnTheSnow",
-        "note": "Slopes are now open for 2026/2027 season. Check the snow report for hours of operation & terrain updates! Snowtubing is now open 9am-9pm through January 3rd!",
         "updated": "2027-01-01",
         "baseIn": 36,
         "liftsOpen": 9,
@@ -2491,14 +2487,14 @@
         "text": "https://api.weather.gov/gridpoints/PBZ/105,6/forecast"
       },
       "forecast": {
-        "updated": "2027-01-01T17:01:20+00:00",
+        "updated": "2027-01-01T17:21:10+00:00",
         "days": [
           {
             "date": "2027-01-01",
             "snowDayIn": 0,
             "snowDuringSkiIn": 0,
             "freshIn": 0,
-            "hiF": 31,
+            "hiF": 33,
             "loF": 15,
             "snowmakingHrs": 3,
             "snowmakingHrs3Nights": 3,
@@ -2507,9 +2503,9 @@
             "prevHiF": null,
             "iceHours": 0,
             "driveSnowIn": 0,
-            "maxGustMph": 16,
+            "maxGustMph": 20,
             "forecast": "Partly Sunny",
-            "forecastDetail": "Partly sunny, with a high near 38. West wind 5 to 8 mph.",
+            "forecastDetail": "Partly sunny, with a high near 38. Southwest wind 2 to 8 mph.",
             "nightBefore": null,
             "score": 64,
             "label": "Good",
@@ -2531,7 +2527,7 @@
             "snowmakingHrs3Nights": 5,
             "rainHours": 0,
             "rainBeforeHours": 0,
-            "prevHiF": 36,
+            "prevHiF": 33,
             "iceHours": 0,
             "driveSnowIn": 0.2,
             "maxGustMph": 23,
