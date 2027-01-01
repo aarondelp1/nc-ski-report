@@ -15,7 +15,33 @@ export const SETTINGS = {
   refreezeLowF: 28, // ...and a low this cold freezes it hard overnight
   skiFromHour: 9, // the day being scored: lifts open...
   skiToHour: 14, // ...until early afternoon
+  holidayPenalty: 15, // MLK, Presidents' Day, Thanksgiving and Christmas-New Year crowds
 };
+
+// Big holiday weekends worth avoiding. Returns a name, or null.
+export function holidayName(dateStr) {
+  if (!dateStr) return null;
+  const d = new Date(dateStr + "T12:00:00Z");
+  const y = d.getUTCFullYear(), mo = d.getUTCMonth(), day = d.getUTCDate();
+  const nthWeekday = (month, weekday, n) => {
+    const first = new Date(Date.UTC(y, month, 1, 12));
+    return 1 + ((weekday - first.getUTCDay() + 7) % 7) + (n - 1) * 7;
+  };
+  const inRange = (month, from, to) => mo === month && day >= from && day <= to;
+  const mlk = nthWeekday(0, 1, 3);
+  if (inRange(0, mlk - 2, mlk)) return "MLK weekend";
+  const pres = nthWeekday(1, 1, 3);
+  if (inRange(1, pres - 2, pres)) return "Presidents' Day weekend";
+  const thanks = nthWeekday(10, 4, 4);
+  if (inRange(10, thanks, thanks + 3)) return "Thanksgiving weekend";
+  if (mo === 11 && day >= 24) return "holiday week";
+  if (mo === 0 && day === 1) return "New Year's Day";
+  if (mo === 0 && day <= 3) {
+    const jan1 = new Date(Date.UTC(y, 0, 1, 12)).getUTCDay(); // New Year's weekend when Jan 1 is Thu-Sat
+    if ([4, 5, 6].includes(jan1) && [0, 6].includes(d.getUTCDay())) return "New Year's weekend";
+  }
+  return null;
+}
 
 // How much a fresh snowfall is worth given the base underneath it (0.2 to 1).
 // Scales smoothly instead of a cutoff: 6" base = 25%, 12" = 50%, 24"+ = full.
@@ -235,14 +261,18 @@ function skyPoints(text) {
   return 4; // cloudy
 }
 
-export function scoreDay(day, conditions) {
+export function scoreDay(day, conditions, resort = {}) {
   const reasons = [];
   const c = conditions || {};
   let score = 0;
 
   // what's on the ground now
   if (c.status !== "closed") {
-    if (c.runsOpen != null && c.runsTotal) {
+    if (c.easyOpen != null && c.easyTotal) {
+      // green and blue terrain is what matters for an easy, fun day
+      score += (c.easyOpen / c.easyTotal) * 30;
+      reasons.push(`${c.easyOpen}/${c.easyTotal} green and blue runs open`);
+    } else if (c.runsOpen != null && c.runsTotal) {
       score += (c.runsOpen / c.runsTotal) * 30;
       reasons.push(`${c.runsOpen}/${c.runsTotal} runs open`);
     } else score += 15;
@@ -330,6 +360,13 @@ export function scoreDay(day, conditions) {
     else if (/chance/.test(txt)) { score -= 12; reasons.push("chance of rain"); }
     else { score -= 25; reasons.push("rain likely"); }
     flags.push("rain");
+  }
+
+  // big holiday weekends are crowded, except where the resort caps ticket sales
+  const holiday = holidayName(day.date);
+  if (holiday) {
+    if (resort.capsCrowds) reasons.push(`${holiday}, but ticket sales are capped`);
+    else { score -= SETTINGS.holidayPenalty; reasons.push(`${holiday} crowds`); flags.push("crowds"); }
   }
 
   if (day.rainHours >= 4) { score -= 40; reasons.push("rain most of the day"); }
@@ -429,6 +466,13 @@ export function parseOnTheSnow(html, todayDate) {
   if (out.liftsOpen == null && (m = /(\d+) of (\d+)\s*lifts open/i.exec(text))) { out.liftsOpen = Number(m[1]); out.liftsTotal = Number(m[2]); }
   if (out.runsOpen == null && (m = /(\d+) of (\d+)\s*(?:runs|trails) open/i.exec(text))) { out.runsOpen = Number(m[1]); out.runsTotal = Number(m[2]); }
   if ((m = /(\d+(?:\.\d+)?)"\s*new snow in 24 hr/i.exec(text))) out.new24In = Number(m[1]);
+  // green and blue runs open, when the page breaks runs out by difficulty
+  const level = (name) => {
+    const x = new RegExp(`\\b${name}\\s*(\\d+)\\s*(?:of|/)\\s*(\\d+)`, "i").exec(text);
+    return x ? [Number(x[1]), Number(x[2])] : null;
+  };
+  const green = level("Beginner"), blue = level("Intermediate");
+  if (green && blue) { out.easyOpen = green[0] + blue[0]; out.easyTotal = green[1] + blue[1]; }
   if (out.baseIn == null && (m = /\bBase\s*(?:[\d,]+'\s*)?(\d+)"/i.exec(text))) out.baseIn = Number(m[1]);
   if ((m = /\bSummit\s*(?:[\d,]+'\s*)?(\d+)"/i.exec(text)) && Number(m[1]) > 0) out.summitIn = Number(m[1]);
 

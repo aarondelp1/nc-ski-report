@@ -13,6 +13,7 @@ export const RESORTS = [
     drives: { Raleigh: "about 3h 45m", Annapolis: "about 7h 45m" },
     reportUrl: "https://www.skisugar.com/",
     region: "nc",
+    driveMinutes: 225,
     route: "boone",
     onTheSnow: "north-carolina/sugar-mountain-resort",
   },
@@ -26,6 +27,7 @@ export const RESORTS = [
     drives: { Raleigh: "about 3h 45m", Annapolis: "about 8h" },
     reportUrl: "https://www.beechmountainresort.com/",
     region: "nc",
+    driveMinutes: 225,
     route: "boone",
     onTheSnow: "north-carolina/ski-beech-mountain-resort",
   },
@@ -39,6 +41,7 @@ export const RESORTS = [
     drives: { Raleigh: "about 3h 30m", Annapolis: "about 7h 30m" },
     reportUrl: "https://appskimtn.com/",
     region: "nc",
+    driveMinutes: 210,
     route: "boone",
     onTheSnow: "north-carolina/appalachian-ski-mtn",
   },
@@ -49,11 +52,27 @@ export const RESORTS = [
     lat: 36.004,
     lon: -82.497,
     summitFt: 4700,
-    drives: { Raleigh: "about 4h 15m", Annapolis: "about 7h 30m" },
+    drives: { Raleigh: "about 4h", Annapolis: "about 7h 30m" },
     reportUrl: "https://hatleypointe.com/slope-report/",
     region: "nc",
+    capsCrowds: true,
+    driveMinutes: 240,
     route: "west",
     onTheSnow: "north-carolina/wolf-ridge-ski-resort",
+  },
+  {
+    id: "winterplace",
+    name: "Winterplace",
+    town: "Ghent, WV",
+    lat: 37.581,
+    lon: -81.113,
+    summitFt: 3600,
+    drives: { Raleigh: "about 3h 45m", Annapolis: "about 6h" },
+    reportUrl: "https://www.winterplace.com/",
+    region: "nc",
+    route: "north",
+    driveMinutes: 225,
+    onTheSnow: "west-virginia/winterplace-ski-resort",
   },
   {
     id: "cataloochee",
@@ -62,9 +81,10 @@ export const RESORTS = [
     lat: 35.563,
     lon: -83.09,
     summitFt: 5400,
-    drives: { Raleigh: "about 4h 15m", Annapolis: "about 8h" },
+    drives: { Raleigh: "about 4h 30m", Annapolis: "about 8h" },
     reportUrl: "https://cataloochee.com/",
-    region: "nc",
+    region: "other",
+    driveMinutes: 270,
     route: "west",
     onTheSnow: "north-carolina/cataloochee-ski-area",
   },
@@ -78,19 +98,8 @@ export const RESORTS = [
     drives: { Raleigh: "about 4h 15m", Annapolis: "about 2h 45m" },
     reportUrl: "https://www.massresort.com/",
     region: "other",
+    driveMinutes: 255,
     onTheSnow: "virginia/massanutten",
-  },
-  {
-    id: "winterplace",
-    name: "Winterplace",
-    town: "Ghent, WV",
-    lat: 37.581,
-    lon: -81.113,
-    summitFt: 3600,
-    drives: { Raleigh: "about 3h 45m", Annapolis: "about 6h" },
-    reportUrl: "https://www.winterplace.com/",
-    region: "other",
-    onTheSnow: "west-virginia/winterplace-ski-resort",
   },
   {
     id: "snowshoe",
@@ -102,6 +111,7 @@ export const RESORTS = [
     drives: { Raleigh: "about 6h", Annapolis: "about 5h 30m" },
     reportUrl: "https://www.snowshoemtn.com/",
     region: "other",
+    driveMinutes: 360,
     onTheSnow: "west-virginia/snowshoe-mountain-resort",
   },
   {
@@ -114,6 +124,7 @@ export const RESORTS = [
     drives: { Raleigh: "about 6h 15m", Annapolis: "about 4h" },
     reportUrl: "https://www.timberlinemountain.com/",
     region: "other",
+    driveMinutes: 375,
     onTheSnow: "west-virginia/timberline-four-seasons",
   },
 ];
@@ -125,8 +136,9 @@ const STATESVILLE = { name: "I-40 near Statesville", lat: 35.78, lon: -80.89, fr
 export const ROUTES = {
   boone: [RALEIGH, STATESVILLE, { name: "US-421 climb to Boone", lat: 36.23, lon: -81.51, from: 6, to: 9 }],
   west: [RALEIGH, STATESVILLE, { name: "I-40 Old Fort grade", lat: 35.62, lon: -82.2, from: 6, to: 9 }],
+  north: [RALEIGH, { name: "Greensboro", lat: 36.07, lon: -79.79, from: 5, to: 7 }, { name: "I-77 at Fancy Gap", lat: 36.66, lon: -80.7, from: 6, to: 9 }],
 };
 
-export const REGIONS = { nc: "North Carolina", other: "Virginia & West Virginia" };
+export const REGIONS = { nc: "Day trips from Raleigh (4 hrs or less)", other: "Longer trips and meet-ups" };
 
 export const onTheSnowUrl = (path) => `https://www.onthesnow.com/${path}/skireport`;

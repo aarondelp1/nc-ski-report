@@ -262,3 +262,35 @@ test("road warnings lower the score once", () => {
   const iced = scoreDay({ ...d, road: { ice: ["US-421 climb to Boone"], snow: {}, blackIce: [] } }, c);
   assert.ok(iced.flags.includes("ice") && base - iced.score === 30);
 });
+
+test("holiday weekends", async () => {
+  const { holidayName } = await import("../scripts/lib.mjs");
+  assert.equal(holidayName("2027-01-16"), "MLK weekend"); // Sat
+  assert.equal(holidayName("2027-01-18"), "MLK weekend"); // Mon
+  assert.equal(holidayName("2027-01-19"), null);
+  assert.equal(holidayName("2027-02-15"), "Presidents' Day weekend");
+  assert.equal(holidayName("2026-11-27"), "Thanksgiving weekend");
+  assert.equal(holidayName("2026-12-28"), "holiday week");
+  assert.equal(holidayName("2027-01-02"), "New Year's weekend");
+  assert.equal(holidayName("2027-01-05"), null);
+  const c = { status: "open", runsOpen: 15, runsTotal: 20, baseIn: 30 };
+  const d = { date: "2027-01-16", freshIn: 0, snowDuringSkiIn: 0, snowmakingHrs: 5, snowmakingHrs3Nights: 10, hiF: 38, loF: 30, prevHiF: 38, rainHours: 0, rainBeforeHours: 0, iceHours: 0, driveSnowIn: 0, maxGustMph: 10, forecast: "Sunny" };
+  const normal = scoreDay({ ...d, date: "2027-01-20" }, c).score;
+  assert.equal(normal - scoreDay(d, c).score, 15);
+  const capped = scoreDay(d, c, { capsCrowds: true });
+  assert.equal(capped.score, normal);
+  assert.match(capped.reasons.join(" "), /ticket sales are capped/);
+});
+
+test("green and blue terrain is read and used", async () => {
+  const { readFile } = await import("node:fs/promises");
+  const wrap = (t) => "<p>" + t.split("\n").join("</p><p>") + "</p>";
+  const txt = await readFile(new URL("./pages/snowshoe-onthesnow-2026-12.txt", import.meta.url), "utf8").catch(() => null);
+  if (txt && /Beginner\s*\d+\s*(?:of|\/)/.test(txt)) {
+    const s = parseOnTheSnow(wrap(txt), "2026-12-19");
+    assert.ok(s.easyTotal > 0 && s.easyOpen <= s.easyTotal);
+  }
+  const c = { status: "open", runsOpen: 10, runsTotal: 40, easyOpen: 18, easyTotal: 20, baseIn: 30 };
+  const d = { freshIn: 0, snowDuringSkiIn: 0, snowmakingHrs3Nights: 10, hiF: 38, rainHours: 0, maxGustMph: 10, forecast: "Sunny" };
+  assert.match(scoreDay(d, c).reasons[0], /18\/20 green and blue/);
+});

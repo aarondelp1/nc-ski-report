@@ -77,7 +77,7 @@ async function main() {
   for (const r of RESORTS) {
     const prev = previous?.resorts?.find((p) => p.id === r.id);
     const entry = {
-      id: r.id, name: r.name, town: r.town, summitFt: r.summitFt, region: r.region, lat: r.lat, lon: r.lon, route: r.route,
+      id: r.id, name: r.name, town: r.town, summitFt: r.summitFt, region: r.region, lat: r.lat, lon: r.lon, route: r.route, capsCrowds: !!r.capsCrowds, driveMinutes: r.driveMinutes,
       drives: r.drives,
       reportUrl: r.reportUrl, onTheSnowUrl: onTheSnowUrl(r.onTheSnow),
       errors: [],
@@ -108,7 +108,7 @@ async function main() {
 
     for (const d of entry.forecast?.days || []) {
       if (r.route) d.road = routes.byRoute[r.route]?.[d.date];
-      Object.assign(d, scoreDay(d, entry.conditions));
+      Object.assign(d, scoreDay(d, entry.conditions, r));
     }
     resorts.push(entry);
     console.log(`${r.name}: ${entry.forecast?.days?.length ?? 0} days, conditions ${JSON.stringify(entry.conditions)}`);

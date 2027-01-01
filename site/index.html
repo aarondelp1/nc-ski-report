@@ -138,6 +138,7 @@ function cellNote(day) {
   if (f.includes("ice")) return "⚠ ice";
   if (f.includes("icy")) return "icy am";
   if (f.includes("roads")) return "roads";
+  if (f.includes("crowds")) return "crowds";
   if (f.includes("rain")) return "rain";
   return day.label;
 }
@@ -184,14 +185,14 @@ function render(data) {
       <div class="muted small">${b.reasons.map(esc).join(" · ")}</div>${otherBest(data, today)}</section>`;
   } else {
     html += `<section class="card best"><h2>Best day to go</h2><div class="big">Nothing worth the drive yet</div>
-      <div class="muted small">No open North Carolina resort has a decent day in the next week.${data.best && data.best.date >= today ? ` Top pick so far: ${relDay(data.best.date)} at ${esc(data.best.resort)} (score ${data.best.score}).` : ""}</div>${otherBest(data, today)}</section>`;
+      <div class="muted small">No day-trip resort has a decent day in the next week.${data.best && data.best.date >= today ? ` Top pick so far: ${relDay(data.best.date)} at ${esc(data.best.resort)} (score ${data.best.score}).` : ""}</div>${otherBest(data, today)}</section>`;
   }
 
   // What the scores mean
   const wb = data.settings?.snowmakingWetBulbF ?? 28;
   const fullBase = data.settings?.fullBaseInches ?? 24;
   html += `<section class="card"><h2 class="sec">How the score works</h2>
-    <p class="small" style="margin:0 0 8px">Each day gets 0 to 100 points. Most come from what's on the ground: up to 30 for how much of the mountain is open and up to 20 for base depth (full points at ${fullBase}" or more). Up to 20 more for fresh natural snow, which counts for less on a thin base. Up to 10 for cold nights when the resort can make snow. Up to 20 for the day itself (opening to 2pm): a high of 45°F or below and sunny, dry skies. Points come off for rain, for a hard freeze after a warm or rainy day (less if the resort made snow overnight), for freezing rain, for snow, freezing rain or possible black ice on the early drive from Raleigh (checked near Raleigh, along I-40 and on the climb into the mountains at the hours you'd pass on a 4am start), and for strong gusts.</p>
+    <p class="small" style="margin:0 0 8px">Each day gets 0 to 100 points. Most come from what's on the ground: up to 30 for how many green and blue runs are open (all runs when a resort doesn't break them out) and up to 20 for base depth (full points at ${fullBase}" or more). Up to 20 more for fresh natural snow, which counts for less on a thin base. Up to 10 for cold nights when the resort can make snow. Up to 20 for the day itself (opening to 2pm): a high of 45°F or below and sunny, dry skies. Points come off for rain, for a hard freeze after a warm or rainy day (less if the resort made snow overnight), for freezing rain, for snow, freezing rain or possible black ice on the early drive from Raleigh (checked near Raleigh, along I-40 and on the climb into the mountains at the hours you'd pass on a 4am start), for strong gusts, and for big holiday weekends (MLK, Presidents' Day, Thanksgiving, Christmas to New Year), except at resorts that cap ticket sales.</p>
     <p class="small" style="margin:0 0 8px">A normal day with a solid base, most runs open and good weather lands in Good. It takes fresh snow or an exceptional day to reach Go.</p>
     <div class="legend small"><span><span class="chip Go">Go</span> 80+</span><span><span class="chip Good">Good</span> 55–79</span><span><span class="chip Fair">Fair</span> 35–54</span><span><span class="chip Skip">Skip</span> under 35</span></div></section>`;
 
@@ -291,7 +292,7 @@ async function liveForecast(data) {
     const f = await fetchForecast(nwsJson, r, today);
     for (const d of f.days) {
       if (r.route) d.road = roads?.byRoute?.[r.route]?.[d.date];
-      Object.assign(d, scoreDay(d, r.conditions));
+      Object.assign(d, scoreDay(d, r.conditions, r));
     }
     r.forecast = { updated: f.updated, days: f.days, live: true };
   }));
