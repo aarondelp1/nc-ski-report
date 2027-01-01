@@ -42,7 +42,7 @@ Base 18" · Summit 36"
 lifts open
 18 of 20
 runs open · 90%
-3 minutes ago
+15 minutes ago
 Summit Snow Cam
 Terrain, lift hours and trail map Provide Feedback on the Snow Report
 Timberline Mountain snowfall
@@ -51,7 +51,7 @@ Last 7 days
 26"
 Reported by the resort
 Next 7 days
-0"
+1"
 Jan 2 to Jan 8 · forecast at the base
 Reported
 Forecast · Select a day for details
@@ -74,6 +74,7 @@ Th
 Today
 Fr
 1
+1"
 Sa
 2
 Su
@@ -141,7 +142,7 @@ Cameras
 2 cameras
 All cameras
 Base Cam
-3 min ago
+15 min ago
 Summit Snow Cam
 Base Cam
 Nearby Resorts

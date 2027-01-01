@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T17:36:06.103Z",
+  "generatedAt": "2027-01-01T17:48:14.650Z",
   "settings": {
     "snowmakingWetBulbF": 28,
     "snowAlertInches": 2,
@@ -89,10 +89,10 @@
   },
   "routeUrls": {
     "I-40 Old Fort grade": "https://api.weather.gov/gridpoints/GSP/68,77",
+    "US-421 climb to Boone": "https://api.weather.gov/gridpoints/RNK/23,17",
+    "Greensboro": "https://api.weather.gov/gridpoints/RAH/32,65",
     "I-40 near Statesville": "https://api.weather.gov/gridpoints/GSP/115,89",
     "Raleigh": "https://api.weather.gov/gridpoints/RAH/74,57",
-    "Greensboro": "https://api.weather.gov/gridpoints/RAH/32,65",
-    "US-421 climb to Boone": "https://api.weather.gov/gridpoints/RNK/23,17",
     "I-77 at Fancy Gap": "https://api.weather.gov/gridpoints/RNK/50,39"
   },
   "best": {
@@ -1418,6 +1418,7 @@
         "runsOpen": 18,
         "runsTotal": 21,
         "new24In": 4,
+        "easyTotal": 15,
         "summitIn": 36,
         "surface": "Machine Groomed",
         "status": "open",
@@ -2057,6 +2058,7 @@
         "runsOpen": 15,
         "runsTotal": 18,
         "new24In": 0,
+        "easyTotal": 15,
         "summitIn": 48,
         "status": "open",
         "stale": false,
@@ -2334,6 +2336,7 @@
         "runsOpen": 9,
         "runsTotal": 23,
         "new24In": 0,
+        "easyTotal": 17,
         "summitIn": 18,
         "surface": "Machine Groomed",
         "status": "open",
@@ -2888,6 +2891,7 @@
         "runsOpen": 18,
         "runsTotal": 20,
         "new24In": 0,
+        "easyTotal": 16,
         "summitIn": 36,
         "surface": "Packed Powder",
         "status": "open",
