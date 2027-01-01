@@ -57,7 +57,7 @@ Last 7 days
 26"
 Reported by the resort
 Next 7 days
-0"
+1"
 Jan 2 to Jan 8 · forecast at 3,799' mid-mountain
 Reported
 Forecast · Select a day for details
@@ -79,6 +79,7 @@ Th
 Today
 Fr
 1
+1"
 Sa
 2
 Su
