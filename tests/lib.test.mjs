@@ -190,7 +190,7 @@ test("refreeze, freezing rain and morning road snow", () => {
   const base = scoreDay(nice, c);
   // a 52 degree day, then 24 overnight with no snowmaking: firm/icy morning
   const refreeze = scoreDay({ ...nice, prevHiF: 52 }, c);
-  assert.equal(base.score - refreeze.score, 15);
+  assert.equal(base.score - refreeze.score, 5); // warm day then freeze: mostly groomed out
   assert.ok(refreeze.flags.includes("icy"));
   // same, but 12 hrs of snowmaking overnight covers much of it
   const covered = scoreDay({ ...nice, prevHiF: 52, snowmakingHrs: 12 }, c);

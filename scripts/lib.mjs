@@ -13,6 +13,7 @@ export const SETTINGS = {
   unknownBaseCredit: 0.5, // share of fresh-snow credit when an open resort reports no base
   meltHighF: 45, // a high this warm softens the snow...
   refreezeLowF: 28, // ...and a low this cold freezes it hard overnight
+  afternoonSoftF: 42, // forecast high (near the summit) where afternoons start getting patchy
   skiFromHour: 9, // the day being scored: lifts open...
   skiToHour: 14, // ...until early afternoon
   holidayPenalty: 15, // MLK, Presidents' Day, Thanksgiving and Christmas-New Year crowds
@@ -304,7 +305,7 @@ export function scoreDay(day, conditions, resort = {}) {
   else if (t <= 40) score += 12;
   else if (t <= 48) { score += 8; reasons.push(`mild morning (${t}°), softer snow`); }
   else { score += 3; reasons.push(`warm morning (${t}°), slushy early`); }
-  if (day.hiF >= SETTINGS.meltHighF && t <= 40) {
+  if (day.hiF >= SETTINGS.afternoonSoftF && t <= 40) {
     const thin = c.baseIn != null && c.baseIn < 30;
     reasons.push(`warms to ${day.hiF}°: best before about 1pm${thin ? ", thin spots may show after" : ""}`);
   }
@@ -321,12 +322,14 @@ export function scoreDay(day, conditions, resort = {}) {
   const hardFreeze = day.loF != null && day.loF <= SETTINGS.refreezeLowF;
   if ((meltedYesterday || rainedBefore) && hardFreeze) {
     const relief = Math.min(1, (day.snowmakingHrs || 0) / 10); // 10+ hrs of fresh snowmaking covers most of it
-    const base = rainedBefore ? 25 : 15; // skiing the morning, before it softens, so this counts for a lot
+    // A warm day then a freeze gets groomed out overnight (Hatley, Jan 1: great morning after a 45 degree day).
+    // Rain then a freeze is the one that leaves ice.
+    const base = rainedBefore ? 25 : 5;
     score -= base * (1 - relief * 0.6);
     const why = rainedBefore ? "rain" : `a ${day.prevHiF}° day`;
     reasons.push(relief >= 0.6
       ? `refreeze after ${why}, but ${day.snowmakingHrs} hrs of snowmaking overnight should help`
-      : `refreeze after ${why}: firm or icy in the morning`);
+      : rainedBefore ? `refreeze after ${why}: firm or icy in the morning` : `refreeze after ${why}: firm early, grooming usually takes care of it`);
     flags.push("icy");
   } else if (rainedBefore) {
     score -= 6;
