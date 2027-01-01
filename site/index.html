@@ -137,6 +137,7 @@ function cellNote(day) {
   if (day.label === "Closed") return "&nbsp;";
   if (f.includes("ice")) return "⚠ ice";
   if (f.includes("icy")) return "icy am";
+  if (f.includes("rain")) return "rain";
   return day.label;
 }
 

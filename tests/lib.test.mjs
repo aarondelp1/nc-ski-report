@@ -224,3 +224,14 @@ test("rain, freezing rain and snow are told apart", () => {
   assert.equal(d3.iceHours, 3);
   assert.equal(d3.rainBeforeHours, 6);
 });
+
+test("written forecast catches light rain", () => {
+  const c = { status: "open", runsOpen: 15, runsTotal: 20, baseIn: 30 };
+  const d = { freshIn: 0, snowDuringSkiIn: 0, snowmakingHrs: 5, snowmakingHrs3Nights: 10, hiF: 40, loF: 30, prevHiF: 40, rainHours: 0, rainBeforeHours: 0, iceHours: 0, driveSnowIn: 0, maxGustMph: 10 };
+  const sunny = scoreDay({ ...d, forecast: "Sunny" }, c).score;
+  assert.ok(sunny - scoreDay({ ...d, forecast: "Rain Showers Likely" }, c).score >= 30);
+  assert.ok(scoreDay({ ...d, forecast: "Chance Light Rain" }, c).score < sunny - 15);
+  assert.ok(scoreDay({ ...d, forecast: "Slight Chance Rain Showers then Mostly Cloudy" }, c).score < sunny);
+  assert.equal(scoreDay({ ...d, forecast: "Snow Showers" }, c).flags.includes("rain"), false);
+  assert.ok(scoreDay({ ...d, forecast: "Freezing Rain Likely" }, c).flags.includes("ice"));
+});

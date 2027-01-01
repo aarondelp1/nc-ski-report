@@ -11,7 +11,7 @@ export const SETTINGS = {
   windHoldGustMph: 40, // gusts that often put lifts on wind hold
   fullBaseInches: 24, // base depth where fresh snow gets full credit; less base, less credit
   unknownBaseCredit: 0.5, // share of fresh-snow credit when an open resort reports no base
-  meltHighF: 48, // a high this warm softens the snow...
+  meltHighF: 45, // a high this warm softens the snow...
   refreezeLowF: 28, // ...and a low this cold freezes it hard overnight
 };
 
@@ -304,6 +304,19 @@ export function scoreDay(day, conditions) {
     score -= 10;
     reasons.push(`${day.driveSnowIn}" falling during the morning drive, the next day may be better`);
     flags.push("roads");
+  }
+
+  // the written forecast catches light rain that barely shows in the hourly amounts
+  const txt = (day.forecast || "").toLowerCase();
+  if (/freezing rain|freezing drizzle|sleet|ice pellets/.test(txt) && !flags.includes("ice")) {
+    score -= /slight chance/.test(txt) ? 10 : 30;
+    reasons.unshift("freezing rain or sleet in the forecast");
+    flags.push("ice");
+  } else if (day.rainHours < 2 && /rain|drizzle|showers/.test(txt) && !/^(?:.*\b)?snow showers(?!.*rain)/.test(txt)) {
+    if (/slight chance/.test(txt)) { score -= 4; reasons.push("slight chance of rain"); }
+    else if (/chance/.test(txt)) { score -= 12; reasons.push("chance of rain"); }
+    else { score -= 25; reasons.push("rain likely"); }
+    flags.push("rain");
   }
 
   if (day.rainHours >= 4) { score -= 40; reasons.push("rain most of the day"); }
