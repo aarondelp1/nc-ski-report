@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T18:01:31.396Z",
+  "generatedAt": "2027-01-01T18:09:16.031Z",
   "settings": {
     "snowmakingWetBulbF": 28,
     "snowAlertInches": 2,
@@ -11,7 +11,8 @@
     "afternoonSoftF": 42,
     "skiFromHour": 9,
     "skiToHour": 14,
-    "holidayPenalty": 15
+    "holidayPenalty": 15,
+    "weekendPenalty": 8
   },
   "regions": {
     "nc": "Day trips from Raleigh (4 hrs or less)",
@@ -90,11 +91,11 @@
   },
   "routeUrls": {
     "Greensboro": "https://api.weather.gov/gridpoints/RAH/32,65",
-    "I-40 Old Fort grade": "https://api.weather.gov/gridpoints/GSP/68,77",
-    "US-421 climb to Boone": "https://api.weather.gov/gridpoints/RNK/23,17",
-    "I-40 near Statesville": "https://api.weather.gov/gridpoints/GSP/115,89",
+    "Raleigh": "https://api.weather.gov/gridpoints/RAH/74,57",
     "I-77 at Fancy Gap": "https://api.weather.gov/gridpoints/RNK/50,39",
-    "Raleigh": "https://api.weather.gov/gridpoints/RAH/74,57"
+    "I-40 near Statesville": "https://api.weather.gov/gridpoints/GSP/115,89",
+    "US-421 climb to Boone": "https://api.weather.gov/gridpoints/RNK/23,17",
+    "I-40 Old Fort grade": "https://api.weather.gov/gridpoints/GSP/68,77"
   },
   "best": {
     "resortId": "appski",
@@ -132,8 +133,8 @@
       "reasons": [
         "18/20 runs open",
         "thin 18\" base",
-        "32 snowmaking hrs in last 3 nights",
-        "mostly sunny"
+        "33 snowmaking hrs in last 3 nights",
+        "sunny"
       ]
     }
   },
@@ -1508,8 +1509,8 @@
             "iceHours": 0,
             "driveSnowIn": 0,
             "maxGustMph": 17,
-            "forecast": "Sunny",
-            "forecastDetail": "Sunny. High near 41, with temperatures falling to around 34 in the afternoon. West wind around 9 mph.",
+            "forecast": "Mostly Sunny",
+            "forecastDetail": "Mostly sunny. High near 41, with temperatures falling to around 34 in the afternoon. West wind around 9 mph.",
             "nightBefore": null,
             "road": {
               "ice": [],
@@ -1524,7 +1525,7 @@
             "reasons": [
               "17/28 runs open",
               "solid 36\" base",
-              "sunny",
+              "mostly sunny",
               "New Year's Day crowds"
             ]
           },
@@ -2403,7 +2404,7 @@
       },
       "conditions": {
         "source": "OnTheSnow",
-        "updated": "2026-12-31",
+        "updated": "2027-01-01",
         "baseIn": 12,
         "liftsOpen": 6,
         "liftsTotal": 8,
@@ -2440,7 +2441,7 @@
         "text": "https://api.weather.gov/gridpoints/RLX/120,76/forecast"
       },
       "forecast": {
-        "updated": "2027-01-01T16:33:59+00:00",
+        "updated": "2027-01-01T17:48:13+00:00",
         "days": [
           {
             "date": "2027-01-01",
@@ -2450,8 +2451,8 @@
             "hiF": 34,
             "amHiF": 30,
             "loF": 17,
-            "snowmakingHrs": 4,
-            "snowmakingHrs3Nights": 4,
+            "snowmakingHrs": 3,
+            "snowmakingHrs3Nights": 3,
             "rainHours": 0,
             "rainBeforeHours": 0,
             "prevHiF": null,
@@ -2461,7 +2462,7 @@
             "forecast": "Partly Sunny",
             "forecastDetail": "Partly sunny, with a high near 36. West wind around 6 mph.",
             "nightBefore": null,
-            "score": 45,
+            "score": 44,
             "label": "Fair",
             "flags": [
               "crowds"
@@ -2482,7 +2483,7 @@
             "amHiF": 27,
             "loF": 27,
             "snowmakingHrs": 12,
-            "snowmakingHrs3Nights": 16,
+            "snowmakingHrs3Nights": 15,
             "rainHours": 0,
             "rainBeforeHours": 0,
             "prevHiF": 35,
@@ -2501,7 +2502,7 @@
               "0.5\" fresh snow on a solid base",
               "25/44 green and blue runs open",
               "solid 50\" base",
-              "16 snowmaking hrs in last 3 nights",
+              "15 snowmaking hrs in last 3 nights",
               "New Year's weekend crowds"
             ]
           },
@@ -2514,7 +2515,7 @@
             "amHiF": 32,
             "loF": 14,
             "snowmakingHrs": 15,
-            "snowmakingHrs3Nights": 31,
+            "snowmakingHrs3Nights": 30,
             "rainHours": 0,
             "rainBeforeHours": 0,
             "prevHiF": 28,
@@ -2533,7 +2534,7 @@
               "0.5\" fresh snow on a solid base",
               "25/44 green and blue runs open",
               "solid 50\" base",
-              "31 snowmaking hrs in last 3 nights",
+              "30 snowmaking hrs in last 3 nights",
               "sunny",
               "New Year's weekend crowds"
             ]
@@ -2728,7 +2729,7 @@
         "text": "https://api.weather.gov/gridpoints/PBZ/105,6/forecast"
       },
       "forecast": {
-        "updated": "2027-01-01T17:21:10+00:00",
+        "updated": "2027-01-01T17:56:15+00:00",
         "days": [
           {
             "date": "2027-01-01",
@@ -2747,7 +2748,7 @@
             "driveSnowIn": 0,
             "maxGustMph": 20,
             "forecast": "Partly Sunny",
-            "forecastDetail": "Partly sunny, with a high near 38. Southwest wind 2 to 8 mph.",
+            "forecastDetail": "Partly sunny, with a high near 38. West wind 5 to 8 mph.",
             "nightBefore": null,
             "score": 49,
             "label": "Fair",
@@ -2763,24 +2764,24 @@
           },
           {
             "date": "2027-01-02",
-            "snowDayIn": 0.4,
+            "snowDayIn": 0.5,
             "snowDuringSkiIn": 0.1,
-            "freshIn": 0.2,
-            "hiF": 29,
-            "amHiF": 28,
-            "loF": 28,
-            "snowmakingHrs": 2,
-            "snowmakingHrs3Nights": 5,
+            "freshIn": 0.4,
+            "hiF": 27,
+            "amHiF": 27,
+            "loF": 26,
+            "snowmakingHrs": 3,
+            "snowmakingHrs3Nights": 6,
             "rainHours": 0,
             "rainBeforeHours": 0,
             "prevHiF": 33,
             "iceHours": 0,
-            "driveSnowIn": 0.2,
+            "driveSnowIn": 0.3,
             "maxGustMph": 23,
-            "forecast": "Chance Snow Showers then Partly Sunny",
-            "forecastDetail": "Patchy fog before 7am, then a chance of snow showers between 7am and 8am. Partly sunny, with a high near 30. Northwest wind 5 to 9 mph, with gusts as high as 26 mph. Chance of precipitation is 30%. New snow accumulation of less than half an inch possible.",
-            "nightBefore": "Mostly Cloudy then Patchy Fog",
-            "score": 48,
+            "forecast": "Chance Light Snow then Partly Sunny",
+            "forecastDetail": "A chance of snow and a slight chance of freezing rain before 9am. Partly sunny, with a high near 29. Northwest wind 5 to 9 mph, with gusts as high as 26 mph. Chance of precipitation is 30%. New snow accumulation of less than one inch possible. Little or no ice accumulation expected.",
+            "nightBefore": "Mostly Cloudy then Chance Light Snow",
+            "score": 49,
             "label": "Fair",
             "flags": [
               "crowds"
@@ -2795,30 +2796,31 @@
             "date": "2027-01-03",
             "snowDayIn": 0,
             "snowDuringSkiIn": 0,
-            "freshIn": 0.4,
-            "hiF": 36,
-            "amHiF": 31,
-            "loF": 15,
+            "freshIn": 0.5,
+            "hiF": 34,
+            "amHiF": 32,
+            "loF": 16,
             "snowmakingHrs": 15,
-            "snowmakingHrs3Nights": 20,
+            "snowmakingHrs3Nights": 21,
             "rainHours": 0,
             "rainBeforeHours": 0,
-            "prevHiF": 29,
+            "prevHiF": 28,
             "iceHours": 0,
             "driveSnowIn": 0,
-            "maxGustMph": 8,
+            "maxGustMph": 9,
             "forecast": "Sunny",
-            "forecastDetail": "Sunny, with a high near 36. Northeast wind around 3 mph.",
-            "nightBefore": "Mostly Clear",
+            "forecastDetail": "Sunny, with a high near 35. Northeast wind around 3 mph.",
+            "nightBefore": "Patchy Freezing Fog",
             "score": 61,
             "label": "Good",
             "flags": [
               "crowds"
             ],
             "reasons": [
+              "0.5\" fresh snow, counted at 75% (thin 18\" base)",
               "18/20 runs open",
               "thin 18\" base",
-              "20 snowmaking hrs in last 3 nights",
+              "21 snowmaking hrs in last 3 nights",
               "sunny",
               "New Year's weekend crowds"
             ]
@@ -2830,17 +2832,17 @@
             "freshIn": 0.1,
             "hiF": 40,
             "amHiF": 36,
-            "loF": 21,
+            "loF": 20,
             "snowmakingHrs": 15,
-            "snowmakingHrs3Nights": 32,
+            "snowmakingHrs3Nights": 33,
             "rainHours": 0,
             "rainBeforeHours": 0,
-            "prevHiF": 36,
+            "prevHiF": 35,
             "iceHours": 0,
             "driveSnowIn": 0,
-            "maxGustMph": 9,
-            "forecast": "Mostly Sunny",
-            "forecastDetail": "Mostly sunny, with a high near 41.",
+            "maxGustMph": 8,
+            "forecast": "Sunny",
+            "forecastDetail": "Sunny, with a high near 41.",
             "nightBefore": "Mostly Clear",
             "score": 75,
             "label": "Good",
@@ -2848,8 +2850,8 @@
             "reasons": [
               "18/20 runs open",
               "thin 18\" base",
-              "32 snowmaking hrs in last 3 nights",
-              "mostly sunny"
+              "33 snowmaking hrs in last 3 nights",
+              "sunny"
             ]
           },
           {
@@ -2858,13 +2860,13 @@
             "snowDuringSkiIn": 0,
             "freshIn": 0,
             "hiF": 41,
-            "amHiF": 38,
-            "loF": 28,
+            "amHiF": 37,
+            "loF": 26,
             "snowmakingHrs": 15,
             "snowmakingHrs3Nights": 45,
             "rainHours": 0,
             "rainBeforeHours": 0,
-            "prevHiF": 41,
+            "prevHiF": 40,
             "iceHours": 0,
             "driveSnowIn": 0,
             "maxGustMph": 8,
@@ -2886,30 +2888,30 @@
             "snowDayIn": 0,
             "snowDuringSkiIn": 0,
             "freshIn": 0,
-            "hiF": 42,
-            "amHiF": 40,
-            "loF": 34,
-            "snowmakingHrs": 0,
-            "snowmakingHrs3Nights": 30,
+            "hiF": 45,
+            "amHiF": 42,
+            "loF": 32,
+            "snowmakingHrs": 2,
+            "snowmakingHrs3Nights": 32,
             "rainHours": 0,
             "rainBeforeHours": 0,
-            "prevHiF": 42,
+            "prevHiF": 41,
             "iceHours": 0,
             "driveSnowIn": 0,
-            "maxGustMph": 8,
+            "maxGustMph": 7,
             "forecast": "Chance Light Rain",
-            "forecastDetail": "A chance of rain. Mostly cloudy, with a high near 44. Chance of precipitation is 50%.",
+            "forecastDetail": "A chance of rain. Mostly cloudy, with a high near 46. Chance of precipitation is 40%.",
             "nightBefore": "Chance Light Rain",
-            "score": 57,
-            "label": "Good",
+            "score": 53,
+            "label": "Fair",
             "flags": [
               "rain"
             ],
             "reasons": [
               "18/20 runs open",
               "thin 18\" base",
-              "30 snowmaking hrs in last 3 nights",
-              "warms to 42°: best before about 1pm, thin spots may show after",
+              "32 snowmaking hrs in last 3 nights",
+              "mild morning (42°), softer snow",
               "chance of rain"
             ]
           },
@@ -2918,21 +2920,21 @@
             "snowDayIn": 0,
             "snowDuringSkiIn": 0,
             "freshIn": 0,
-            "hiF": 43,
-            "amHiF": 41,
-            "loF": 37,
+            "hiF": 44,
+            "amHiF": 42,
+            "loF": 38,
             "snowmakingHrs": 0,
-            "snowmakingHrs3Nights": 15,
+            "snowmakingHrs3Nights": 17,
             "rainHours": 0,
             "rainBeforeHours": 0,
-            "prevHiF": 43,
+            "prevHiF": 45,
             "iceHours": 0,
             "driveSnowIn": 0,
             "maxGustMph": 14,
             "forecast": "Chance Light Rain",
-            "forecastDetail": "A chance of rain. Mostly cloudy, with a high near 44. Chance of precipitation is 40%.",
+            "forecastDetail": "A chance of rain before 1pm. Partly sunny, with a high near 46. Chance of precipitation is 40%.",
             "nightBefore": "Chance Light Rain",
-            "score": 52,
+            "score": 53,
             "label": "Fair",
             "flags": [
               "rain"
@@ -2940,8 +2942,8 @@
             "reasons": [
               "18/20 runs open",
               "thin 18\" base",
-              "15 snowmaking hrs in last 3 nights",
-              "mild morning (41°), softer snow",
+              "17 snowmaking hrs in last 3 nights",
+              "mild morning (42°), softer snow",
               "chance of rain"
             ]
           },
@@ -2950,27 +2952,27 @@
             "snowDayIn": 0,
             "snowDuringSkiIn": 0,
             "freshIn": 0,
-            "hiF": 43,
-            "amHiF": 41,
-            "loF": 37,
+            "hiF": 47,
+            "amHiF": 45,
+            "loF": 38,
             "snowmakingHrs": 0,
-            "snowmakingHrs3Nights": 0,
+            "snowmakingHrs3Nights": 2,
             "rainHours": 0,
             "rainBeforeHours": 0,
-            "prevHiF": 43,
+            "prevHiF": 44,
             "iceHours": 0,
             "driveSnowIn": 0,
-            "maxGustMph": 16,
+            "maxGustMph": 13,
             "forecast": null,
             "forecastDetail": null,
-            "nightBefore": "Chance Light Rain then Chance Rain And Snow",
-            "score": 54,
-            "label": "Fair",
+            "nightBefore": "Slight Chance Light Rain",
+            "score": 56,
+            "label": "Good",
             "flags": [],
             "reasons": [
               "18/20 runs open",
               "thin 18\" base",
-              "mild morning (41°), softer snow"
+              "mild morning (45°), softer snow"
             ]
           }
         ]
