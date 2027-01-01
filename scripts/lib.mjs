@@ -223,6 +223,7 @@ export function summarizeDays(rows, periods = [], todayDate) {
       snowDuringSkiIn: round1(ski.reduce((s, r) => s + r.snowIn, 0)),
       freshIn: round1(fresh.reduce((s, r) => s + r.snowIn, 0)),
       hiF: Math.round(Math.max(...temps)),
+      amHiF: (() => { const am = ski.filter((r) => r.hour < 12).map((r) => r.tempF); return am.length ? Math.round(Math.max(...am)) : null; })(),
       loF: night.length ? Math.round(Math.min(...night.map((r) => r.tempF))) : null,
       snowmakingHrs: night.filter(isMaking).length,
       snowmakingHrs3Nights: threeNights.filter(isMaking).length,
@@ -297,10 +298,16 @@ export function scoreDay(day, conditions, resort = {}) {
   if (day.snowmakingHrs3Nights >= 8) reasons.push(`${day.snowmakingHrs3Nights} snowmaking hrs in last 3 nights`);
 
   // the day itself
-  if (day.hiF < 15) { score += 6; reasons.push(`very cold (high ${day.hiF}°)`); }
-  else if (day.hiF <= 45) score += 12;
-  else if (day.hiF <= 52) { score += 7; reasons.push(`warm (high ${day.hiF}°), soft snow by afternoon`); }
-  else { score += 2; reasons.push(`hot (high ${day.hiF}°), slushy`); }
+  // temperature while you ski the morning; a warm afternoon only softens things after you've had the best of it
+  const t = day.amHiF ?? day.hiF;
+  if (t < 15) { score += 6; reasons.push(`very cold morning (${t}°)`); }
+  else if (t <= 40) score += 12;
+  else if (t <= 48) { score += 8; reasons.push(`mild morning (${t}°), softer snow`); }
+  else { score += 3; reasons.push(`warm morning (${t}°), slushy early`); }
+  if (day.hiF >= SETTINGS.meltHighF && t <= 40) {
+    const thin = c.baseIn != null && c.baseIn < 30;
+    reasons.push(`warms to ${day.hiF}°: best before about 1pm${thin ? ", thin spots may show after" : ""}`);
+  }
   const sky = skyPoints(day.forecast);
   score += sky;
   if (sky === 8 && day.rainHours < 1) reasons.push(day.forecast ? day.forecast.toLowerCase() : "dry");

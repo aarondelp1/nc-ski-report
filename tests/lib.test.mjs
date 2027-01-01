@@ -301,3 +301,12 @@ test("green and blue totals when only the run mix is listed", () => {
   assert.equal(c.easyTotal, 15);
   assert.equal(c.easyOpen, undefined);
 });
+
+test("cold morning, warm afternoon: mornings still score well", () => {
+  // Hatley, Dec 31 2026 and Jan 1 2027: 20s at the start, 45 to 50+ by afternoon, great until about 2pm
+  const c = { status: "open", runsOpen: 18, runsTotal: 21, baseIn: 24 };
+  const d = { freshIn: 0, snowDuringSkiIn: 0, snowmakingHrs: 3, snowmakingHrs3Nights: 9, amHiF: 38, hiF: 50, loF: 25, prevHiF: 44, rainHours: 0, rainBeforeHours: 0, iceHours: 0, driveSnowIn: 0, maxGustMph: 8, forecast: "Sunny" };
+  const s = scoreDay(d, c);
+  assert.equal(s.label, "Good", JSON.stringify(s));
+  assert.match(s.reasons.join(" "), /best before about 1pm, thin spots may show after/);
+});
