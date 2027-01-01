@@ -11,6 +11,8 @@ export const SETTINGS = {
   windHoldGustMph: 40, // gusts that often put lifts on wind hold
   fullBaseInches: 24, // base depth where fresh snow gets full credit; less base, less credit
   unknownBaseCredit: 0.5, // share of fresh-snow credit when an open resort reports no base
+  meltHighF: 48, // a high this warm softens the snow...
+  refreezeLowF: 28, // ...and a low this cold freezes it hard overnight
 };
 
 // How much a fresh snowfall is worth given the base underneath it (0.2 to 1).
@@ -171,7 +173,19 @@ export function summarizeDays(rows, periods = [], todayDate) {
 
     const temps = ski.map((r) => r.tempF);
     const gusts = ski.map((r) => r.gustMph).filter((g) => g != null);
-    const rainHours = ski.filter((r) => r.precipIn > 0.005 && r.tempF > 34).length;
+    // precipitation that isn't falling as snow: rain above freezing, freezing rain or sleet at or below
+    const wetNotSnow = (r) => r.precipIn > 0.005 && r.snowIn < r.precipIn * 3;
+    const isRain = (r) => wetNotSnow(r) && r.tempF > 33;
+    const isIce = (r) => wetNotSnow(r) && r.tempF <= 33;
+    const rainHours = ski.filter(isRain).length;
+    // the 48 hours before lifts open: rain, then a hard freeze overnight, makes a firm or icy surface
+    const rainBeforeHours = fresh.filter(isRain).length;
+    const prevDay = rows.filter((r) => r.date === prev && r.hour >= 9 && r.hour < 17);
+    const prevHiF = prevDay.length >= 4 ? Math.round(Math.max(...prevDay.map((r) => r.tempF))) : null;
+    // the drive up (roughly 4 to 10am): freezing rain, or snow falling on the roads
+    const drive = rows.filter((r) => r.date === date && r.hour >= 4 && r.hour < 10);
+    const iceHours = rows.filter((r) => inWindow(r, prev, 18, date, 17)).filter(isIce).length;
+    const driveSnowIn = drive.reduce((sum, r) => sum + r.snowIn, 0);
     const dayText = textFor(date, true);
     const nightText = textFor(prev, false);
 
@@ -185,6 +199,10 @@ export function summarizeDays(rows, periods = [], todayDate) {
       snowmakingHrs: night.filter(isMaking).length,
       snowmakingHrs3Nights: threeNights.filter(isMaking).length,
       rainHours,
+      rainBeforeHours,
+      prevHiF,
+      iceHours,
+      driveSnowIn: round1(driveSnowIn),
       maxGustMph: gusts.length ? Math.round(Math.max(...gusts)) : null,
       forecast: dayText ? dayText.shortForecast : null,
       forecastDetail: dayText ? dayText.detailedForecast : null,
@@ -255,6 +273,39 @@ export function scoreDay(day, conditions) {
   score += sky;
   if (sky === 8 && day.rainHours < 1) reasons.push(day.forecast ? day.forecast.toLowerCase() : "dry");
 
+  const flags = [];
+
+  // icy surface: yesterday's melt or recent rain, then a hard freeze overnight.
+  // Overnight grooming and snowmaking soften it, so they take some of the penalty back.
+  const meltedYesterday = day.prevHiF != null && day.prevHiF >= SETTINGS.meltHighF;
+  const rainedBefore = (day.rainBeforeHours || 0) >= 2;
+  const hardFreeze = day.loF != null && day.loF <= SETTINGS.refreezeLowF;
+  if ((meltedYesterday || rainedBefore) && hardFreeze) {
+    const relief = Math.min(1, (day.snowmakingHrs || 0) / 10); // 10+ hrs of fresh snowmaking covers most of it
+    const base = rainedBefore ? 18 : 10;
+    score -= base * (1 - relief * 0.6);
+    const why = rainedBefore ? "rain" : `a ${day.prevHiF}° day`;
+    reasons.push(relief >= 0.6
+      ? `refreeze after ${why}, but ${day.snowmakingHrs} hrs of snowmaking overnight should help`
+      : `refreeze after ${why}: firm or icy early, softer by afternoon`);
+    flags.push("icy");
+  } else if (rainedBefore) {
+    score -= 6;
+    reasons.push("rain in the last 2 days");
+  }
+
+  // the drive: freezing rain or sleet is the one to avoid; snow on the roads means a slower, slicker drive
+  if ((day.iceHours || 0) >= 1) {
+    score -= 30;
+    reasons.unshift("freezing rain or sleet possible, icy roads and slopes");
+    flags.push("ice");
+  }
+  if ((day.driveSnowIn || 0) >= 1) {
+    score -= 10;
+    reasons.push(`${day.driveSnowIn}" falling during the morning drive, the next day may be better`);
+    flags.push("roads");
+  }
+
   if (day.rainHours >= 4) { score -= 40; reasons.push("rain most of the day"); }
   else if (day.rainHours >= 2) { score -= 25; reasons.push("some rain during the day"); }
   if (day.maxGustMph != null && day.maxGustMph >= SETTINGS.windHoldGustMph) {
@@ -263,11 +314,11 @@ export function scoreDay(day, conditions) {
   }
 
   if (c.status === "closed") {
-    return { score: 0, label: "Closed", reasons: [c.temporarily ? "resort closed for now" : "resort not open yet", ...reasons] };
+    return { score: 0, label: "Closed", flags, reasons: [c.temporarily ? "resort closed for now" : "resort not open yet", ...reasons] };
   }
   score = Math.max(0, Math.min(100, Math.round(score)));
   const label = LABELS.find(([min]) => score >= min)[1];
-  return { score, label, reasons };
+  return { score, label, flags, reasons };
 }
 
 // ---------- resort conditions (scraped pages) ----------

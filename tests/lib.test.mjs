@@ -183,3 +183,44 @@ test("a normal good day with no new snow scores Good", () => {
   const rainy = scoreDay({ ...day, rainHours: 5, forecast: "Rain" }, { status: "open", runsOpen: 13, runsTotal: 21, baseIn: 24 });
   assert.ok(rainy.score < 35, JSON.stringify(rainy));
 });
+
+test("refreeze, freezing rain and morning road snow", () => {
+  const c = { status: "open", runsOpen: 15, runsTotal: 20, baseIn: 30 };
+  const nice = { freshIn: 0, snowDuringSkiIn: 0, snowmakingHrs: 0, snowmakingHrs3Nights: 10, hiF: 38, loF: 24, prevHiF: 40, rainHours: 0, rainBeforeHours: 0, iceHours: 0, driveSnowIn: 0, maxGustMph: 10, forecast: "Sunny" };
+  const base = scoreDay(nice, c);
+  // a 52 degree day, then 24 overnight with no snowmaking: firm/icy morning
+  const refreeze = scoreDay({ ...nice, prevHiF: 52 }, c);
+  assert.equal(base.score - refreeze.score, 10);
+  assert.ok(refreeze.flags.includes("icy"));
+  // same, but 12 hrs of snowmaking overnight covers much of it
+  const covered = scoreDay({ ...nice, prevHiF: 52, snowmakingHrs: 12 }, c);
+  assert.ok(covered.score > refreeze.score && covered.score < base.score + 1);
+  assert.match(covered.reasons.join(" "), /snowmaking overnight should help/);
+  // rain yesterday then a hard freeze is worse than a warm day
+  const rainFreeze = scoreDay({ ...nice, rainBeforeHours: 5 }, c);
+  assert.ok(rainFreeze.score < refreeze.score);
+  // freezing rain: avoid
+  const ice = scoreDay({ ...nice, iceHours: 3 }, c);
+  assert.ok(ice.score < 55 && ice.flags.includes("ice"), JSON.stringify(ice));
+  // snow falling on the drive up
+  const roads = scoreDay({ ...nice, driveSnowIn: 3 }, c);
+  assert.ok(roads.flags.includes("roads"));
+});
+
+test("rain, freezing rain and snow are told apart", () => {
+  const t0 = Date.parse("2026-12-10T05:00:00Z"); // local midnight
+  const rows = [];
+  for (let h = 0; h < 72; h++) {
+    const day = Math.floor(h / 24), hr = h % 24;
+    let tempF = 36, precipIn = 0, snowIn = 0;
+    if (day === 1 && hr >= 10 && hr < 16) { precipIn = 0.05; tempF = 40; } // rain on day 2
+    if (day === 2 && hr >= 5 && hr < 8) { precipIn = 0.03; tempF = 31; } // freezing rain day 3 morning
+    rows.push({ t: t0 + h * 3600e3, date: `2026-12-1${day}`, hour: hr, tempF, wetBulbF: tempF - 2, snowIn, precipIn, gustMph: 5, pop: null });
+  }
+  const days = summarizeDays(rows, [], "2026-12-10");
+  const d2 = days.find((d) => d.date === "2026-12-11");
+  const d3 = days.find((d) => d.date === "2026-12-12");
+  assert.equal(d2.rainHours, 6);
+  assert.equal(d3.iceHours, 3);
+  assert.equal(d3.rainBeforeHours, 6);
+});

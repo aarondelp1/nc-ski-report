@@ -130,6 +130,16 @@ const short = { sugar: "Sugar", beech: "Beech", appski: "App Ski", hatley: "Hatl
 const regionName = (data, id) => (data.regions && data.regions[id]) || (id === "nc" ? "North Carolina" : "Other states");
 const regionsOf = (data) => [...new Set(data.resorts.map((r) => r.region || "nc"))];
 
+// Small note under each score in the grid: new snow first, then ice warnings, then the label
+function cellNote(day) {
+  const f = day.flags || [];
+  if (day.snowDayIn >= 0.5) return day.snowDayIn + '"';
+  if (day.label === "Closed") return "&nbsp;";
+  if (f.includes("ice")) return "⚠ ice";
+  if (f.includes("icy")) return "icy am";
+  return day.label;
+}
+
 function otherBest(data, today) {
   return regionsOf(data).filter((k) => k !== "nc").map((k) => {
     const b = (data.bestByRegion || {})[k];
@@ -179,7 +189,7 @@ function render(data) {
   const wb = data.settings?.snowmakingWetBulbF ?? 28;
   const fullBase = data.settings?.fullBaseInches ?? 24;
   html += `<section class="card"><h2 class="sec">How the score works</h2>
-    <p class="small" style="margin:0 0 8px">Each day gets 0 to 100 points. Most come from what's on the ground: up to 30 for how much of the mountain is open and up to 20 for base depth (full points at ${fullBase}" or more). Up to 20 more for fresh natural snow, which counts for less on a thin base. Up to 10 for cold nights when the resort can make snow. Up to 20 for the day itself: a high of 45°F or below and sunny, dry skies. Rain and strong gusts take points off.</p>
+    <p class="small" style="margin:0 0 8px">Each day gets 0 to 100 points. Most come from what's on the ground: up to 30 for how much of the mountain is open and up to 20 for base depth (full points at ${fullBase}" or more). Up to 20 more for fresh natural snow, which counts for less on a thin base. Up to 10 for cold nights when the resort can make snow. Up to 20 for the day itself: a high of 45°F or below and sunny, dry skies. Points come off for rain, for a hard freeze after a warm or rainy day (less if the resort made snow overnight), for freezing rain, for snow falling during the morning drive, and for strong gusts.</p>
     <p class="small" style="margin:0 0 8px">A normal day with a solid base, most runs open and good weather lands in Good. It takes fresh snow or an exceptional day to reach Go.</p>
     <div class="legend small"><span><span class="chip Go">Go</span> 80+</span><span><span class="chip Good">Good</span> 55–79</span><span><span class="chip Fair">Fair</span> 35–54</span><span><span class="chip Skip">Skip</span> under 35</span></div></section>`;
 
@@ -199,7 +209,7 @@ function render(data) {
       for (const d of dates) {
         const day = r.forecast?.days?.find((x) => x.date === d);
         html += day
-          ? `<button class="cell ${day.label}" data-jump="${r.id}-${d}">${day.label === "Closed" ? "—" : day.score}<span class="s">${day.snowDayIn >= 0.5 ? day.snowDayIn + '"' : day.label === "Closed" ? "&nbsp;" : day.label}</span></button>`
+          ? `<button class="cell ${day.label}" data-jump="${r.id}-${d}">${day.label === "Closed" ? "—" : day.score}<span class="s">${cellNote(day)}</span></button>`
           : `<div class="cell empty">·</div>`;
       }
     }
