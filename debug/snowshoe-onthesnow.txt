@@ -34,8 +34,8 @@ Lift Access
 Ski Vacations
 Open · 9:00 AM to 4:30 PM
 Surface: Packed Powder
-Snow Report Last Updated: Dec 31
-8" of fresh snow in the last three days. Little or no snow is forecast over the next 7 days.
+Updated today
+1" of fresh snow in the last three days. Little or no snow is forecast over the next 7 days.
 0"
 new snow in 24 hr
 50"
@@ -43,13 +43,13 @@ base
 Usually 33"
 7 of 14
 lifts open
-25 of 61
-runs open · 40%
+26 of 61
+runs open · 42%
 Lift and run breakdown Provide Feedback on the Snow Report
 A note from Snowshoe Mountain
 See Snowshoe offers
-Happy New Years Eve, Snowshoe! What a way to wrap up 2026. This past storm laid down a beautiful blanket of natural snow, setting us up nicely for the new year ahead. Soaring Eagle and Powder Ridge are now spinning, more beginner terrain has joined the lineup, and Widowmaker is expected to make its seasonal debut today! Snowmaking is also back underway, including across the road on Cupp Run. We're building on this momentum and looking forward to a snowy start to 2027.
-We've got multiple NYE parties happening across the mountain tonight. Find your perfect 2027 vibe on our website and grab your tickets to ring in the New Year.
+Happy New Years! We're thankful for all of you and especially thankful for our community and staff. The tail end of 2026 has been a wild ride but y'all took in full stride with smiles on your face. We couldn't have done it without you! We're excited for the adventures 2027 holds for us. Starting off strong with Backcountry Snowmobile Tours and more terrain expansions. JHook is expected to join the lineup today.
+Need some morning fuel after those late night parties? Shavers Center has you covered with slope side breakfast sandwiches and hot coffee.
 Read more
 Snowshoe Mountain snowfall
 Snow history
@@ -100,7 +100,7 @@ You'll be signed up for Powder Alerts and our weekly newsletter. Unsubscribe any
 Snowshoe Mountain lifts and terrain
 Skiable terrain
 257 acres
-86 acres open
+101 acres open
 Terrain parks
 4
 1 of 4 open
@@ -109,8 +109,8 @@ Beginner
 17 of 24 open
 70%
 Intermediate
-7 of 20 open
-35%
+8 of 20 open
+40%
 Advanced
 1 of 15 open
 6%
@@ -124,7 +124,7 @@ Night skiing
 4:30 PM to 9:00 PM Every day
 View trail map
 Lift and run status
-From Snowshoe Mountain's report
+From Snowshoe Mountain's report, updated 11:14 AM
 Lifts
 8 of 14 running
 Ballhooter
@@ -145,12 +145,12 @@ Wonder Carpet
 Surface lift
 Show closed lifts (6)
 Runs
-26 of 65 open · 25 groomed
-Open 26
-Groomed 25
+27 of 65 open · 26 groomed
+Open 27
+Groomed 26
 Night 3
 Beginner 17/25
-Intermediate 7/20
+Intermediate 8/20
 Expert 1/16
 Progression Park
 Groomed
@@ -210,25 +210,26 @@ Groomed
 Intermediate
 Cross Cut
 Groomed
-Show all 26
+Show all 27
 On the mountain today
-Lifts 9:00 AM to 4:30 PM
-Cloudy from base to summit
+Now until last chair at 4:30 PM
+Mostly Sunny from base to summit
 Elevation
 Temperature
 Wind
 Summit
 4,849'
-26° – 30°
-Wind 8 mph W , Gusts 21 mph
-8 mph W
-Gusts 21 mph
+31°
+Feels like 25°
+Wind 9 mph W , Gusts 19 mph
+9 mph W
+Gusts 19 mph
 Base
 3,346'
-28° – 32°
-Wind 4 mph W , Gusts 24 mph
+33°
+Wind 4 mph W , Gusts 21 mph
 4 mph W
-Gusts 24 mph
+Gusts 21 mph
 Full forecast and hourly detail
 Ask about Snowshoe Mountain
 SkiGPT knows this resort’s report, forecast, terrain and season history.
@@ -265,12 +266,12 @@ First hand report
 "Today there was 20/60 trails open, but looking forward to more…"
 Thomas P. · 4 days ago
 Snow & Ski Conditions Snowshoe Mountain
-Snow Report Last Updated: Dec 31.
-The Snowshoe Mountain snow report for Dec 31 is a 50" snow depth with 7 of 14 lifts open. Please note ski conditions and snowfall at Snowshoe Mountain are sourced directly from the ski resort and are only recorded during the official ski season's opening to closing dates.
+Snow Report Last Updated: Jan 01.
+The Snowshoe Mountain snow report for Jan 01 is a 50" snow depth with 7 of 14 lifts open. Please note ski conditions and snowfall at Snowshoe Mountain are sourced directly from the ski resort and are only recorded during the official ski season's opening to closing dates.
 Related News
-Alpe d'Huez and Les 2 Alpes: The French Resorts to Discover This Winter
-You came for the game, Stay for The Greatest Snow on Earth®
-Bucket-List-Worthy Ski Experiences in Oregon
+Jackson Hole–Two Mountains, One Great Resort
+Trade Lift Lines for Laps in Snowmass
+5 Ways To Experience a Montana Winter
 The Best North America Ski Resorts for the Holidays
 Ski Pass Comparison: Ikon Pass vs. Epic Pass
 Contact OnTheSnow /
