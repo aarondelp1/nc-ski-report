@@ -92,14 +92,14 @@ Night Skiing and Riding
 Details
 BASE
 36.7&deg;
-HI: 36.7&deg;
+HI: 36.9&deg;
 LO: 26.2&deg;
-1/1/27 12:26pm
+1/1/27 12:31pm
 SUMMIT
 33.8&deg;
 HI: 35.0&deg;
 LO: 27.6&deg;
-1/1/27 12:44pm
+1/1/27 12:49pm
 AveryWeather.com
 Weather.com
 NUMBER OF
