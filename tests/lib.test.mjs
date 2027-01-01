@@ -294,3 +294,10 @@ test("green and blue terrain is read and used", async () => {
   const d = { freshIn: 0, snowDuringSkiIn: 0, snowmakingHrs3Nights: 10, hiF: 38, rainHours: 0, maxGustMph: 10, forecast: "Sunny" };
   assert.match(scoreDay(d, c).reasons[0], /18\/20 green and blue/);
 });
+
+test("green and blue totals when only the run mix is listed", () => {
+  const html = "<p>Terrain by difficulty</p><p>Beginner</p><p>19% · 4 runs</p><p>Intermediate</p><p>52% · 11 runs</p><p>Advanced</p><p>14% · 3 runs</p>";
+  const c = parseOnTheSnow(html, "2027-01-01");
+  assert.equal(c.easyTotal, 15);
+  assert.equal(c.easyOpen, undefined);
+});

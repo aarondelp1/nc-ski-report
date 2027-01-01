@@ -68,7 +68,8 @@
   .stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; margin: 12px 0 6px; }
   .stat { background: var(--bg); border-radius: 10px; padding: 7px 4px; text-align: center; }
   .stat b { display: block; font-size: 17px; }
-  .stat span { font-size: 11px; color: var(--muted); }
+  .stat span { font-size: 11px; color: var(--muted); display: block; }
+  .stat em { font-style: normal; font-size: 10.5px; color: var(--muted); display: block; margin-top: 1px; }
   .links { display: flex; gap: 14px; flex-wrap: wrap; font-size: 14px; margin-top: 6px; }
   a { color: var(--accent); text-decoration: none; font-weight: 600; }
   .legend { display: flex; flex-wrap: wrap; gap: 8px 14px; }
@@ -230,16 +231,19 @@ function render(data) {
     const c = r.conditions || {};
     const status = c.status === "open" ? "open" : c.status === "closed" ? "closed" : "unknown";
     const statusText = status === "open" ? "Open" : status === "closed" ? (c.temporarily ? "Closed for now" : c.projectedOpening ? `Opens ~${esc(c.projectedOpening)}` : "Closed") : "Status unknown";
-    const stat = (v, label) => `<div class="stat"><b>${v ?? "–"}</b><span>${label}</span></div>`;
+    const stat = (v, label, sub) => `<div class="stat"><b>${v ?? "–"}</b><span>${label}</span>${sub ? `<em>${sub}</em>` : ""}</div>`;
+    const frac = (open, total) => (open != null ? `${open}${total ? "/" + total : ""}` : null);
+    const pct = (open, total) => (open != null && total ? `${Math.round((open / total) * 100)}% open` : "");
+    const closedNow = status === "closed";
     html += `<section class="card" id="r-${r.id}">
       <div class="rhead"><div><h3>${esc(r.name)}</h3><div class="muted small">${esc(r.town)}</div>
       <div class="muted small">🚗 ${Object.entries(r.drives || (r.driveFromRaleigh ? { Raleigh: r.driveFromRaleigh } : {})).map(([from, t]) => `${esc(from)} ${esc(t.replace("about ", "~"))}`).join(" · ")}</div></div>
       <span class="status ${status}">${statusText}</span></div>
       <div class="stats">
-        ${stat(c.runsOpen != null ? `${c.runsOpen}${c.runsTotal ? "/" + c.runsTotal : ""}` : null, "runs")}
-        ${stat(c.liftsOpen != null ? `${c.liftsOpen}${c.liftsTotal ? "/" + c.liftsTotal : ""}` : null, "lifts")}
-        ${stat(c.baseIn != null ? c.baseIn + '"' : null, "base")}
-        ${stat(c.summitIn != null ? c.summitIn + '"' : null, "summit")}
+        ${stat(frac(c.runsOpen, c.runsTotal), "all runs", pct(c.runsOpen, c.runsTotal))}
+        ${stat(frac(c.easyOpen, c.easyTotal) ?? (c.easyTotal ? `?/${c.easyTotal}` : closedNow ? null : "n/a"), "green & blue", c.easyOpen != null ? pct(c.easyOpen, c.easyTotal) : closedNow ? "" : "open count not listed")}
+        ${stat(frac(c.liftsOpen, c.liftsTotal), "lifts")}
+        ${stat(c.baseIn != null ? c.baseIn + '"' : null, "base", c.summitIn != null ? `${c.summitIn}" summit` : "")}
       </div>
       ${c.note ? `<div class="note">“${esc(c.note)}”</div>` : ""}
       <div class="muted small">${[c.surface, c.new24In ? `${c.new24In}" new in 24 hrs` : null, c.lastStorm ? "last storm " + c.lastStorm : null, c.updated ? `report ${md(c.updated)}` : null, c.source ? "via " + c.source : null].filter(Boolean).map(esc).join(" · ")}</div>

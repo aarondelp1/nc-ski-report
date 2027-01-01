@@ -473,6 +473,12 @@ export function parseOnTheSnow(html, todayDate) {
   };
   const green = level("Beginner"), blue = level("Intermediate");
   if (green && blue) { out.easyOpen = green[0] + blue[0]; out.easyTotal = green[1] + blue[1]; }
+  else {
+    // some pages only give the mix of runs ("Beginner 19% · 4 runs"), not how many are open
+    const count = (name) => { const x = new RegExp(`\\b${name}\\s*\\d+%\\s*·\\s*(\\d+) runs?`, "i").exec(text); return x ? Number(x[1]) : null; };
+    const g = count("Beginner"), b = count("Intermediate");
+    if (g != null && b != null) out.easyTotal = g + b;
+  }
   if (out.baseIn == null && (m = /\bBase\s*(?:[\d,]+'\s*)?(\d+)"/i.exec(text))) out.baseIn = Number(m[1]);
   if ((m = /\bSummit\s*(?:[\d,]+'\s*)?(\d+)"/i.exec(text)) && Number(m[1]) > 0) out.summitIn = Number(m[1]);
 
