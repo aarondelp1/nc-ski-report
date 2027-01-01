@@ -13,6 +13,8 @@ export const SETTINGS = {
   unknownBaseCredit: 0.5, // share of fresh-snow credit when an open resort reports no base
   meltHighF: 45, // a high this warm softens the snow...
   refreezeLowF: 28, // ...and a low this cold freezes it hard overnight
+  skiFromHour: 9, // the day being scored: lifts open...
+  skiToHour: 14, // ...until early afternoon
 };
 
 // How much a fresh snowfall is worth given the base underneath it (0.2 to 1).
@@ -161,7 +163,7 @@ export function summarizeDays(rows, periods = [], todayDate) {
   for (const date of dates) {
     const prev = addDays(date, -1);
     const prev2 = addDays(date, -2);
-    const ski = rows.filter((r) => r.date === date && r.hour >= 9 && r.hour < 17);
+    const ski = rows.filter((r) => r.date === date && r.hour >= SETTINGS.skiFromHour && r.hour < SETTINGS.skiToHour);
     if (ski.length < 4) continue; // not enough forecast left for this day
 
     const night = rows.filter((r) => inWindow(r, prev, 18, date, 9));
@@ -282,12 +284,12 @@ export function scoreDay(day, conditions) {
   const hardFreeze = day.loF != null && day.loF <= SETTINGS.refreezeLowF;
   if ((meltedYesterday || rainedBefore) && hardFreeze) {
     const relief = Math.min(1, (day.snowmakingHrs || 0) / 10); // 10+ hrs of fresh snowmaking covers most of it
-    const base = rainedBefore ? 18 : 10;
+    const base = rainedBefore ? 25 : 15; // skiing the morning, before it softens, so this counts for a lot
     score -= base * (1 - relief * 0.6);
     const why = rainedBefore ? "rain" : `a ${day.prevHiF}° day`;
     reasons.push(relief >= 0.6
       ? `refreeze after ${why}, but ${day.snowmakingHrs} hrs of snowmaking overnight should help`
-      : `refreeze after ${why}: firm or icy early, softer by afternoon`);
+      : `refreeze after ${why}: firm or icy in the morning`);
     flags.push("icy");
   } else if (rainedBefore) {
     score -= 6;
@@ -300,9 +302,20 @@ export function scoreDay(day, conditions) {
     reasons.unshift("freezing rain or sleet possible, icy roads and slopes");
     flags.push("ice");
   }
-  if ((day.driveSnowIn || 0) >= 1) {
-    score -= 10;
-    reasons.push(`${day.driveSnowIn}" falling during the morning drive, the next day may be better`);
+  // the drive up: snow near the resort early, plus checks along the route from Raleigh
+  const road = day.road || {};
+  const roadNotes = [];
+  if ((day.driveSnowIn || 0) >= 1) roadNotes.push(`${day.driveSnowIn}" falling near the resort early`);
+  for (const [where, inches] of Object.entries(road.snow || {})) roadNotes.push(`${inches}" of snow near ${where}`);
+  for (const where of road.blackIce || []) roadNotes.push(`possible black ice near ${where}`);
+  if ((road.ice || []).length && !flags.includes("ice")) {
+    score -= 30;
+    reasons.unshift(`freezing rain or sleet on the drive near ${road.ice.join(" and ")}`);
+    flags.push("ice");
+  }
+  if (roadNotes.length) {
+    score -= 12;
+    reasons.push(`drive up: ${roadNotes.join("; ")}`);
     flags.push("roads");
   }
 
@@ -542,4 +555,57 @@ export async function fetchForecast(fetchJson, { lat, lon, nws }, todayDate) {
   const rows = hourlyFromGrid(grid);
   const days = summarizeDays(rows, text?.properties?.periods || [], todayDate);
   return { updated: grid.properties?.updateTime || new Date().toISOString(), days, nws: urls };
+}
+
+// ---------- the drive ----------
+
+// What the roads look like at one spot on the route during the hours you'd pass it.
+export function checkRoadSpot(rows, date, fromHour, toHour) {
+  const inWin = rows.filter((r) => r.date === date && r.hour >= fromHour && r.hour < toHour);
+  if (!inWin.length) return null;
+  const wetNotSnow = (r) => r.precipIn > 0.005 && r.snowIn < r.precipIn * 3;
+  const iceHours = inWin.filter((r) => wetNotSnow(r) && r.tempF <= 33).length;
+  const snowIn = inWin.reduce((sum, r) => sum + r.snowIn, 0);
+  // black ice: rain or melt in the 12 hours before, then below freezing while you drive
+  const startT = inWin[0].t;
+  const wetBefore = rows.some((r) => r.t < startT && r.t >= startT - 12 * HOUR && wetNotSnow(r) && r.tempF > 33);
+  const freezing = Math.min(...inWin.map((r) => r.tempF)) <= 32;
+  return { iceHours, snowIn: round1(snowIn), blackIce: wetBefore && freezing };
+}
+
+// Fetch the forecast for each spot on each route and summarize the drive for each day.
+// Returns { routeId: { "YYYY-MM-DD": { ice: [names], snow: {name: inches}, blackIce: [names] } } }
+export async function fetchRoutes(fetchJson, routes, cachedUrls = {}) {
+  const spots = new Map();
+  for (const list of Object.values(routes)) for (const p of list) spots.set(p.name, p);
+  const rowsBySpot = {};
+  const urls = {};
+  await Promise.all([...spots.values()].map(async (p) => {
+    try {
+      let u = cachedUrls[p.name];
+      if (!u) {
+        const point = await fetchJson(`https://api.weather.gov/points/${p.lat},${p.lon}`);
+        u = point.properties.forecastGridData;
+      }
+      rowsBySpot[p.name] = hourlyFromGrid(await fetchJson(u));
+      urls[p.name] = u;
+    } catch { /* a missing spot just means no warning from it */ }
+  }));
+  const out = {};
+  for (const [id, list] of Object.entries(routes)) {
+    out[id] = {};
+    const dates = new Set(list.flatMap((p) => (rowsBySpot[p.name] || []).map((r) => r.date)));
+    for (const date of dates) {
+      const day = { ice: [], snow: {}, blackIce: [] };
+      for (const p of list) {
+        const c = rowsBySpot[p.name] && checkRoadSpot(rowsBySpot[p.name], date, p.from, p.to);
+        if (!c) continue;
+        if (c.iceHours >= 1) day.ice.push(p.name);
+        if (c.snowIn >= 1) day.snow[p.name] = c.snowIn;
+        if (c.blackIce) day.blackIce.push(p.name);
+      }
+      out[id][date] = day;
+    }
+  }
+  return { byRoute: out, urls };
 }

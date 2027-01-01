@@ -13,6 +13,7 @@ export const RESORTS = [
     drives: { Raleigh: "about 3h 45m", Annapolis: "about 7h 45m" },
     reportUrl: "https://www.skisugar.com/",
     region: "nc",
+    route: "boone",
     onTheSnow: "north-carolina/sugar-mountain-resort",
   },
   {
@@ -25,6 +26,7 @@ export const RESORTS = [
     drives: { Raleigh: "about 3h 45m", Annapolis: "about 8h" },
     reportUrl: "https://www.beechmountainresort.com/",
     region: "nc",
+    route: "boone",
     onTheSnow: "north-carolina/ski-beech-mountain-resort",
   },
   {
@@ -37,6 +39,7 @@ export const RESORTS = [
     drives: { Raleigh: "about 3h 30m", Annapolis: "about 7h 30m" },
     reportUrl: "https://appskimtn.com/",
     region: "nc",
+    route: "boone",
     onTheSnow: "north-carolina/appalachian-ski-mtn",
   },
   {
@@ -49,6 +52,7 @@ export const RESORTS = [
     drives: { Raleigh: "about 4h 15m", Annapolis: "about 7h 30m" },
     reportUrl: "https://hatleypointe.com/slope-report/",
     region: "nc",
+    route: "west",
     onTheSnow: "north-carolina/wolf-ridge-ski-resort",
   },
   {
@@ -61,6 +65,7 @@ export const RESORTS = [
     drives: { Raleigh: "about 4h 15m", Annapolis: "about 8h" },
     reportUrl: "https://cataloochee.com/",
     region: "nc",
+    route: "west",
     onTheSnow: "north-carolina/cataloochee-ski-area",
   },
   {
@@ -112,6 +117,15 @@ export const RESORTS = [
     onTheSnow: "west-virginia/timberline-four-seasons",
   },
 ];
+
+// Spots along the drive from Raleigh, with the hours (local) you'd pass them
+// on a 4am start. Used to warn about snow, freezing rain and black ice.
+const RALEIGH = { name: "Raleigh", lat: 35.78, lon: -78.64, from: 4, to: 6 };
+const STATESVILLE = { name: "I-40 near Statesville", lat: 35.78, lon: -80.89, from: 5, to: 8 };
+export const ROUTES = {
+  boone: [RALEIGH, STATESVILLE, { name: "US-421 climb to Boone", lat: 36.23, lon: -81.51, from: 6, to: 9 }],
+  west: [RALEIGH, STATESVILLE, { name: "I-40 Old Fort grade", lat: 35.62, lon: -82.2, from: 6, to: 9 }],
+};
 
 export const REGIONS = { nc: "North Carolina", other: "Virginia & West Virginia" };
 

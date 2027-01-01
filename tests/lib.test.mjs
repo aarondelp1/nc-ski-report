@@ -190,7 +190,7 @@ test("refreeze, freezing rain and morning road snow", () => {
   const base = scoreDay(nice, c);
   // a 52 degree day, then 24 overnight with no snowmaking: firm/icy morning
   const refreeze = scoreDay({ ...nice, prevHiF: 52 }, c);
-  assert.equal(base.score - refreeze.score, 10);
+  assert.equal(base.score - refreeze.score, 15);
   assert.ok(refreeze.flags.includes("icy"));
   // same, but 12 hrs of snowmaking overnight covers much of it
   const covered = scoreDay({ ...nice, prevHiF: 52, snowmakingHrs: 12 }, c);
@@ -220,7 +220,7 @@ test("rain, freezing rain and snow are told apart", () => {
   const days = summarizeDays(rows, [], "2026-12-10");
   const d2 = days.find((d) => d.date === "2026-12-11");
   const d3 = days.find((d) => d.date === "2026-12-12");
-  assert.equal(d2.rainHours, 6);
+  assert.equal(d2.rainHours, 4); // ski window is 9am to 2pm
   assert.equal(d3.iceHours, 3);
   assert.equal(d3.rainBeforeHours, 6);
 });
@@ -234,4 +234,31 @@ test("written forecast catches light rain", () => {
   assert.ok(scoreDay({ ...d, forecast: "Slight Chance Rain Showers then Mostly Cloudy" }, c).score < sunny);
   assert.equal(scoreDay({ ...d, forecast: "Snow Showers" }, c).flags.includes("rain"), false);
   assert.ok(scoreDay({ ...d, forecast: "Freezing Rain Likely" }, c).flags.includes("ice"));
+});
+
+test("road spots: snow, freezing rain and black ice on the drive", async () => {
+  const { checkRoadSpot } = await import("../scripts/lib.mjs");
+  const t0 = Date.parse("2026-12-10T05:00:00Z");
+  const mk = (fn) => Array.from({ length: 48 }, (_, h) => ({ t: t0 + h * 3600e3, date: h < 24 ? "2026-12-10" : "2026-12-11", hour: h % 24, snowIn: 0, precipIn: 0, tempF: 40, ...fn(h % 24, Math.floor(h / 24)) }));
+  // rain in the evening, then 29F at 6am next morning: black ice
+  const black = checkRoadSpot(mk((hr, d) => (d === 0 && hr >= 18 && hr < 22 ? { precipIn: 0.05, tempF: 38 } : d === 1 && hr < 9 ? { tempF: 29 } : {})), "2026-12-11", 6, 9);
+  assert.equal(black.blackIce, true);
+  const snow = checkRoadSpot(mk((hr, d) => (d === 1 && hr >= 5 && hr < 8 ? { snowIn: 0.5, precipIn: 0.05, tempF: 28 } : {})), "2026-12-11", 5, 8);
+  assert.equal(snow.snowIn, 1.5);
+  assert.equal(snow.iceHours, 0);
+  const ice = checkRoadSpot(mk((hr, d) => (d === 1 && hr >= 6 && hr < 8 ? { precipIn: 0.04, tempF: 31 } : {})), "2026-12-11", 6, 9);
+  assert.equal(ice.iceHours, 2);
+  const clear = checkRoadSpot(mk(() => ({})), "2026-12-11", 6, 9);
+  assert.deepEqual(clear, { iceHours: 0, snowIn: 0, blackIce: false });
+});
+
+test("road warnings lower the score once", () => {
+  const c = { status: "open", runsOpen: 15, runsTotal: 20, baseIn: 30 };
+  const d = { freshIn: 0, snowDuringSkiIn: 0, snowmakingHrs: 5, snowmakingHrs3Nights: 10, hiF: 38, loF: 30, prevHiF: 38, rainHours: 0, rainBeforeHours: 0, iceHours: 0, driveSnowIn: 0, maxGustMph: 10, forecast: "Sunny" };
+  const base = scoreDay(d, c).score;
+  const bad = scoreDay({ ...d, road: { ice: [], snow: { "I-40 near Statesville": 2 }, blackIce: ["Raleigh"] } }, c);
+  assert.equal(base - bad.score, 12);
+  assert.match(bad.reasons.join(" "), /black ice near Raleigh/);
+  const iced = scoreDay({ ...d, road: { ice: ["US-421 climb to Boone"], snow: {}, blackIce: [] } }, c);
+  assert.ok(iced.flags.includes("ice") && base - iced.score === 30);
 });

@@ -1,10 +1,10 @@
 // Fetches forecasts and resort conditions, then writes site/data.json.
 // Runs on a schedule in GitHub Actions. Usage: node scripts/update.mjs
 import { readFile, writeFile, mkdir } from "node:fs/promises";
-import { RESORTS, REGIONS, onTheSnowUrl } from "./resorts.mjs";
+import { RESORTS, REGIONS, ROUTES, onTheSnowUrl } from "./resorts.mjs";
 import {
   SETTINGS, localParts, hourlyFromGrid, summarizeDays, scoreDay,
-  parseOnTheSnow, parseOfficial, mergeConditions, htmlToText, summarizeReport, fetchForecast,
+  parseOnTheSnow, parseOfficial, mergeConditions, htmlToText, summarizeReport, fetchForecast, fetchRoutes,
 } from "./lib.mjs";
 
 const OUT = new URL("../site/data.json", import.meta.url);
@@ -69,11 +69,15 @@ async function main() {
   let previous = null;
   try { previous = JSON.parse(await readFile(OUT, "utf8")); } catch {}
 
+  // road conditions along the drive from Raleigh
+  let routes = { byRoute: {}, urls: previous?.routeUrls || {} };
+  try { routes = await fetchRoutes(nwsJson, ROUTES, previous?.routeUrls); } catch (e) { console.log(`routes: ${e.message}`); }
+
   const resorts = [];
   for (const r of RESORTS) {
     const prev = previous?.resorts?.find((p) => p.id === r.id);
     const entry = {
-      id: r.id, name: r.name, town: r.town, summitFt: r.summitFt, region: r.region, lat: r.lat, lon: r.lon,
+      id: r.id, name: r.name, town: r.town, summitFt: r.summitFt, region: r.region, lat: r.lat, lon: r.lon, route: r.route,
       drives: r.drives,
       reportUrl: r.reportUrl, onTheSnowUrl: onTheSnowUrl(r.onTheSnow),
       errors: [],
@@ -102,7 +106,10 @@ async function main() {
       if (prev?.conditions) entry.conditions = { ...prev.conditions, fromPreviousRun: true };
     }
 
-    for (const d of entry.forecast?.days || []) Object.assign(d, scoreDay(d, entry.conditions));
+    for (const d of entry.forecast?.days || []) {
+      if (r.route) d.road = routes.byRoute[r.route]?.[d.date];
+      Object.assign(d, scoreDay(d, entry.conditions));
+    }
     resorts.push(entry);
     console.log(`${r.name}: ${entry.forecast?.days?.length ?? 0} days, conditions ${JSON.stringify(entry.conditions)}`);
     if (entry.errors.length) console.log(`  problems: ${entry.errors.join("; ")}`);
@@ -110,7 +117,7 @@ async function main() {
 
   const { snowAlerts, bestByRegion, best } = summarizeReport(resorts, now);
 
-  const data = { generatedAt: new Date(now).toISOString(), settings: SETTINGS, regions: REGIONS, best, bestByRegion, snowAlerts, resorts };
+  const data = { generatedAt: new Date(now).toISOString(), settings: SETTINGS, regions: REGIONS, routes: ROUTES, routeUrls: routes.urls, best, bestByRegion, snowAlerts, resorts };
   await mkdir(new URL("../site/", import.meta.url), { recursive: true });
   await writeFile(OUT, JSON.stringify(data, null, 2) + "\n");
   console.log(`wrote site/data.json, best day: ${best ? `${best.resort} ${best.date} (${best.score})` : "none"}`);
