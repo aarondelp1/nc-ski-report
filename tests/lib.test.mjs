@@ -320,3 +320,17 @@ test("weekends: capped resort is fine, other day trips lose a little", () => {
   assert.equal(scoreDay(sat, c, { region: "nc", capsCrowds: true }).score, weekday);
   assert.equal(scoreDay(sat, c, { region: "other" }).score, weekday); // meet-up trips are weekend trips anyway
 });
+
+test("fresh snow on the access road and easy drives", () => {
+  const c = { status: "open", runsOpen: 15, runsTotal: 20, baseIn: 30 };
+  const d = { date: "2027-01-06", freshIn: 4, snowDuringSkiIn: 0, snow24In: 4, snowmakingHrs: 5, snowmakingHrs3Nights: 10, amHiF: 28, hiF: 30, loF: 20, prevHiF: 30, rainHours: 0, rainBeforeHours: 0, iceHours: 0, driveSnowIn: 0, maxGustMph: 10, forecast: "Sunny" };
+  const beech = scoreDay(d, c, { region: "nc", access: "steep", driveMinutes: 225 });
+  const app = scoreDay(d, c, { region: "nc", access: "easy", driveMinutes: 210 });
+  assert.ok(app.score - beech.score >= 25, `${app.score} vs ${beech.score}`);
+  assert.match(beech.reasons.join(" "), /steep access road/);
+  assert.ok(beech.flags.includes("roads"));
+  // no fresh snow: only the small easy-drive difference remains
+  const dry = { ...d, freshIn: 0, snow24In: 0 };
+  const diff = scoreDay(dry, c, { region: "nc", access: "easy", driveMinutes: 210 }).score - scoreDay(dry, c, { region: "nc", access: "steep", driveMinutes: 225 }).score;
+  assert.ok(diff >= 5 && diff <= 8, String(diff));
+});

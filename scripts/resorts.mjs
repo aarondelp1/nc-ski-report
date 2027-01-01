@@ -1,5 +1,7 @@
 // The resorts the report covers. Coordinates are near each summit so the
 // forecast reflects ski-area elevation rather than the valley below.
+// access: how hard the last climb to the lodge is after snow.
+//   easy = just off a main highway, moderate = some mountain road, steep = long switchbacks, 4WD/chains signs
 // Drive times are rough estimates without traffic or snow. Add another
 // starting point by adding a key to every resort's drives.
 export const RESORTS = [
@@ -14,6 +16,7 @@ export const RESORTS = [
     reportUrl: "https://www.skisugar.com/",
     region: "nc",
     driveMinutes: 225,
+    access: "moderate",
     route: "boone",
     onTheSnow: "north-carolina/sugar-mountain-resort",
   },
@@ -28,6 +31,7 @@ export const RESORTS = [
     reportUrl: "https://www.beechmountainresort.com/",
     region: "nc",
     driveMinutes: 225,
+    access: "steep",
     route: "boone",
     onTheSnow: "north-carolina/ski-beech-mountain-resort",
   },
@@ -42,6 +46,7 @@ export const RESORTS = [
     reportUrl: "https://appskimtn.com/",
     region: "nc",
     driveMinutes: 210,
+    access: "easy",
     route: "boone",
     onTheSnow: "north-carolina/appalachian-ski-mtn",
   },
@@ -57,6 +62,7 @@ export const RESORTS = [
     region: "nc",
     capsCrowds: true,
     driveMinutes: 240,
+    access: "moderate",
     route: "west",
     onTheSnow: "north-carolina/wolf-ridge-ski-resort",
   },
@@ -72,6 +78,7 @@ export const RESORTS = [
     region: "nc",
     route: "north",
     driveMinutes: 225,
+    access: "easy",
     onTheSnow: "west-virginia/winterplace-ski-resort",
   },
   {
@@ -85,6 +92,7 @@ export const RESORTS = [
     reportUrl: "https://cataloochee.com/",
     region: "other",
     driveMinutes: 270,
+    access: "steep",
     route: "west",
     onTheSnow: "north-carolina/cataloochee-ski-area",
   },
@@ -99,6 +107,7 @@ export const RESORTS = [
     reportUrl: "https://www.massresort.com/",
     region: "other",
     driveMinutes: 255,
+    access: "moderate",
     onTheSnow: "virginia/massanutten",
   },
   {
@@ -112,6 +121,7 @@ export const RESORTS = [
     reportUrl: "https://www.snowshoemtn.com/",
     region: "other",
     driveMinutes: 360,
+    access: "steep",
     onTheSnow: "west-virginia/snowshoe-mountain-resort",
   },
   {
@@ -125,6 +135,7 @@ export const RESORTS = [
     reportUrl: "https://www.timberlinemountain.com/",
     region: "other",
     driveMinutes: 375,
+    access: "moderate",
     onTheSnow: "west-virginia/timberline-four-seasons",
   },
 ];

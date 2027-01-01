@@ -17,6 +17,7 @@ export const SETTINGS = {
   skiFromHour: 9, // the day being scored: lifts open...
   skiToHour: 14, // ...until early afternoon
   holidayPenalty: 15, // MLK, Presidents' Day, Thanksgiving and Christmas-New Year crowds
+  dayTripMaxMinutes: 240, // 4 hours from Raleigh
   weekendPenalty: 8, // ordinary Saturdays and Sundays at day-trip resorts without a ticket cap
 };
 
@@ -216,6 +217,7 @@ export function summarizeDays(rows, periods = [], todayDate) {
     const drive = rows.filter((r) => r.date === date && r.hour >= 4 && r.hour < 10);
     const iceHours = rows.filter((r) => inWindow(r, prev, 18, date, 17)).filter(isIce).length;
     const driveSnowIn = drive.reduce((sum, r) => sum + r.snowIn, 0);
+    const snow24In = rows.filter((r) => inWindow(r, prev, 9, date, 9)).reduce((sum, r) => sum + r.snowIn, 0);
     const dayText = textFor(date, true);
     const nightText = textFor(prev, false);
 
@@ -234,6 +236,7 @@ export function summarizeDays(rows, periods = [], todayDate) {
       prevHiF,
       iceHours,
       driveSnowIn: round1(driveSnowIn),
+      snow24In: round1(snow24In),
       maxGustMph: gusts.length ? Math.round(Math.max(...gusts)) : null,
       forecast: dayText ? dayText.shortForecast : null,
       forecastDetail: dayText ? dayText.detailedForecast : null,
@@ -358,6 +361,25 @@ export function scoreDay(day, conditions, resort = {}) {
     score -= 12;
     reasons.push(`drive up: ${roadNotes.join("; ")}`);
     flags.push("roads");
+  }
+
+  // the last climb to the lodge after fresh snow, and an easy drive in general
+  if (resort.access) {
+    const snow24 = day.snow24In ?? 0;
+    if (snow24 >= 1 && resort.access !== "easy") {
+      const steep = resort.access === "steep";
+      score -= steep ? (snow24 >= 3 ? 20 : 15) : 7;
+      reasons.push(steep
+        ? `${snow24}" in the last day on a steep access road: 4WD or chains may be required, a day later is easier`
+        : `${snow24}" in the last day: mountain roads to the lodge may be snowy`);
+      flags.push("roads");
+    }
+    if (resort.region === "nc") {
+      const ease = Math.max(0, (SETTINGS.dayTripMaxMinutes - (resort.driveMinutes ?? SETTINGS.dayTripMaxMinutes)) / 10)
+        + (resort.access === "easy" ? 3 : resort.access === "steep" ? -2 : 0);
+      score += ease;
+      if (ease >= 3) reasons.push("easy drive");
+    }
   }
 
   // the written forecast catches light rain that barely shows in the hourly amounts
