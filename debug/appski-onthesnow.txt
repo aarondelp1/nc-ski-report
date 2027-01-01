@@ -30,7 +30,7 @@ Snow Planner
 Lift Tickets
 Closed for the day · First chair tomorrow 9:00 AM
 Surface: Machine Groomed
-Updated today
+Snow Report Last Updated: Dec 31
 3" of fresh snow in the last three days. Little or no snow is forecast over the next 7 days.
 0"
 new snow in 24 hr
@@ -41,7 +41,7 @@ Base 42" · Summit 56"
 lifts open today
 7 of 9
 runs open today · 78%
-1 hour ago
+8 hours ago
 Slope Cam
 Lift and run breakdown Provide Feedback on the Snow Report
 Appalachian Ski Mountain snowfall
@@ -51,11 +51,9 @@ Last 7 days
 Reported by the resort
 Next 7 days
 0"
-Jan 1 to Jan 7
+Jan 2 to Jan 8
 Reported
 Forecast · Select a day for details
-Fr
-25
 Sa
 26
 5"
@@ -68,9 +66,9 @@ Tu
 29
 We
 30
-Today
 Th
 31
+Today
 Fr
 1
 Sa
@@ -85,6 +83,8 @@ We
 6
 Th
 7
+Fr
+8
 Powder Alerts for Appalachian Ski Mountain
 Get an email the day Appalachian Ski Mountain reports 2" or more of new snow.
 Email Address Alert me
@@ -112,23 +112,28 @@ Mon, Tue, Wed, Sat and Sun
 Thu and Fri
 View trail map
 On the mountain tomorrow
-Friday, Jan 1 · whole day
-Sunny from base to summit
+Saturday, Jan 2 · whole day
+Summit gusts to 43 mph. Upper lifts may go on wind hold.
 Elevation
+Sky
 Temperature
 Wind
 Summit
 3,999'
-31° – 40°
-Wind 6 mph NW , Gusts 23 mph
-6 mph NW
-Gusts 23 mph
+Fog
+33° – 37°
+Feels like 25°
+Wind 12 mph NW , Gusts 43 mph
+12 mph NW
+Gusts 43 mph
 Base
 3,635'
-31° – 41°
-Wind 5 mph NW , Gusts 23 mph
-5 mph NW
-Gusts 23 mph
+Cloudy
+35° – 39°
+Feels like 28°
+Wind 10 mph NW , Gusts 43 mph
+10 mph NW
+Gusts 43 mph
 Full forecast and hourly detail
 Ask about Appalachian Ski Mountain
 SkiGPT knows this resort’s report, forecast, terrain and season history.
@@ -138,7 +143,7 @@ Cameras
 4 cameras
 All cameras
 Slope Cam
-1 hr ago
+8 hr ago
 Slope Cam
 Slope Cam
 Slope Image
@@ -167,11 +172,11 @@ Snow & Ski Conditions Appalachian Ski Mountain
 Snow Report Last Updated: Dec 31.
 The Appalachian Ski Mountain snow report for Dec 31 is a 42" snow depth with 6 of 6 lifts open. Please note ski conditions and snowfall at Appalachian Ski Mountain are sourced directly from the ski resort and are only recorded during the official ski season's opening to closing dates.
 Related News
-Enjoy the Best of Both Worlds in Innsbruck, Austria With the SKI Plus CITY Pass
+Park City, Utah—Year-Round Play, the Mountainkind™ Way
 Alpe d'Huez and Les 2 Alpes: The French Resorts to Discover This Winter
-Sushi, Shopping and Onsen: The Perfect End to a Hokkaido Ski Trip at New Chitose Airport
-Experience Telluride—the Soul of the Mountains
-Sun Valley Resort: America’s Original Destination Ski Resort
+Mammoth Lakes: A Winter Destination Like No Other
+From North America to Verbier: Make Your Epic Pass Truly Epic
+Lake Placid: Where a Perfect Ski Getaway is Guaranteed, El Niño or Not
 Contact OnTheSnow /
 Advertise
 Sign Up For Our Newsletter

@@ -194,9 +194,9 @@ accordion, footer-link-section
 10 Snowshoe Drive, Snowshoe, WV 26209
 1.877.441.4386
 David Simmons, Broker
-&copy;2026
+&copy;2027
 Snowshoe Mountain Resort
-&copy;2026
+&copy;2027
 Snowshoe Mountain Resort
 resort-banner, img-carousel
 Social

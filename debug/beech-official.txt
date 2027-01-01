@@ -110,7 +110,7 @@ Bike Park Map
 Lodging
 Events
 Summer Hours Pricing
-URL
+Company
 This field is for validation purposes and should be left unchanged.
 Arrival
 (Required)
@@ -131,15 +131,15 @@ Discounts
 Lodging
 Upcoming
 Events
-Midnight on the Mountain NYE with Eric Wayne Band
-Learn More
-Family New Year’s Eve at Beech Mountain Resort
-Learn More
 Winter Music Series With Tuatha Dea
 Learn More
 Winter Music Series With Alpine Motel
 Learn More
 Music Bingo Game Night with DJ Pete
+Learn More
+Winter Music Series With Spell of Leaves with Them Teasters
+Learn More
+Winter Music Series with Mo Lowda The Humble
 Learn More
 More Events
 More Ways
@@ -186,7 +186,7 @@ Pinterest
 YouTube
 1007 Beech Mountain Parkway, Beech Mountain, NC, 28604
 // Directions
-© 2026 Beech Mountain Resort. All Rights Reserved.
+© 2027 Beech Mountain Resort. All Rights Reserved.
 Web Design by Appnet.com |  Sitemap
 Menu
 Translate &raquo;

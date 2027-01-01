@@ -28,9 +28,9 @@ Reviews
 Trail Map
 Snow Planner
 Lift Tickets
-Open · 9:00 AM to 10:00 PM
+Open · 8:30 AM to 10:00 PM
 Surface: Machine Made
-Updated today
+Snow Report Last Updated: Dec 31
 1" of fresh snow in the last three days. Little or no snow is forecast over the next 7 days.
 0"
 new snow in 24 hr
@@ -49,11 +49,9 @@ Last 7 days
 Reported by the resort
 Next 7 days
 0"
-Jan 1 to Jan 7
+Jan 2 to Jan 8
 Reported
 Forecast · Select a day for details
-Fr
-25
 Sa
 26
 Su
@@ -66,9 +64,9 @@ Tu
 1"
 We
 30
-Today
 Th
 31
+Today
 Fr
 1
 Sa
@@ -83,6 +81,8 @@ We
 6
 Th
 7
+Fr
+8
 Powder Alerts for Cataloochee Ski Area
 Get an email the day Cataloochee Ski Area reports 2" or more of new snow.
 Email Address Alert me
@@ -109,24 +109,25 @@ Night skiing
 6:00 PM to 10:00 PM Every day
 View trail map
 On the mountain today
-Now until last chair at 10:00 PM
-Clear from base to summit
+Lifts 8:30 AM to 10:00 PM
+Cloudy from base to summit
 Elevation
 Temperature
 Wind
 Summit
 5,400'
-32°
-Feels like 26°
-Wind 5 mph SW , Gusts 14 mph
-5 mph SW
-Gusts 14 mph
+29° – 43°
+Feels like 22°
+Wind 5 mph W , Gusts 19 mph
+5 mph W
+Gusts 19 mph
 Base
 4,659'
-35°
-Wind 4 mph SW , Gusts 14 mph
-4 mph SW
-Gusts 14 mph
+31° – 46°
+Feels like 28°
+Wind 3 mph W , Gusts 19 mph
+3 mph W
+Gusts 19 mph
 Full forecast and hourly detail
 Ask about Cataloochee Ski Area
 SkiGPT knows this resort’s report, forecast, terrain and season history.
@@ -156,10 +157,10 @@ Snow & Ski Conditions Cataloochee Ski Area
 Snow Report Last Updated: Dec 31.
 The Cataloochee Ski Area snow report for Dec 31 is a 24" snow depth with 5 of 5 lifts open. Please note ski conditions and snowfall at Cataloochee Ski Area are sourced directly from the ski resort and are only recorded during the official ski season's opening to closing dates.
 Related News
+5 Ways To Experience a Montana Winter
+Ski South Tyrol: Where the Alps Meet Italian Dolce Vita
+Jackson Hole–Two Mountains, One Great Resort
 Bucket-List-Worthy Ski Experiences in Oregon
-The Best Après-Ski Bars in America
-Alpe d'Huez and Les 2 Alpes: The French Resorts to Discover This Winter
-Enjoy the Best of Both Worlds in Innsbruck, Austria With the SKI Plus CITY Pass
 2026/27 Indy Pass Buyer's Guide
 Contact OnTheSnow /
 Advertise

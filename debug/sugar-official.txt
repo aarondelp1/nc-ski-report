@@ -91,15 +91,15 @@ Details
 Night Skiing at Sugar Mountain
 Details
 BASE
-28.1&deg;
-HI: 32.8&deg;
-LO: 15.7&deg;
-12/31/26 6:06pm
+26.5&deg;
+HI: 27.2&deg;
+LO: 26.2&deg;
+1/1/27 1:26am
 SUMMIT
-31.4&deg;
-HI: 32.3&deg;
-LO: 14.7&deg;
-12/31/26 6:24pm
+34.1&deg;
+HI: 35.0&deg;
+LO: 32.4&deg;
+1/1/27 1:44am
 AveryWeather.com
 Weather.com
 SNOWMAKING IN PROGRESS
@@ -129,9 +129,6 @@ Sugar Mountain Resort, Inc.
 1009 Sugar Mountain Drive
 Sugar Mountain, NC 28604
 828-898-4521
-31 Dec
-New Year's Eve Celebration
-at 21:00PM, Thursday 31 December 2026
 02 Jan
 Live: The Lucky Strikes
 at 16:00PM, Saturday 02 January 2027
@@ -141,6 +138,9 @@ at 09:00AM, Sunday 03 January 2027
 04 Jan
 Sugar Mountain Ski Snowboard Adult Race League
 at 00:00AM, Monday 04 January 2027
+05 Jan
+Winter Trails Day Winter Feels Good
+at 09:00AM, Tuesday 05 January 2027
 See What's Open ~ Sugar Mountain Slopes and Lifts
 Night Session Report
 Last Updated: Thursday, December 31, 2026 4:10pm
