@@ -41,10 +41,10 @@ new snow in 24 hr
 50"
 base
 Usually 33"
-7 of 14
+8 of 14
 lifts open
-26 of 61
-runs open · 42%
+27 of 61
+runs open · 44%
 Lift and run breakdown Provide Feedback on the Snow Report
 A note from Snowshoe Mountain
 See Snowshoe offers
@@ -101,14 +101,14 @@ You'll be signed up for Powder Alerts and our weekly newsletter. Unsubscribe any
 Snowshoe Mountain lifts and terrain
 Skiable terrain
 257 acres
-101 acres open
+104 acres open
 Terrain parks
 4
 1 of 4 open
 Terrain by difficulty
 Beginner
-17 of 24 open
-70%
+18 of 24 open
+75%
 Intermediate
 8 of 20 open
 40%
@@ -125,7 +125,7 @@ Night skiing
 4:30 PM to 9:00 PM Every day
 View trail map
 Lift and run status
-From Snowshoe Mountain's report, updated 1:14 PM
+From Snowshoe Mountain's report, updated 2:14 PM
 Lifts
 8 of 14 running
 Ballhooter
@@ -146,17 +146,20 @@ Wonder Carpet
 Surface lift
 Show closed lifts (6)
 Runs
-27 of 65 open · 26 groomed
-Open 27
-Groomed 26
-Night 3
-Beginner 17/25
+28 of 65 open · 27 groomed
+Open 28
+Groomed 27
+Night 4
+Beginner 18/25
 Intermediate 8/20
 Expert 1/16
 Progression Park
 Groomed
 Beginner
 Cant Hook
+Groomed
+Beginner
+Cubb Run
 Groomed
 Beginner
 Gangway
@@ -208,10 +211,7 @@ Groomed
 Intermediate
 Bluehorn
 Groomed
-Intermediate
-Cross Cut
-Groomed
-Show all 27
+Show all 28
 On the mountain today
 Now until last chair at 4:30 PM
 Sunny from base to summit
@@ -220,13 +220,13 @@ Temperature
 Wind
 Summit
 4,849'
-31°
-Wind 9 mph W , Gusts 19 mph
+30°
+Wind 9 mph W , Gusts 18 mph
 9 mph W
-Gusts 19 mph
+Gusts 18 mph
 Base
 3,346'
-33°
+32°
 Wind 4 mph W , Gusts 21 mph
 4 mph W
 Gusts 21 mph
@@ -267,7 +267,7 @@ First hand report
 Thomas P. · 4 days ago
 Snow & Ski Conditions Snowshoe Mountain
 Snow Report Last Updated: Jan 01.
-The Snowshoe Mountain snow report for Jan 01 is a 50" snow depth with 7 of 14 lifts open. Please note ski conditions and snowfall at Snowshoe Mountain are sourced directly from the ski resort and are only recorded during the official ski season's opening to closing dates.
+The Snowshoe Mountain snow report for Jan 01 is a 50" snow depth with 8 of 14 lifts open. Please note ski conditions and snowfall at Snowshoe Mountain are sourced directly from the ski resort and are only recorded during the official ski season's opening to closing dates.
 Related News
 Jackson Hole–Two Mountains, One Great Resort
 Trade Lift Lines for Laps in Snowmass
