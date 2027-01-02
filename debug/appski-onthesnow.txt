@@ -30,7 +30,7 @@ Snow Planner
 Lift Tickets
 Open · 9:00 AM to 10:00 PM
 Surface: Machine Groomed
-Snow Report Last Updated: Jan 1
+Updated today
 No new snow in the last three days. Little or no snow is forecast over the next 7 days.
 0"
 new snow in 24 hr
@@ -41,7 +41,7 @@ Base 42" · Summit 56"
 lifts open
 7 of 9
 runs open · 78%
-8 hours ago
+14 minutes ago
 Slope Cam
 Lift and run breakdown Provide Feedback on the Snow Report
 Appalachian Ski Mountain snowfall
@@ -94,7 +94,7 @@ Skiable terrain
 27 acres
 Terrain parks
 4
-1 of 4 open
+4 of 4 open
 Terrain by difficulty
 Beginner
 3 of 3 open
@@ -112,26 +112,23 @@ Mon, Tue, Wed, Sat and Sun
 Thu and Fri
 View trail map
 On the mountain today
-Lifts 9:00 AM to 10:00 PM
+Now until last chair at 10:00 PM
+Sunny from base to summit
 Elevation
-Sky
 Temperature
 Wind
 Summit
 3,999'
-Sunny
-30° – 38°
-Feels like 25°
-Wind 8 mph NW , Gusts 40 mph
-8 mph NW
-Gusts 40 mph
+31° – 39°
+Wind 7 mph NW , Gusts 29 mph
+7 mph NW
+Gusts 29 mph
 Base
 3,635'
-Cloudy
-31° – 39°
-Wind 7 mph NW , Gusts 40 mph
-7 mph NW
-Gusts 40 mph
+31° – 41°
+Wind 6 mph NW , Gusts 29 mph
+6 mph NW
+Gusts 29 mph
 Full forecast and hourly detail
 Ask about Appalachian Ski Mountain
 SkiGPT knows this resort’s report, forecast, terrain and season history.
@@ -141,7 +138,7 @@ Cameras
 4 cameras
 All cameras
 Slope Cam
-8 hr ago
+14 min ago
 Slope Cam
 Slope Cam
 Slope Image
@@ -167,14 +164,14 @@ Virginia
 Snowshoe Mountain
 West Virginia
 Snow & Ski Conditions Appalachian Ski Mountain
-Snow Report Last Updated: Jan 01.
-The Appalachian Ski Mountain snow report for Jan 01 is a 42" snow depth with 6 of 6 lifts open. Please note ski conditions and snowfall at Appalachian Ski Mountain are sourced directly from the ski resort and are only recorded during the official ski season's opening to closing dates.
+Snow Report Last Updated: Jan 02.
+The Appalachian Ski Mountain snow report for Jan 02 is a 42" snow depth with 6 of 6 lifts open. Please note ski conditions and snowfall at Appalachian Ski Mountain are sourced directly from the ski resort and are only recorded during the official ski season's opening to closing dates.
 Related News
-Bucket-List-Worthy Ski Experiences in Oregon
-The Perfect Family Ski Vacation: Ski Deer Valley, Stay in Heber Valley
-Alpe d'Huez and Les 2 Alpes: The French Resorts to Discover This Winter
+16 Resorts, Endless Powder: Discover the Pure Magic of Skiing in Utah
+5 Ways To Experience a Montana Winter
+Ski, Explore, and Experience Innsbruck All on One Pass
+Sun Valley Resort: America’s Original Destination Ski Resort
 Mammoth Lakes: A Winter Destination Like No Other
-Enjoy the Best of Both Worlds in Innsbruck, Austria With the SKI Plus CITY Pass
 Contact OnTheSnow /
 Advertise
 Sign Up For Our Newsletter
