@@ -91,15 +91,15 @@ Details
 Night Skiing and Riding
 Details
 BASE
-31.8&deg;
-HI: 38.8&deg;
-LO: 26.2&deg;
-1/1/27 6:06pm
+36.7&deg;
+HI: 36.8&deg;
+LO: 31.8&deg;
+1/2/27 12:51am
 SUMMIT
-32.4&deg;
-HI: 40.4&deg;
-LO: 27.6&deg;
-1/1/27 6:24pm
+30.5&deg;
+HI: 30.8&deg;
+LO: 30.2&deg;
+1/2/27 1:09am
 AveryWeather.com
 Weather.com
 SNOWMAKING IN PROGRESS

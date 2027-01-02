@@ -28,9 +28,9 @@ Reviews
 Trail Map
 Snow Planner
 Lift Tickets
-Closed for the day · First chair tomorrow 9:00 AM
+Open · 9:00 AM to 10:00 PM
 Surface: Machine Groomed
-Updated today
+Snow Report Last Updated: Jan 1
 No new snow in the last three days. Little or no snow is forecast over the next 7 days.
 0"
 new snow in 24 hr
@@ -38,10 +38,10 @@ new snow in 24 hr
 snow depth
 Base 42" · Summit 56"
 6 of 6
-lifts open today
+lifts open
 7 of 9
-runs open today · 78%
-1 hour ago
+runs open · 78%
+8 hours ago
 Slope Cam
 Lift and run breakdown Provide Feedback on the Snow Report
 Appalachian Ski Mountain snowfall
@@ -51,11 +51,9 @@ Last 7 days
 Reported by the resort
 Next 7 days
 0"
-Jan 2 to Jan 8
+Jan 3 to Jan 9
 Reported
 Forecast · Select a day for details
-Sa
-26
 5"
 Su
 27
@@ -68,9 +66,9 @@ We
 30
 Th
 31
-Today
 Fr
 1
+Today
 Sa
 2
 Su
@@ -85,6 +83,8 @@ Th
 7
 Fr
 8
+Sa
+9
 Powder Alerts for Appalachian Ski Mountain
 Get an email the day Appalachian Ski Mountain reports 2" or more of new snow.
 Email Address Alert me
@@ -111,36 +111,37 @@ Mon, Tue, Wed, Sat and Sun
 9:00 AM to 12:00 AM
 Thu and Fri
 View trail map
-On the mountain tomorrow
-Saturday, Jan 2 · whole day
-Cloudy from base to summit
+On the mountain today
+Lifts 9:00 AM to 10:00 PM
 Elevation
+Sky
 Temperature
 Wind
 Summit
 3,999'
-33° – 37°
-Feels like 26°
-Wind 11 mph NW , Gusts 39 mph
-11 mph NW
-Gusts 39 mph
+Sunny
+30° – 38°
+Feels like 25°
+Wind 8 mph NW , Gusts 40 mph
+8 mph NW
+Gusts 40 mph
 Base
 3,635'
-35° – 39°
-Feels like 29°
-Wind 10 mph NW , Gusts 39 mph
-10 mph NW
-Gusts 39 mph
+Cloudy
+31° – 39°
+Wind 7 mph NW , Gusts 40 mph
+7 mph NW
+Gusts 40 mph
 Full forecast and hourly detail
 Ask about Appalachian Ski Mountain
 SkiGPT knows this resort’s report, forecast, terrain and season history.
 SkiGPT
-Is Appalachian Ski Mountain worth skiing tomorrow? Which runs at Appalachian Ski Mountain hold the best snow tomorrow? Appalachian Ski Mountain or a nearby resort tomorrow?
+Is Appalachian Ski Mountain worth skiing today? Which runs at Appalachian Ski Mountain hold the best snow today? Appalachian Ski Mountain or a nearby resort today?
 Cameras
 4 cameras
 All cameras
 Slope Cam
-1 hr ago
+8 hr ago
 Slope Cam
 Slope Cam
 Slope Image
@@ -169,11 +170,11 @@ Snow & Ski Conditions Appalachian Ski Mountain
 Snow Report Last Updated: Jan 01.
 The Appalachian Ski Mountain snow report for Jan 01 is a 42" snow depth with 6 of 6 lifts open. Please note ski conditions and snowfall at Appalachian Ski Mountain are sourced directly from the ski resort and are only recorded during the official ski season's opening to closing dates.
 Related News
-Mammoth Lakes: A Winter Destination Like No Other
+Bucket-List-Worthy Ski Experiences in Oregon
 The Perfect Family Ski Vacation: Ski Deer Valley, Stay in Heber Valley
-Jackson Hole–Two Mountains, One Great Resort
-Ski, Explore, and Experience Innsbruck All on One Pass
-Crested Butte Is a Colorado Ski Trip at Its Best
+Alpe d'Huez and Les 2 Alpes: The French Resorts to Discover This Winter
+Mammoth Lakes: A Winter Destination Like No Other
+Enjoy the Best of Both Worlds in Innsbruck, Austria With the SKI Plus CITY Pass
 Contact OnTheSnow /
 Advertise
 Sign Up For Our Newsletter
