@@ -117,16 +117,16 @@ Wind
 Summit
 5,505'
 32°
-Feels like 25°
-Wind 11 mph NW , Gusts 39 mph
-11 mph NW
-Gusts 39 mph
+Wind 10 mph NW , Gusts 37 mph
+10 mph NW
+Gusts 37 mph
 Base
 4,675'
-32° – 35°
-Wind 8 mph NW , Gusts 39 mph
+35°
+Feels like 29°
+Wind 8 mph NW , Gusts 37 mph
 8 mph NW
-Gusts 39 mph
+Gusts 37 mph
 Full forecast and hourly detail
 Ask about Beech Mountain Resort
 SkiGPT knows this resort’s report, forecast, terrain and season history.

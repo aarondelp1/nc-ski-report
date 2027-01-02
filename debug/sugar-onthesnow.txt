@@ -117,14 +117,13 @@ Temperature
 Wind
 Summit
 5,299'
-31° – 35°
-Feels like 26°
+35°
 Wind 12 mph NW , Gusts 28 mph
 12 mph NW
 Gusts 28 mph
 Base
 4,101'
-36° – 38°
+38°
 Feels like 32°
 Wind 9 mph NW , Gusts 28 mph
 9 mph NW
